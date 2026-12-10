@@ -528,5 +528,15 @@
   "why": ".876's only red was the load-sensitive spinwatch selftest; ruling pending ~3h; a green superset gate ships everything without shipping a red tree",
   "ref": "fold/v3.33.877 f0164a438",
   "revert": "tag .876 from e184ee335 if Carmelo rules (a)"
+ },
+ {
+  "date": "2026-12-10 16:06",
+  "lane": "cowir-sfx",
+  "area": "sfx",
+  "decision": "Muse cameo gets a sound",
+  "value": "one shared chiptune cue muse_cameo (0.95 s D maj7 pluck climb) on the flourish voice, all 8 Muses, petition and cameo",
+  "why": "the banner was silent; one shared cue now, per-Muse variants later off the same recipe; flourish voice so it never cuts the Bard's song",
+  "ref": "lane/sfx-a-muse-arrives-with-a-sound @ f24cac715",
+  "revert": "git revert f24cac715"
  }
 ]
