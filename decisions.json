@@ -238,5 +238,15 @@
   "why": "placeholders shipped to players; each line names its status effect in the Muse's personality",
   "ref": "#599 bf3276d5d",
   "revert": "revert #599 (restores [PLACEHOLDER] lines in data/muses.json)"
+ },
+ {
+  "date": "2026-12-10 10:30",
+  "lane": "cowir-story",
+  "area": "muses",
+  "decision": "Tutti cameo wording",
+  "value": "creature 'chorister trio', instrument 'anthem' -> 'Tutti the chorister trio plays the anthem!'",
+  "why": "old text 'the three choristers plays the choir' was ungrammatical on 2 choir-led battle tracks",
+  "ref": "#600 97cc7e0ed",
+  "revert": "revert #600"
  }
 ]
