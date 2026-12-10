@@ -588,5 +588,15 @@
   "why": "gate EC=0 scripts 3533/3533 failing 0; adhoc clean 31840/31842",
   "ref": "v3.33.877-alpha",
   "revert": "fast-forward main back to 32739df15 is NOT allowed (no force-push): revert-commit instead"
+ },
+ {
+  "date": "2026-12-10 18:42",
+  "lane": "cowir-sprites",
+  "area": "art",
+  "decision": "Rogue flinch: ship Leo's 12-03 'get dmg' as rogue/hit.png; pad hit_<world> 4->5 frames (no new pixels) since gpt-image is out of credits",
+  "value": "5 frames x 190 ms (his timing)",
+  "why": "Last starter without the artist's flinch; the world sheets keep today's pose rather than block World 1 on an AI regen",
+  "ref": "acd04035f (lane/sprites-rogue-flinch)",
+  "revert": "git revert acd04035f"
  }
 ]
