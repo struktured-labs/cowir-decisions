@@ -558,5 +558,15 @@
   "why": "a pad has no P key; the hint strip under it already names the shoulders for OPTIONS, so the button now agrees with it",
   "ref": "lane/the-grind-permadeath-button-names-the-pad deb1227dd",
   "revert": "restore the literal in AutogrindUI._build_footer and _toggle_w"
+ },
+ {
+  "date": "2026-12-10 18:03",
+  "lane": "cowir-music",
+  "area": "rhythm",
+  "decision": "downbeat_confidence = whole-file margin x 8-bar section agreement",
+  "value": "only lowers; 0.5 coverage 4->3",
+  "why": "a bar phase that flips between sections is luck, and a misread bar would reward off-beat presses (main 31807)",
+  "ref": "lane/music-downbeat-agreement @ 2d278a95b",
+  "revert": "use downbeat_margin as the confidence again (the old value, kept per row)"
  }
 ]
