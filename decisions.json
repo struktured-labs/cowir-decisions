@@ -158,5 +158,15 @@
   "why": "it stayed 16 px at every Text Size; 100% unchanged",
   "ref": "PR #602 @ 12b36a0f7",
   "revert": "revert 12b36a0f7"
+ },
+ {
+  "date": "2026-12-10 10:29",
+  "lane": "cowir-battle",
+  "area": "ui-text-size",
+  "decision": "Scan popup placement and drops wrap",
+  "value": "keep (440,250) when it fits, pull back on screen when not; drops line wraps only past screen width; name = scaled(16)",
+  "why": "keeps 100% unchanged for normal enemies; the longest monster ran off screen even at 100%",
+  "ref": "PR #604 @ 4fdb446ef",
+  "revert": "revert 4fdb446ef"
  }
 ]
