@@ -448,5 +448,15 @@
   "why": "Artist frames win; the retouch is the artist's current version",
   "ref": "PR #567 @ 9b69483b6",
   "revert": "Revert the #567 merge"
+ },
+ {
+  "date": "2026-12-10 13:54",
+  "lane": "cowir-battle",
+  "area": "ui-text-size",
+  "decision": "ENEMIES panel Text Size fix held back",
+  "value": "not shipped: 3b2c555df stays local, NOT READY",
+  "why": "scaling the lines runs a five-enemy roster into the turn-order card at 1.5x/2.0x (512/740 vs 490) and hides the log; no known regressions",
+  "ref": "local 3b2c555df",
+  "revert": "n/a (not shipped)"
  }
 ]
