@@ -358,5 +358,15 @@
   "why": "Carmelo's spec numbers; done as a keep-or-swap on the AI's own pick (attack<->Default) so every ladder gets it without rewriting each one; existing intensity lean kept after it",
   "ref": "lane/music-combat-intensity 4868f88be",
   "revert": "aggr_offense_weight 0"
+ },
+ {
+  "date": "2026-12-10 12:08",
+  "lane": "cowir-main",
+  "area": "music-aggression",
+  "decision": "Enemy damage scales with aggression",
+  "value": "x(1+a*0.08); bosses x0.5; attacks, physical and magic abilities",
+  "why": "Carmelo's spec; applied next to market sense at all three damage sites so no path is missed",
+  "ref": "lane/music-combat-intensity 4868f88be",
+  "revert": "aggr_damage_max 0"
  }
 ]
