@@ -398,5 +398,15 @@
   "why": "Carmelo waived text OK; short and readable",
   "ref": "lane/music-combat-intensity 4868f88be",
   "revert": "drop BattleScene._on_beat_hit"
+ },
+ {
+  "date": "2026-12-10 12:30",
+  "lane": "cowir-story",
+  "area": "lore",
+  "decision": "Muses lore doc adopted",
+  "value": "docs/lore/muses.md: Muses own mood, not combatants/summons; per-world meta-leak voice rule; data/muses.json wins on conflict",
+  "why": "fills #502 cameo's lore so Muse lines have rules to follow",
+  "ref": "#608 85a5ba5b9",
+  "revert": "revert #608"
  }
 ]
