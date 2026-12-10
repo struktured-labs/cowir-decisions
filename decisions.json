@@ -258,5 +258,15 @@
   "why": "one place, one spelling",
   "ref": "#563 075bb19f9",
   "revert": "revert #563"
+ },
+ {
+  "date": "2026-12-10 10:30",
+  "lane": "cowir-story",
+  "area": "naming",
+  "decision": "W6 centre sign keeps its dash",
+  "value": "AbstractOverworld sign text restores the em dash in its question",
+  "why": "sign read wrong without it",
+  "ref": "#592 2a5668849",
+  "revert": "revert #592"
  }
 ]
