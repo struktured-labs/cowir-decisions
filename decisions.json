@@ -598,5 +598,15 @@
   "why": "Last starter without the artist's flinch; the world sheets keep today's pose rather than block World 1 on an AI regen",
   "ref": "acd04035f (lane/sprites-rogue-flinch)",
   "revert": "git revert acd04035f"
+ },
+ {
+  "date": "2026-12-10 18:51",
+  "lane": "cowir-overworld",
+  "area": "dungeon",
+  "decision": "Cave stair arrow is centred on its tile",
+  "value": "label sized to TILE_SIZE, centre-aligned, grows both ways (was fixed -8,-12 offset)",
+  "why": "24px arrow box hung 8px below the 32px tile; glyph sat ~6px low. Kept the arrow out of Text Size: it is a tile icon, not text",
+  "ref": "PR #617 @ e8382be22",
+  "revert": "revert e8382be22"
  }
 ]
