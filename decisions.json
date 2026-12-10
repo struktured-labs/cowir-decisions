@@ -338,5 +338,15 @@
   "why": "one-clip W5ch3 speech superseded by 0177-0180 when the scene split; no dialogue shows its text; it only lived on a test exemption awaiting a ruling",
   "ref": "lane/sfx-the-superseded-cleric-take-is-gone @ 9f335eb1b",
   "revert": "git revert 9f335eb1b"
+ },
+ {
+  "date": "2026-12-10 12:00",
+  "lane": "cowir-cutscenes",
+  "area": "cutscene UI",
+  "decision": "Staged emote glyphs (!, ?, music note) follow Text Size",
+  "value": "Glyph = TextScale.scaled(18); its box grows by the same factor with its bottom on the head line",
+  "why": "Speech bubbles over actors already grew with Text Size and the emote beside them did not; at 100% nothing moves",
+  "ref": "lane/an-emote-grows-with-text-size @ fb4f8d462",
+  "revert": "Revert fb4f8d462"
  }
 ]
