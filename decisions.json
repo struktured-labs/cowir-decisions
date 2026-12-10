@@ -288,5 +288,15 @@
   "why": "dungeon-framed intro cards are a pinned convention (DUNGEON_FRAMED_CARDS); Root Process/Null Chamber do the same",
   "ref": "#559 note",
   "revert": "rename speaker to 'Warden of the Assembly Line' in world4_assembly_boss.json"
+ },
+ {
+  "date": "2026-12-10 10:39",
+  "lane": "cowir-music",
+  "area": "rhythm",
+  "decision": "battle-bed rhythm data lives in assets/audio/music_rhythm.json, not data/",
+  "value": "assets/audio/music_rhythm.json (100 beds, 73 steady + 27 with tempo_map)",
+  "why": "a data/*.json tracks block reds test_every_authored_bed_has_a_consumer; same reason battle_moods.json lives there. Tempos measured, not taken from prompts: 72/73 steady agree with a second method",
+  "ref": "PR #606 @ 438dfb17c",
+  "revert": "move the file and update its readers"
  }
 ]
