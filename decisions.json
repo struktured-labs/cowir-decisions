@@ -508,5 +508,15 @@
   "why": "#582 (in .876) already fixed it newest-first; together they would show the oldest battle again",
   "ref": "#613 closed, #582 ddf894bac",
   "revert": "reopen #613 only if #582 is reverted"
+ },
+ {
+  "date": "2026-12-10 15:34",
+  "lane": "cowir-music",
+  "area": "muses",
+  "decision": "drop the 3-5 s Muse call cut (Brava/Dolce pick moot)",
+  "value": "dropped; sfx's shared 0.95 s muse_cameo sting covers the arrival",
+  "why": "two sounds on the same muse_answered frame would clutter; sfx owns per-Muse variants off the same recipe",
+  "ref": "cowir-sfx lane/sfx-a-muse-arrives-with-a-sound",
+  "revert": "cut a call from the Muse beds and layer it after the sting"
  }
 ]
