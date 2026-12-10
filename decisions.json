@@ -458,5 +458,15 @@
   "why": "scaling the lines runs a five-enemy roster into the turn-order card at 1.5x/2.0x (512/740 vs 490) and hides the log; no known regressions",
   "ref": "local 3b2c555df",
   "revert": "n/a (not shipped)"
+ },
+ {
+  "date": "2026-12-10 14:11",
+  "lane": "cowir-cutscenes",
+  "area": "cutscene UI",
+  "decision": "Correction to the emote Text Size entry: at 100% the emote moves 2 px up",
+  "value": "The box's bottom sits on the head line, read from the built glyph",
+  "why": "The tall double-exclaim glyph is 24 px at 100%, so the old fixed 22 px box hung 2 px into the head; the earlier entry said nothing moves at 100%",
+  "ref": "#611 @ 8ddecad68",
+  "revert": "Revert 8ddecad68 and fb4f8d462"
  }
 ]
