@@ -418,5 +418,15 @@
   "why": "Pray/Channel ruling (2026-12-10) makes MP refillable for free; without this the row would grey while Auto-Heal could still help",
   "ref": "feat/auto-heal 8122d2209 (#525)",
   "revert": "drop the _free_mp_reaches clause in AutoHeal.can_act"
+ },
+ {
+  "date": "2026-12-10 13:07",
+  "lane": "cowir-autoheal",
+  "area": "auto-heal",
+  "decision": "Regen runs after heal spells, before heal items; Pray/Channel top-up before every stage",
+  "value": "stage 4 Regen sits after the heal planner and before potions; every stage starts by filling paid-spell casters to full MP with free Pray/Channel",
+  "why": "spells before the bag, as in every stage; refilling per stage lets MP spent by Raise/Esuna be restored before the next stage",
+  "ref": "feat/auto-heal 8122d2209 (#525)",
+  "revert": "move _regen_the_low after _use_items(heal), or call _top_up_mp once at run start"
  }
 ]
