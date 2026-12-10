@@ -138,5 +138,15 @@
   "why": "At 200% Text Size, Theron's 6 trials under his 2-line prompt covered the question being asked",
   "ref": "#590 @ 82ad454d8",
   "revert": "Remove the lift_held_box call in CutsceneDirector.place_choice_menu"
+ },
+ {
+  "date": "2026-12-10 10:29",
+  "lane": "cowir-sprites",
+  "area": "art",
+  "decision": "Ship the AI-made (T1) rat guard livery sprite",
+  "value": "#446 rat_guard.png, tier T1 in manifest+ledger",
+  "why": "No artist rat guard exists; T1 fills the gap and stays labelled AI so the artist can replace it (artist frames always win)",
+  "ref": "PR #446 @ 878e917de",
+  "revert": "Revert the #446 merge commit; loader falls back to the previous rat_guard sheet"
  }
 ]
