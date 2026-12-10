@@ -288,5 +288,15 @@
   "why": "sign outside and greeting inside disagreed; Sleepy Slime matches prologue, Marta's intro, W6 ending",
   "ref": "#556 71608b2c5",
   "revert": "revert #556"
+ },
+ {
+  "date": "2026-12-10 10:30",
+  "lane": "cowir-story",
+  "area": "naming",
+  "decision": "Assembly Core intro speaker left as-is",
+  "value": "world4_assembly_boss keeps 'Warden of the Assembly Core' (boss is '...Line')",
+  "why": "dungeon-framed intro cards are a pinned convention (DUNGEON_FRAMED_CARDS); Root Process/Null Chamber do the same",
+  "ref": "#559 note",
+  "revert": "rename speaker to 'Warden of the Assembly Line' in world4_assembly_boss.json"
  }
 ]
