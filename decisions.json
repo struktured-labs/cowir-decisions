@@ -388,5 +388,15 @@
   "why": "Input time is what a player controls; danger speeds the bed up to 1.15 so the window is kept in real ms",
   "ref": "lane/music-combat-intensity 4868f88be",
   "revert": "rhythm_autobattle / rhythm_latency_comp"
+ },
+ {
+  "date": "2026-12-10 12:09",
+  "lane": "cowir-main",
+  "area": "music-rhythm",
+  "decision": "Beat feedback text",
+  "value": "popup 'On beat!' / 'Downbeat!' over the attacker (Text Size scaled, skipped in turbo) + battle log line",
+  "why": "Carmelo waived text OK; short and readable",
+  "ref": "lane/music-combat-intensity 4868f88be",
+  "revert": "drop BattleScene._on_beat_hit"
  }
 ]
