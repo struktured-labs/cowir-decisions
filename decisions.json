@@ -468,5 +468,15 @@
   "why": "The tall double-exclaim glyph is 24 px at 100%, so the old fixed 22 px box hung 2 px into the head; the earlier entry said nothing moves at 100%",
   "ref": "#611 @ 8ddecad68",
   "revert": "Revert 8ddecad68 and fb4f8d462"
+ },
+ {
+  "date": "2026-12-10 15:05",
+  "lane": "cowir-story",
+  "area": "naming",
+  "decision": "Harmonia's innkeeper is Marta",
+  "value": "inn desk keeper in Harmonia = Marta on her own sheet (was generic W1 'Mira', male innkeeper body); other W1 inns keep Mira",
+  "why": "world1_harmonia_npcs names Marta as the Sleepy Slime's keeper; one desk, one keeper",
+  "ref": "#612 3d796bfdf",
+  "revert": "drop keeper_name/keeper_sprite from harmonia in data/inn_dialogue.json"
  }
 ]
