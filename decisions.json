@@ -208,5 +208,15 @@
   "why": "#589 re-did #571's voice-tool tmp fix; #571+#572 are in fold .876, so #589 could only conflict",
   "ref": "PR #589 (b21157375), superseded by #571",
   "revert": "gh pr reopen 589"
+ },
+ {
+  "date": "2026-12-10 10:30",
+  "lane": "cowir-controller",
+  "area": "ui-text-size",
+  "decision": "200% battle Ability list: option A over shape (d) alone",
+  "value": "At 200% Text Size the Ability list may extend over the enemy status panel; target lists and other sizes keep clear of it",
+  "why": "Shape (d) alone leaves a 99 px name column beside the enemy panel at 200%, so every ability name wraps into fragments; the panel is only covered while choosing an ability",
+  "ref": "branch lane/controller-428-option-a (cb272a73f), supersedes #428",
+  "revert": "Ship #428 (lane/controller-862-stack) instead, or remove _ability_list_covers_enemies() in Win98Menu.gd"
  }
 ]
