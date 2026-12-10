@@ -428,5 +428,15 @@
   "why": "spells before the bag, as in every stage; refilling per stage lets MP spent by Raise/Esuna be restored before the next stage",
   "ref": "feat/auto-heal 8122d2209 (#525)",
   "revert": "move _regen_the_low after _use_items(heal), or call _top_up_mp once at run start"
+ },
+ {
+  "date": "2026-12-10 13:48",
+  "lane": "cowir-sprites",
+  "area": "art",
+  "decision": "Ship the artist's 2026-12-03 Mage flinch as hit.png",
+  "value": "#565 mage/hit.png from the artist drop (T2)",
+  "why": "Artist frames win; the drop supersedes the older hit sheet",
+  "ref": "PR #565 @ c7861dfcd",
+  "revert": "Revert the #565 merge; the previous mage hit.png returns"
  }
 ]
