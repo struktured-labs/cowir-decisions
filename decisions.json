@@ -578,5 +578,15 @@
   "why": "seeded battles must not shift when music is off/neutral; attempt-1 pre-gate red in pricing parity",
   "ref": "268a39929",
   "revert": "revert 268a39929 (re-reds pricing parity)"
+ },
+ {
+  "date": "2026-12-10 18:22",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "ship .877 superset",
+  "value": "v3.33.877-alpha @ c6fbc561e, main fast-forwarded",
+  "why": "gate EC=0 scripts 3533/3533 failing 0; adhoc clean 31840/31842",
+  "ref": "v3.33.877-alpha",
+  "revert": "fast-forward main back to 32739df15 is NOT allowed (no force-push): revert-commit instead"
  }
 ]
