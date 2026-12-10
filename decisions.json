@@ -118,5 +118,15 @@
   "why": "A downed member contributes nothing; healing others first is worse",
   "ref": "#525",
   "revert": "Swap the order in the auto-heal priority"
+ },
+ {
+  "date": "2026-12-10 10:29",
+  "lane": "test-lane",
+  "area": "test",
+  "decision": "helper smoke test",
+  "value": "x",
+  "why": "x",
+  "ref": "x",
+  "revert": "x"
  }
 ]
