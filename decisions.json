@@ -128,5 +128,15 @@
   "why": "x",
   "ref": "x",
   "revert": "x"
+ },
+ {
+  "date": "2026-12-10 10:29",
+  "lane": "cowir-cutscenes",
+  "area": "cutscene UI",
+  "decision": "Choice menu too tall to fit beside its prompt",
+  "value": "Move the prompt box to the top of the screen with the menu under it; the next line returns to the bottom",
+  "why": "At 200% Text Size, Theron's 6 trials under his 2-line prompt covered the question being asked",
+  "ref": "#590 @ 82ad454d8",
+  "revert": "Remove the lift_held_box call in CutsceneDirector.place_choice_menu"
  }
 ]
