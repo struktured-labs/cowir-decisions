@@ -308,5 +308,15 @@
   "why": "the keyword classifier counts slow/drone/whimsical as mellow and put 70 of 100 beds at 1.0; reasons per row in aggression_note",
   "ref": "PR #606 @ 438dfb17c",
   "revert": "delete the aggression keys; consumers fall back to intensity"
+ },
+ {
+  "date": "2026-12-10 10:40",
+  "lane": "cowir-music",
+  "area": "web-audio",
+  "decision": "closed my PR #455 (24k web tier)",
+  "value": "closed, branch kept",
+  "why": "main already has the 24k -ar 22050 change; the branch conflicts with main in deploy_web/make_web_audio/make_web_stage/publish_all",
+  "ref": "PR #455",
+  "revert": "gh pr reopen 455"
  }
 ]
