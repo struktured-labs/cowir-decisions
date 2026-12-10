@@ -408,5 +408,15 @@
   "why": "fills #502 cameo's lore so Muse lines have rules to follow",
   "ref": "#608 85a5ba5b9",
   "revert": "revert #608"
+ },
+ {
+  "date": "2026-12-10 13:07",
+  "lane": "cowir-autoheal",
+  "area": "auto-heal",
+  "decision": "can_act counts a free Pray/Channel refill",
+  "value": "a dry caster whose MP a free Pray or Channel can refill counts as able to pay, so the field row stays live and H acts",
+  "why": "Pray/Channel ruling (2026-12-10) makes MP refillable for free; without this the row would grey while Auto-Heal could still help",
+  "ref": "feat/auto-heal 8122d2209 (#525)",
+  "revert": "drop the _free_mp_reaches clause in AutoHeal.can_act"
  }
 ]
