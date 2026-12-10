@@ -368,5 +368,15 @@
   "why": "Carmelo's spec; applied next to market sense at all three damage sites so no path is missed",
   "ref": "lane/music-combat-intensity 4868f88be",
   "revert": "aggr_damage_max 0"
+ },
+ {
+  "date": "2026-12-10 12:08",
+  "lane": "cowir-main",
+  "area": "music-rhythm",
+  "decision": "Beat-timed crit window",
+  "value": "+-80 ms real time, quarter beats, +0.08 crit; downbeat +-110 ms +0.15 only where downbeat_confidence >= 0.5 (4 of 100 tracks)",
+  "why": "Spec numbers; cowir-music says bar detection is unreliable, so most tracks give only the beat bonus",
+  "ref": "lane/music-combat-intensity 4868f88be",
+  "revert": "rhythm_enabled false"
  }
 ]
