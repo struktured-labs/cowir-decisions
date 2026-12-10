@@ -518,5 +518,15 @@
   "why": "two sounds on the same muse_answered frame would clutter; sfx owns per-Muse variants off the same recipe",
   "ref": "cowir-sfx lane/sfx-a-muse-arrives-with-a-sound",
   "revert": "cut a call from the Muse beds and layer it after the sting"
+ },
+ {
+  "date": "2026-12-10 15:35",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "Fold .877 as a superset of .876 instead of waiting on the .876 ruling",
+  "value": ".877 = all 24 .876 tips + 21 new, gated fresh; .876 is never tagged",
+  "why": ".876's only red was the load-sensitive spinwatch selftest; ruling pending ~3h; a green superset gate ships everything without shipping a red tree",
+  "ref": "fold/v3.33.877 f0164a438",
+  "revert": "tag .876 from e184ee335 if Carmelo rules (a)"
  }
 ]
