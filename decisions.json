@@ -488,5 +488,15 @@
   "why": "it sat at the top and showed the battle from ten fights ago at 80-100% Text Size",
   "ref": "#613 1f0862ee8",
   "revert": "drop the scroll-bar changed hookup in AutogrindDashboard._build_battle_log_panel"
+ },
+ {
+  "date": "2026-12-10 15:07",
+  "lane": "cowir-autogrind",
+  "area": "autogrind-ui",
+  "decision": "Grind Dashboard battle log: keep #582 (newest-first list), drop #613 (scroll-to-bottom)",
+  "value": "#582 kept; #613 asked closed as superseded",
+  "why": "Both fix the same defect in opposite ways; composed they show the OLDEST battle again. #582 is already in the .876 fold",
+  "ref": "#582 @ddf894bac; #613 @1f0862ee8",
+  "revert": "revert #582's reverse iteration in AutogrindDashboard._refresh_battle_log and take #613 instead"
  }
 ]
