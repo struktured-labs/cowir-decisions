@@ -568,5 +568,15 @@
   "why": "a bar phase that flips between sections is luck, and a misread bar would reward off-beat presses (main 31807)",
   "ref": "lane/music-downbeat-agreement @ 2d278a95b",
   "revert": "use downbeat_margin as the confidence again (the old value, kept per row)"
+ },
+ {
+  "date": "2026-12-10 18:22",
+  "lane": "cowir-main",
+  "area": "music-rng",
+  "decision": "aggression roll only when the bed leans",
+  "value": "no randf() when aggression()==0",
+  "why": "seeded battles must not shift when music is off/neutral; attempt-1 pre-gate red in pricing parity",
+  "ref": "268a39929",
+  "revert": "revert 268a39929 (re-reds pricing parity)"
  }
 ]
