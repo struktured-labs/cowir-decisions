@@ -498,5 +498,15 @@
   "why": "Both fix the same defect in opposite ways; composed they show the OLDEST battle again. #582 is already in the .876 fold",
   "ref": "#582 @ddf894bac; #613 @1f0862ee8",
   "revert": "revert #582's reverse iteration in AutogrindDashboard._refresh_battle_log and take #613 instead"
+ },
+ {
+  "date": "2026-12-10 15:07",
+  "lane": "cowir-adhoc",
+  "area": "autogrind-ui",
+  "decision": "WITHDRAWN: #613 Dashboard battle log scroll-to-bottom",
+  "value": "closed; #582 newest-first stands",
+  "why": "#582 (in .876) already fixed it newest-first; together they would show the oldest battle again",
+  "ref": "#613 closed, #582 ddf894bac",
+  "revert": "reopen #613 only if #582 is reverted"
  }
 ]
