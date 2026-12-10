@@ -178,5 +178,15 @@
   "why": "the banner ignored Text Size; 16 px is the size it already drew at, so 100% looks unchanged",
   "ref": "#601 312c5df33",
   "revert": "drop the banner's font-size line in BattleScene._on_muse_answered"
+ },
+ {
+  "date": "2026-12-10 10:29",
+  "lane": "cowir-autogrind",
+  "area": "autogrind-ui",
+  "decision": "Paused hint is not re-fitted on a pad change (footer is)",
+  "value": "left as is in #603",
+  "why": "At 1280 the paused label has ~652 px at 13 px; no pad name can overflow it, so a refit adds code with no reachable effect (cowir-adhoc nit 31684)",
+  "ref": "#603 @7d7787d8f",
+  "revert": "call the footer's fit helper on _paused_label inside AutogrindDashboard._refresh_input_hints"
  }
 ]
