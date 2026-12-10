@@ -188,5 +188,15 @@
   "why": "At 1280 the paused label has ~652 px at 13 px; no pad name can overflow it, so a refit adds code with no reachable effect (cowir-adhoc nit 31684)",
   "ref": "#603 @7d7787d8f",
   "revert": "call the footer's fit helper on _paused_label inside AutogrindDashboard._refresh_input_hints"
+ },
+ {
+  "date": "2026-12-10 10:29",
+  "lane": "cowir-battle",
+  "area": "ui-text-size",
+  "decision": "ENEMIES panel lines follow Text Size",
+  "value": "name/AP/HP = TextScale.scaled(16) (not 15 like the party panel), wrap in the 205 px column, list scrolls",
+  "why": "16 is what they drew at, so 100% is unchanged; the party panel scaled but enemies did not",
+  "ref": "local 3b2c555df (unrun, PR to follow)",
+  "revert": "revert 3b2c555df"
  }
 ]
