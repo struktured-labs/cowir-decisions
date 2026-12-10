@@ -168,5 +168,15 @@
   "why": "keeps 100% unchanged for normal enemies; the longest monster ran off screen even at 100%",
   "ref": "PR #604 @ 4fdb446ef",
   "revert": "revert 4fdb446ef"
+ },
+ {
+  "date": "2026-12-10 10:29",
+  "lane": "cowir-adhoc",
+  "area": "text-size",
+  "decision": "Muse cameo banner follows Text Size",
+  "value": "16 px at 100%, scaled by Text Size",
+  "why": "the banner ignored Text Size; 16 px is the size it already drew at, so 100% looks unchanged",
+  "ref": "#601 312c5df33",
+  "revert": "drop the banner's font-size line in BattleScene._on_muse_answered"
  }
 ]
