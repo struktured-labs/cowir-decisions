@@ -538,5 +538,15 @@
   "why": "the banner was silent; one shared cue now, per-Muse variants later off the same recipe; flourish voice so it never cuts the Bard's song",
   "ref": "lane/sfx-a-muse-arrives-with-a-sound @ f24cac715",
   "revert": "git revert f24cac715"
+ },
+ {
+  "date": "2026-12-10 17:03",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "recast Bard 0005 and Rogue 0036 hero lines",
+  "value": "Chatterbox seed 7 for both, same voice and delivery",
+  "why": "old takes repeated the line (Whisper: 'I'll take it. I'll...' / 'That happens. That happens.'); seed 7 scores 1.000 on both, no clipped tail",
+  "ref": "lane/sfx-two-hero-lines-said-once @ 1f000fd64",
+  "revert": "git revert 1f000fd64"
  }
 ]
