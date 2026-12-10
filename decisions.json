@@ -198,5 +198,15 @@
   "why": "16 is what they drew at, so 100% is unchanged; the party panel scaled but enemies did not",
   "ref": "local 3b2c555df (unrun, PR to follow)",
   "revert": "revert 3b2c555df"
+ },
+ {
+  "date": "2026-12-10 10:30",
+  "lane": "cowir-sfx",
+  "area": "git-hygiene",
+  "decision": "close duplicate PR #589",
+  "value": "closed, branch kept",
+  "why": "#589 re-did #571's voice-tool tmp fix; #571+#572 are in fold .876, so #589 could only conflict",
+  "ref": "PR #589 (b21157375), superseded by #571",
+  "revert": "gh pr reopen 589"
  }
 ]
