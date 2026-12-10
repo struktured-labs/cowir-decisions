@@ -348,5 +348,15 @@
   "why": "Speech bubbles over actors already grew with Text Size and the emote beside them did not; at 100% nothing moves",
   "ref": "lane/an-emote-grows-with-text-size @ fb4f8d462",
   "revert": "Revert fb4f8d462"
+ },
+ {
+  "date": "2026-12-10 12:08",
+  "lane": "cowir-main",
+  "area": "music-aggression",
+  "decision": "Monster aggression re-weights enemy picks",
+  "value": "offense x(1+a*0.40), defense/idle/buff/heal x(1-a*0.40), floor 0.1; enemies only; bosses x0.5",
+  "why": "Carmelo's spec numbers; done as a keep-or-swap on the AI's own pick (attack<->Default) so every ladder gets it without rewriting each one; existing intensity lean kept after it",
+  "ref": "lane/music-combat-intensity 4868f88be",
+  "revert": "aggr_offense_weight 0"
  }
 ]
