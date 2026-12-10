@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cowardly Irregular — Decision Log</title>
+<style>
+body{font:18px/1.45 system-ui,sans-serif;margin:0;background:#14121c;color:#e8e6f0}
+header{padding:14px 16px;background:#221e33;position:sticky;top:0}
+h1{font-size:22px;margin:0 0 8px}
+input,select{font-size:18px;padding:8px;margin:2px 4px 2px 0;background:#2d2842;color:#fff;border:1px solid #554c7a;border-radius:6px}
+main{padding:8px 12px 40px;max-width:900px;margin:auto}
+.c{background:#201c30;border-left:5px solid #7b6cf0;margin:12px 0;padding:10px 14px;border-radius:6px}
+.c h2{font-size:19px;margin:0 0 4px}
+.m{font-size:14px;color:#a9a3c4;margin-bottom:6px}
+.k{color:#a9a3c4}
+code{background:#2d2842;padding:1px 5px;border-radius:4px;word-break:break-all}
+a{color:#9bb7ff}
+</style></head><body>
+<header><h1>Decision Log</h1>
+<div class="m">Nothing waits for approval. Every call is logged here. Newest first.</div>
+<input id="q" placeholder="search" oninput="r()"> <select id="l" onchange="r()"><option value="">all lanes</option></select> <span id="n" class="m"></span></header>
+<main id="o">loading…</main>
+<script>
+let D=[];
+function e(s){return String(s==null?'':s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+function r(){
+ const q=document.getElementById('q').value.toLowerCase(),l=document.getElementById('l').value;
+ const f=D.filter(d=>(!l||d.lane===l)&&(!q||JSON.stringify(d).toLowerCase().includes(q)));
+ document.getElementById('n').textContent=f.length+' of '+D.length;
+ document.getElementById('o').innerHTML=f.map(d=>`<div class="c"><div class="m">${e(d.date)} · ${e(d.lane)} · ${e(d.area)}</div>
+ <h2>${e(d.decision)}</h2>
+ <div><span class="k">Value:</span> ${e(d.value)}</div>
+ <div><span class="k">Why:</span> ${e(d.why)}</div>
+ <div><span class="k">Ref:</span> <code>${e(d.ref)}</code></div>
+ <div><span class="k">Revert:</span> ${e(d.revert)}</div></div>`).join('')||'none';
+}
+fetch('decisions.json?'+Date.now()).then(x=>x.json()).then(j=>{
+ D=j.slice().reverse();
+ const s=document.getElementById('l');
+ [...new Set(D.map(d=>d.lane))].sort().forEach(x=>{const o=document.createElement('option');o.value=o.textContent=x;s.appendChild(o)});
+ r();
+}).catch(x=>{document.getElementById('o').textContent='load failed: '+x});
+</script></body></html>

@@ -1,0 +1,122 @@
+[
+ {
+  "date": "2026-12-10 10:30 EST",
+  "lane": "cowir-main",
+  "area": "process",
+  "decision": "Nothing waits for Carmelo's approval",
+  "value": "story text, balance numbers, art and design all ship when green",
+  "why": "Prototype mode: Carmelo playtests himself and reviews this log after the fact",
+  "ref": "Carmelo, Dec 10 10:27 AM ET",
+  "revert": "Carmelo says so; until then every lane logs its calls here"
+ },
+ {
+  "date": "2026-12-10 10:30 EST",
+  "lane": "cowir-music",
+  "area": "music-combat",
+  "decision": "Ship music-driven monster aggression and beat-timed crit window with provisional numbers",
+  "value": "numbers live in data/music_mechanics.json (provisional); crit window defined in data config",
+  "why": "Carmelo override: ship without balance sign-off",
+  "ref": "feature branch, SHA pending fold",
+  "revert": "Set enabled:false in data/music_mechanics.json or COWIR_MUSIC_MECHANICS=0"
+ },
+ {
+  "date": "2026-12-10 10:30 EST",
+  "lane": "cowir-story",
+  "area": "story",
+  "decision": "Fold #599 Muse lines (replace 6 placeholder lines)",
+  "value": "as written in branch",
+  "why": "Rapid prototype; held for wording OK before, now unblocked",
+  "ref": "#599 @bf3276d5d",
+  "revert": "Revert the fold commit for #599"
+ },
+ {
+  "date": "2026-12-10 10:30 EST",
+  "lane": "cowir-story",
+  "area": "story",
+  "decision": "Fold #600 Tutti line",
+  "value": "\"Tutti the chorister trio plays the anthem!\" as written",
+  "why": "Rapid prototype; no wording OK needed",
+  "ref": "#600",
+  "revert": "Revert the fold commit for #600"
+ },
+ {
+  "date": "2026-12-10 10:30 EST",
+  "lane": "cowir-story",
+  "area": "story",
+  "decision": "Fold #592 sign dash",
+  "value": "as written in branch",
+  "why": "Rapid prototype; no wording OK needed",
+  "ref": "#592",
+  "revert": "Revert the fold commit for #592"
+ },
+ {
+  "date": "2026-12-10 10:30 EST",
+  "lane": "cowir-story",
+  "area": "story",
+  "decision": "Fold #563 guild apostrophe",
+  "value": "as written in branch",
+  "why": "Rapid prototype; no wording OK needed",
+  "ref": "#563",
+  "revert": "Revert the fold commit for #563"
+ },
+ {
+  "date": "2026-12-10 10:30 EST",
+  "lane": "cowir-sprites",
+  "area": "art",
+  "decision": "Fold #446 art",
+  "value": "as drafted",
+  "why": "Rapid prototype; art no longer needs approval",
+  "ref": "#446",
+  "revert": "Revert the fold commit for #446"
+ },
+ {
+  "date": "2026-12-10 10:30 EST",
+  "lane": "cowir-autoheal",
+  "area": "auto-heal",
+  "decision": "Pray and Channel stay free outside battle; Auto-Heal may use them first as the cheapest option",
+  "value": "free + first choice",
+  "why": "Zero cost, so cheapest heal comes first",
+  "ref": "#525",
+  "revert": "Remove Pray/Channel from the auto-heal candidate list"
+ },
+ {
+  "date": "2026-12-10 10:30 EST",
+  "lane": "cowir-autoheal",
+  "area": "auto-heal",
+  "decision": "Regen only when nothing more urgent is pending and target is below 70% HP",
+  "value": "threshold 70% HP, lowest priority",
+  "why": "Avoid wasting MP and turns on Regen when someone needs urgent help",
+  "ref": "#525",
+  "revert": "Change the threshold constant or drop Regen from the list"
+ },
+ {
+  "date": "2026-12-10 10:30 EST",
+  "lane": "cowir-autoheal",
+  "area": "auto-heal",
+  "decision": "Esuna priority: Doomed first, then silenced healer, then other ailments (poison etc.)",
+  "value": "Doomed > silenced healer > other",
+  "why": "Doom is fatal and a silenced healer blocks all further healing",
+  "ref": "#525",
+  "revert": "Reorder the Esuna priority list"
+ },
+ {
+  "date": "2026-12-10 10:30 EST",
+  "lane": "cowir-autoheal",
+  "area": "auto-heal",
+  "decision": "No automatic Ether use; MP items stay manual",
+  "value": "never auto-use Ethers",
+  "why": "Keeps scarce items under player control",
+  "ref": "#525",
+  "revert": "Allow Ethers in auto-heal item list"
+ },
+ {
+  "date": "2026-12-10 10:30 EST",
+  "lane": "cowir-autoheal",
+  "area": "auto-heal",
+  "decision": "Raise goes before heal when a member is down",
+  "value": "Raise > Heal",
+  "why": "A downed member contributes nothing; healing others first is worse",
+  "ref": "#525",
+  "revert": "Swap the order in the auto-heal priority"
+ }
+]
