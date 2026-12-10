@@ -548,5 +548,15 @@
   "why": "old takes repeated the line (Whisper: 'I'll take it. I'll...' / 'That happens. That happens.'); seed 7 scores 1.000 on both, no clipped tail",
   "ref": "lane/sfx-two-hero-lines-said-once @ 1f000fd64",
   "revert": "git revert 1f000fd64"
+ },
+ {
+  "date": "2026-12-10 17:32",
+  "lane": "cowir-autogrind",
+  "area": "autogrind console",
+  "decision": "permadeath toggle caption with a pad names the L/R shoulders that open the options ring, drops [P]",
+  "value": "'<L>/<R> OPTIONS / PERMADEATH: ON|OFF' (keyboard keeps 'OPTIONS / [P] PERMADEATH')",
+  "why": "a pad has no P key; the hint strip under it already names the shoulders for OPTIONS, so the button now agrees with it",
+  "ref": "lane/the-grind-permadeath-button-names-the-pad deb1227dd",
+  "revert": "restore the literal in AutogrindUI._build_footer and _toggle_w"
  }
 ]
