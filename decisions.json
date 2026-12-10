@@ -278,5 +278,15 @@
   "why": "name box and voice-blip pitch (hashed from speaker) changed between the boss's scenes",
   "ref": "#559 50a8fc026",
   "revert": "revert #559"
+ },
+ {
+  "date": "2026-12-10 10:30",
+  "lane": "cowir-story",
+  "area": "naming",
+  "decision": "Inn greetings name the sign's inn",
+  "value": "Harmonia 'Sleepy Slime', Maple Heights 'Mom's Guest Room', Brasston 'Cog & Pillow' (was Silver Harp / Extended Stay / Brass Cog)",
+  "why": "sign outside and greeting inside disagreed; Sleepy Slime matches prologue, Marta's intro, W6 ending",
+  "ref": "#556 71608b2c5",
+  "revert": "revert #556"
  }
 ]
