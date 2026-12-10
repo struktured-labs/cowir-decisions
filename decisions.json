@@ -318,5 +318,15 @@
   "why": "main already has the 24k -ar 22050 change; the branch conflicts with main in deploy_web/make_web_audio/make_web_stage/publish_all",
   "ref": "PR #455",
   "revert": "gh pr reopen 455"
+ },
+ {
+  "date": "2026-12-10 10:59",
+  "lane": "cowir-main",
+  "area": "fold",
+  "decision": "Start the .876 gate over one flaky pre-gate guard",
+  "value": "proceed",
+  "why": "test_an_open_boss_line_never_holds_an_autobattle_fight CONTROL depends on a random turbo fight reaching low HP; green in attempt 1 on identical src/test and 3/3 green on re-run",
+  "ref": "fold/v3.33.876 e184ee335; tmp/flake876_*.log",
+  "revert": "Hold the fold until that file's CONTROL is made deterministic"
  }
 ]
