@@ -228,5 +228,15 @@
   "why": "Its new selftest arms 23a/23c fail whenever they run inside a fold chain (they pass on their own), which stopped the .876 pre-gate",
   "ref": "fold/v3.33.876 e184ee335; PR #597",
   "revert": "Re-add deploy-box-busy-names-a-test-run:aabde10a1 to the fold list"
+ },
+ {
+  "date": "2026-12-10 10:30",
+  "lane": "cowir-story",
+  "area": "muses",
+  "decision": "Muse petition lines (six)",
+  "value": "Glissy/Basso/Stacc/Rubato/Tutti/Caesura get own-voice lines replacing [PLACEHOLDER] stand-ins",
+  "why": "placeholders shipped to players; each line names its status effect in the Muse's personality",
+  "ref": "#599 bf3276d5d",
+  "revert": "revert #599 (restores [PLACEHOLDER] lines in data/muses.json)"
  }
 ]
