@@ -218,5 +218,15 @@
   "why": "Shape (d) alone leaves a 99 px name column beside the enemy panel at 200%, so every ability name wraps into fragments; the panel is only covered while choosing an ability",
   "ref": "branch lane/controller-428-option-a (cb272a73f), supersedes #428",
   "revert": "Ship #428 (lane/controller-862-stack) instead, or remove _ability_list_covers_enemies() in Win98Menu.gd"
+ },
+ {
+  "date": "2026-12-10 10:30",
+  "lane": "cowir-main",
+  "area": "fold",
+  "decision": "Drop #597 (box_busy test-run label) from .876",
+  "value": "dropped; re-folds in .877 once its selftest passes inside a fold",
+  "why": "Its new selftest arms 23a/23c fail whenever they run inside a fold chain (they pass on their own), which stopped the .876 pre-gate",
+  "ref": "fold/v3.33.876 e184ee335; PR #597",
+  "revert": "Re-add deploy-box-busy-names-a-test-run:aabde10a1 to the fold list"
  }
 ]
