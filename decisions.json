@@ -328,5 +328,15 @@
   "why": "test_an_open_boss_line_never_holds_an_autobattle_fight CONTROL depends on a random turbo fight reaching low HP; green in attempt 1 on identical src/test and 3/3 green on re-run",
   "ref": "fold/v3.33.876 e184ee335; tmp/flake876_*.log",
   "revert": "Hold the fold until that file's CONTROL is made deterministic"
+ },
+ {
+  "date": "2026-12-10 11:29",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "remove superseded Cleric take hero_line_cleric_0146",
+  "value": "deleted: manifest entry, ogg, .import, KNOWN exemption",
+  "why": "one-clip W5ch3 speech superseded by 0177-0180 when the scene split; no dialogue shows its text; it only lived on a test exemption awaiting a ruling",
+  "ref": "lane/sfx-the-superseded-cleric-take-is-gone @ 9f335eb1b",
+  "revert": "git revert 9f335eb1b"
  }
 ]
