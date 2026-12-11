@@ -748,5 +748,15 @@
   "why": "Both Ironhaven signs route to the one inn_interior room, which knows only the village, so the old forge-only line greeted a Miner's Tavern guest without naming it; new guard test_a_shared_inn_room_greets_every_door pins every door of a shared room",
   "ref": "PR #626 @ 67db42323",
   "revert": "restore the old ironhaven greeting in data/inn_dialogue.json and drop the test file"
+ },
+ {
+  "date": "2026-12-11 03:30",
+  "lane": "cowir-sfx",
+  "area": "voice-manifest",
+  "decision": "a re-recorded party bark keeps its TEXT source_sha",
+  "value": "take_source_sha: party_barks -> sha256(text)[:16]; cutscene lines keep the audio hash",
+  "why": "test_party_voice_pack_regression compares a bark's source_sha with a hash of its line; #621's recast wrote an audio hash and reddened 8 barks in pre_ready_guards",
+  "ref": "PR #621 @ 209fac5fd",
+  "revert": "revert 209fac5fd"
  }
 ]
