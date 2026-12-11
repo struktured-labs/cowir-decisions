@@ -678,5 +678,15 @@
   "why": "NO CLIP invited recording lines that wait on the Harry ruling",
   "ref": "https://github.com/struktured-labs/cowardly-irregular/pull/624",
   "revert": "git revert the three commits on lane/sfx-the-bark-audit-names-who-waits-on-harry"
+ },
+ {
+  "date": "2026-12-10 23:51",
+  "lane": "web",
+  "area": "tesla-load",
+  "decision": "low-memory worker opt-in only",
+  "value": "cowirLowMemoryDevice() true only for ?lowmem=1 page URL",
+  "why": "Tesla re-downloaded 308 MB per visit and froze on load; lowmem bought nothing under a 1950 MB cap (grokbot tmp/web-tesla-load)",
+  "ref": "lane/web-tesla-cache 6a3f3da4f",
+  "revert": "git revert 6a3f3da4f"
  }
 ]
