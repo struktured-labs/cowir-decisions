@@ -868,5 +868,15 @@
   "why": "re-recording ~43 under-bar barks by hand-copied keys is error-prone; --recast refuses Fighter anyway",
   "ref": "lane/sfx-the-bark-audit-hands-over-its-recast @ 4b925782b",
   "revert": "revert 4b925782b"
+ },
+ {
+  "date": "2026-12-11 09:29",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "ship .879",
+  "value": "v3.33.879-alpha @ 20bc40350, 16 tips",
+  "why": "gate green 20160/0, Scripts==authored, adhoc pre-audit clean; green folds always publish (Carmelo)",
+  "ref": "intercom 32337",
+  "revert": "re-tag a fix; never force-push"
  }
 ]
