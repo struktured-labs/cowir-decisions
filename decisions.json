@@ -1048,5 +1048,15 @@
   "why": "one 8s look missed a weak box still loading; scripted lines until the 30s re-probe",
   "ref": "lane/ai-a-slow-local-model-is-still-found",
   "revert": "revert ea37cce7f"
+ },
+ {
+  "date": "2026-12-11 18:37",
+  "lane": "cowir-autogrind",
+  "area": "autogrind console",
+  "decision": "a refusal's options route names the pad's shoulders",
+  "value": "LB/RB OPTIONS ▸ <row> with a pad; [E]/[D], or OPTIONS ▸ <row> on keyboard",
+  "why": "a pad has no E/D key and OPTIONS named no button; matches the hint strip and #618",
+  "ref": "#649",
+  "revert": "revert b01d766da's parent af3d00bd3"
  }
 ]
