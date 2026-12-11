@@ -918,5 +918,15 @@
   "why": "fixed (-8,-34) put the ! 6 px left of centre and its box 6 px into the sprite; matches the elite tell",
   "ref": "71140fefc",
   "revert": "revert 0af4a7c05 71140fefc"
+ },
+ {
+  "date": "2026-12-11 11:41",
+  "lane": "cowir-battle",
+  "area": "tests",
+  "decision": "music mechanics ON-path battle smoke",
+  "value": "3 turbo autobattle fights through BattleScene with #502 forced on: danger, battle_ghost_v1, Rat King + forced cameo; control = latched stem",
+  "why": "mechanics are off under GUT and no test played a whole battle with them on; found nothing broken",
+  "ref": "PR #641 @ 5d532520d",
+  "revert": "revert 5d532520d 2cd9c8d9d"
  }
 ]
