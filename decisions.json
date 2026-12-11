@@ -728,5 +728,15 @@
   "why": "gate EC=0 3537/3537 failing 0; Carmelo in my chat: green builds always go on itch; .878 carries .877",
   "ref": "v3.33.878-alpha",
   "revert": "no force-push: revert-commit on main; itch: republish v3.33.877-alpha"
+ },
+ {
+  "date": "2026-12-11 02:43",
+  "lane": "cowir-music",
+  "area": "tests",
+  "decision": "deferred-area test starts from real silence",
+  "value": "before_each clears _music_player.stream",
+  "why": "stop_music keeps .stream, so a prior file's cave bed made the CONTROL read before==after (order-dependent red)",
+  "ref": "PR #627",
+  "revert": "drop the stream=null line from before_each"
  }
 ]
