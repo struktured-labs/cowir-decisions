@@ -828,5 +828,15 @@
   "why": "TextScale.scaled(14) inside a Text-Size-scaled panel drew the help 1.75x its share at 200%",
   "ref": "PR #634 @ 28b5eff29",
   "revert": "git revert 28b5eff29"
+ },
+ {
+  "date": "2026-12-11 06:17",
+  "lane": "cowir-story",
+  "area": "quest-log",
+  "decision": "Quest Log names the strip-mall giver Surplus Teen",
+  "value": "world2_configuration_pending giver.display_name: Surplus Teen (was Medieval Surplus Teenager)",
+  "why": "The log's 'from X' was the only place the player met that name; the nameplate and every speaker label say Surplus Teen. New guard test_a_quest_giver_is_named_as_the_world_names_them: every _create_npc-spawned giver is logged by its nameplate or a speaker in its own quest",
+  "ref": "PR #630 @ 518d34475",
+  "revert": "set display_name back in data/quests/world2_configuration_pending.json and drop the test file"
  }
 ]
