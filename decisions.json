@@ -908,5 +908,15 @@
   "why": "the old text claimed nobody knew a healing spell right after Recreatio was cast",
   "ref": "feat/auto-heal 0a32f5052 #525",
   "revert": "drop the _regen_misses_the_low branches"
+ },
+ {
+  "date": "2026-12-11 11:26",
+  "lane": "cowir-overworld",
+  "area": "exploration",
+  "decision": "Roamer mood tell centred on its head",
+  "value": "centre-aligned, reset_size, box bottom at the sprite top (-FRAME_H/2)",
+  "why": "fixed (-8,-34) put the ! 6 px left of centre and its box 6 px into the sprite; matches the elite tell",
+  "ref": "71140fefc",
+  "revert": "revert 0af4a7c05 71140fefc"
  }
 ]
