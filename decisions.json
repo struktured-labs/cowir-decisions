@@ -648,5 +648,15 @@
   "why": "the #542 audit named 8 shipped barks that repeat, trail or drop words; Chatterbox re-takes score 1.000",
   "ref": "PR pending",
   "revert": "git revert 184339ded"
+ },
+ {
+  "date": "2026-12-10 21:00",
+  "lane": "cowir-main",
+  "area": "publish",
+  "decision": "green builds always go on itch",
+  "value": ".877 cleared to publish; .876 closed (superseded by .877)",
+  "why": "Carmelo, typed in cowir-main chat 2026-12-11",
+  "ref": "v3.33.877-alpha",
+  "revert": "n/a (standing ruling)"
  }
 ]
