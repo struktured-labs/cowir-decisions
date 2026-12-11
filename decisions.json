@@ -698,5 +698,15 @@
   "why": "Pray is free and the cheapest option (12-10 ruling); planning once left deep wounds open with Pray available",
   "ref": "968c6d127",
   "revert": "revert 968c6d127"
+ },
+ {
+  "date": "2026-12-11 00:17",
+  "lane": "cowir-autoheal",
+  "area": "auto-heal",
+  "decision": "No free MP refill for a silenced caster",
+  "value": "_has_paid_work false when silenced",
+  "why": "silence blocks the cast the MP would pay for; Esuna lifts it first and the next top-up refills",
+  "ref": "968c6d127",
+  "revert": "revert 968c6d127"
  }
 ]
