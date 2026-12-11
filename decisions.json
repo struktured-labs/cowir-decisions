@@ -768,5 +768,15 @@
   "why": "line stayed under the thinking dots until the reply; cutscenes 31915",
   "ref": "#628",
   "revert": "revert ec27039ea"
+ },
+ {
+  "date": "2026-12-11 04:04",
+  "lane": "cowir-controller",
+  "area": "input-hints",
+  "decision": "Submenu footers re-derive on pad/binding change via a shared watcher",
+  "value": "PadCaptionRefresh.watch(self, _build_ui) in Abilities/Equipment/Items/Jobs/QuestLog",
+  "why": "Footers named a pad that had left or old bindings; one mechanism instead of N handlers, rebuild is already each screen's redraw",
+  "ref": "PR #629 @ 24c4d17f7",
+  "revert": "git revert the PR's commits"
  }
 ]
