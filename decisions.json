@@ -708,5 +708,15 @@
   "why": "silence blocks the cast the MP would pay for; Esuna lifts it first and the next top-up refills",
   "ref": "968c6d127",
   "revert": "revert 968c6d127"
+ },
+ {
+  "date": "2026-12-11 00:57",
+  "lane": "cowir-sfx",
+  "area": "tools",
+  "decision": "bark audit truncates scores instead of rounding",
+  "value": "int(got*100)/100 in audit_barks",
+  "why": "a 0.947 take printed as 0.95 while listed under the 0.95 bar",
+  "ref": "https://github.com/struktured-labs/cowardly-irregular/pull/624",
+  "revert": "git revert 39a828af7"
  }
 ]
