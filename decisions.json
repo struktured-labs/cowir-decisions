@@ -778,5 +778,15 @@
   "why": "Footers named a pad that had left or old bindings; one mechanism instead of N handlers, rebuild is already each screen's redraw",
   "ref": "PR #629 @ 24c4d17f7",
   "revert": "git revert the PR's commits"
+ },
+ {
+  "date": "2026-12-11 04:20",
+  "lane": "cowir-battle",
+  "area": "tests",
+  "decision": "boss-line CONTROL survives a one-blow kill",
+  "value": "Rat King 1M max HP at 35% in the test; 1 HP from the frame loop once he has spoken",
+  "why": "one 200-attack blow killed him from 35% before the line (.878 try3); dropping HP inside the tip raced the spoken flag",
+  "ref": "PR #631 @ c096c7b52",
+  "revert": "revert c096c7b52 54b13f35d"
  }
 ]
