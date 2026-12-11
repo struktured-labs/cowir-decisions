@@ -758,5 +758,15 @@
   "why": "test_party_voice_pack_regression compares a bark's source_sha with a hash of its line; #621's recast wrote an audio hash and reddened 8 barks in pre_ready_guards",
   "ref": "PR #621 @ 209fac5fd",
   "revert": "revert 209fac5fd"
+ },
+ {
+  "date": "2026-12-11 04:03",
+  "lane": "ai",
+  "area": "llm-dialogue",
+  "decision": "a lifted NPC line re-seats when its choice menu closes",
+  "value": "seat_held_box after menu free",
+  "why": "line stayed under the thinking dots until the reply; cutscenes 31915",
+  "ref": "#628",
+  "revert": "revert ec27039ea"
  }
 ]
