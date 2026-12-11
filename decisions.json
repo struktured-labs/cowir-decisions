@@ -848,5 +848,15 @@
   "why": "Recreatio is self-only; a spell-less member lower than its caster ended the stage and the caster was never regened",
   "ref": "feat/auto-heal 820114016 #525",
   "revert": "restore 'if r.is_empty(): return' in _regen_the_low"
+ },
+ {
+  "date": "2026-12-11 07:23",
+  "lane": "cowir-sfx",
+  "area": "voice-audit",
+  "decision": "the bark Whisper cache keys on the take's audio, not source_sha",
+  "value": "bark_take: sha256(clip bytes)[:16], source_sha only when the clip is absent",
+  "why": "a bark's source_sha hashes its text, so a re-record kept the old take's transcript in the audit",
+  "ref": "PR #637 @ 766d60048",
+  "revert": "revert 766d60048"
  }
 ]
