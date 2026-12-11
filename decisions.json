@@ -988,5 +988,15 @@
   "why": ".880's load-wait died with the reboot/session and never said so; detach + EC line",
   "ref": "PR #645",
   "revert": "don't fold it; arm chains by hand"
+ },
+ {
+  "date": "2026-12-11 16:53",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "ship .880",
+  "value": "v3.33.880-alpha @ f882ecd3a, 8 tips",
+  "why": "gate green 20169/0, Scripts==authored, adhoc pre-audit clean; green folds always publish",
+  "ref": "intercom 32526",
+  "revert": "re-tag a fix; never force-push"
  }
 ]
