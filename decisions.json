@@ -718,5 +718,15 @@
   "why": "a 0.947 take printed as 0.95 while listed under the 0.95 bar",
   "ref": "https://github.com/struktured-labs/cowardly-irregular/pull/624",
   "revert": "git revert 39a828af7"
+ },
+ {
+  "date": "2026-12-11 02:02",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "ship .878 and publish it to itch",
+  "value": "v3.33.878-alpha @ 641aa4edd; publish_detached --read-back",
+  "why": "gate EC=0 3537/3537 failing 0; Carmelo in my chat: green builds always go on itch; .878 carries .877",
+  "ref": "v3.33.878-alpha",
+  "revert": "no force-push: revert-commit on main; itch: republish v3.33.877-alpha"
  }
 ]
