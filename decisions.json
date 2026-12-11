@@ -658,5 +658,15 @@
   "why": "Carmelo, typed in cowir-main chat 2026-12-11",
   "ref": "v3.33.877-alpha",
   "revert": "n/a (standing ruling)"
+ },
+ {
+  "date": "2026-12-10 21:55",
+  "lane": "cowir-sfx",
+  "area": "tools",
+  "decision": "bark audit re-execs under the Whisper venv on a cache miss",
+  "value": "bark_heard calls ensure_whisper_runtime when any bark is uncached",
+  "why": "--audit-barks crashed with ModuleNotFoundError from a plain shell; render already re-execs this way",
+  "ref": "https://github.com/struktured-labs/cowardly-irregular/pull/622",
+  "revert": "git revert 2fbe1342b a225e0d7c"
  }
 ]
