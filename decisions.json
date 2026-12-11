@@ -628,5 +628,15 @@
   "why": "at 150-200% one worst-case box outgrew the room above the turn-order card (627 vs 490, log hidden); scrolling is the panel's existing design, words read better than symbols",
   "ref": "PR #619 @ 7cf491de7",
   "revert": "revert 7cf491de7 (and 3b2c555df for the font scaling)"
+ },
+ {
+  "date": "2026-12-10 19:41",
+  "lane": "ai",
+  "area": "llm-dialogue",
+  "decision": "LLM NPC choice menu clears the held NPC line",
+  "value": "DynamicConversation runs CutsceneDirector.place_choice_menu after present(); NPCDialogue forwards held_text_rect/lift_held_box",
+  "why": "At 200% Text Size the conversation menu covered the line it answers; #590 fixed only story choices",
+  "ref": "84138ba55",
+  "revert": "git revert 84138ba55"
  }
 ]
