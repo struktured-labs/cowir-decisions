@@ -1028,5 +1028,15 @@
   "why": "A new game could walk into an escape-disabled L-high Masterite before its quest is even offerable (quests gate on the Rat King) and Retry looped it. Same gate the Sandrift Warden uses; set in the same pending_boss_defeat as the quest's cutscene flag. Was parked for an OK; rule 31714 lifts that",
   "ref": "PR #453 @ 10705fb48",
   "revert": "drop the two prereq_flag lines and the test's new arms"
+ },
+ {
+  "date": "2026-12-11 18:14",
+  "lane": "overworld",
+  "area": "exploration",
+  "decision": "world interact prompts centre on their prop",
+  "value": "Mode7Prompt.style_interact_prompt: width to text, centred on owner origin, grow BOTH",
+  "why": "8 of 12 prompts sat 10-31 px right of their prop because text wider than the fixed box grew it right; all authored boxes were centred on the origin",
+  "ref": "#647 @ 559397364",
+  "revert": "revert 559397364"
  }
 ]
