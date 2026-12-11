@@ -928,5 +928,15 @@
   "why": "mechanics are off under GUT and no test played a whole battle with them on; found nothing broken",
   "ref": "PR #641 @ 5d532520d",
   "revert": "revert 5d532520d 2cd9c8d9d"
+ },
+ {
+  "date": "2026-12-11 12:01",
+  "lane": "cowir-controller",
+  "area": "input-hints",
+  "decision": "Boss selector, Party Status and Status footers rebuild on pad connect/disconnect/rebind",
+  "value": "PadCaptionRefresh.watch in _build_ui",
+  "why": "a footer naming the pad went stale until the screen was reopened; same mechanism #629 put on five menus",
+  "ref": "#642",
+  "revert": "drop the watch line from the three _build_ui"
  }
 ]
