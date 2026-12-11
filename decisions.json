@@ -1018,5 +1018,15 @@
   "why": "The Mundane Sprawl has no VillageShop and no door into a shop room; the shops are in Maple Heights. New guard test_an_overworld_sign_promises_only_shops_it_has (55 signs, 6 overworlds)",
   "ref": "PR #643 @ 6c849486f",
   "revert": "restore the sign text and drop the test file"
+ },
+ {
+  "date": "2026-12-11 18:13",
+  "lane": "cowir-story",
+  "area": "w1-bosses",
+  "decision": "Arbiter and Curator wait for the Rat King (#406)",
+  "value": "GrimhollowVillage arbiter.prereq_flag + IronhavenVillage curator.prereq_flag = cave_rat_king_defeated",
+  "why": "A new game could walk into an escape-disabled L-high Masterite before its quest is even offerable (quests gate on the Rat King) and Retry looped it. Same gate the Sandrift Warden uses; set in the same pending_boss_defeat as the quest's cutscene flag. Was parked for an OK; rule 31714 lifts that",
+  "ref": "PR #453 @ 10705fb48",
+  "revert": "drop the two prereq_flag lines and the test's new arms"
  }
 ]
