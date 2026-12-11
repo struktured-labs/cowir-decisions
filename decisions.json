@@ -838,5 +838,15 @@
   "why": "The log's 'from X' was the only place the player met that name; the nameplate and every speaker label say Surplus Teen. New guard test_a_quest_giver_is_named_as_the_world_names_them: every _create_npc-spawned giver is logged by its nameplate or a speaker in its own quest",
   "ref": "PR #630 @ 518d34475",
   "revert": "set display_name back in data/quests/world2_configuration_pending.json and drop the test file"
+ },
+ {
+  "date": "2026-12-11 07:22",
+  "lane": "cowir-autoheal",
+  "area": "auto-heal",
+  "decision": "Regen stage passes over an out-of-reach member",
+  "value": "skip and try the next lowest (was: end the stage)",
+  "why": "Recreatio is self-only; a spell-less member lower than its caster ended the stage and the caster was never regened",
+  "ref": "feat/auto-heal 820114016 #525",
+  "revert": "restore 'if r.is_empty(): return' in _regen_the_low"
  }
 ]
