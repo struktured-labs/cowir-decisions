@@ -888,5 +888,15 @@
   "why": "fonts were TextScale.scaled inside a scaled panel: 200% overflowed, 80% half size",
   "ref": "PR #431 @ c4ed3afc2",
   "revert": "revert c4ed3afc2"
+ },
+ {
+  "date": "2026-12-11 10:49",
+  "lane": "cowir-story",
+  "area": "npc-names",
+  "decision": "Quest givers' nameplates match the name their quest speaks under",
+  "value": "NodePrime FIREWALL-ALPHA -> Firewall Attendant; MapleHeights Carriers Reg -> Mail Carrier Reg",
+  "why": "Quest, cutscenes and Quest Log all said Firewall Attendant / Mail Carrier; only the nameplate differed, so the player met two names for one person. Both are guard-archetype, so art and face/body pair are unchanged. New guard test_a_quest_giver_speaks_under_the_name_over_their_head",
+  "ref": "PR #636 @ b1945c506",
+  "revert": "restore the two _create_npc names and the two test names, drop the new test"
  }
 ]
