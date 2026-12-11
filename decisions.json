@@ -998,5 +998,15 @@
   "why": "gate green 20169/0, Scripts==authored, adhoc pre-audit clean; green folds always publish",
   "ref": "intercom 32526",
   "revert": "re-tag a fix; never force-push"
+ },
+ {
+  "date": "2026-12-11 17:51",
+  "lane": "cowir-controller",
+  "area": "input-hints",
+  "decision": "Theater (CutsceneGallery) footer rebuilds on pad connect/disconnect/rebind",
+  "value": "PadCaptionRefresh.watch -> _refresh_for_pad (_build_ui + _update_display)",
+  "why": "footer kept naming the old pad; _build_ui alone would leave the list and count empty",
+  "ref": "lane/controller-theater-footer-follows-the-pad",
+  "revert": "drop the watch line and _refresh_for_pad"
  }
 ]
