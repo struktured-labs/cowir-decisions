@@ -948,5 +948,15 @@
   "why": "an empty account answers 429 and was slept on 3x then failed with no reason (rogue hit_<world>, 2026-12-10)",
   "ref": "PR #644 @ 11fdb3820",
   "revert": "revert 11fdb3820"
+ },
+ {
+  "date": "2026-12-11 15:46",
+  "lane": "cowir-battle",
+  "area": "issues",
+  "decision": "close #405",
+  "value": "closed",
+  "why": "932c66f95 fixed it in .866 with a regression test; the issue was never closed",
+  "ref": "gh#405",
+  "revert": "gh issue reopen 405"
  }
 ]
