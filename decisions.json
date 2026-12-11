@@ -968,5 +968,15 @@
   "why": "#397 Dark Knight case: the interim redirect healed Last Stand allies out of their bonus; full editable fallback rules are still the larger #397 work",
   "ref": "lane/battle-a-wasted-heal-spares-a-last-stand-ally@1eb9b387d",
   "revert": "revert the needing.filter line in _smart_retarget_heal"
+ },
+ {
+  "date": "2026-12-11 16:17",
+  "lane": "cowir-battle",
+  "area": "heal-fallback",
+  "decision": "Last Stand redirect skip has a 10% HP danger floor",
+  "value": "LOW_HP_KIT_REDIRECT_FLOOR_PCT=10",
+  "why": "cowir-adhoc 32509: skipping at any HP lets a 1 HP ally die while the heal holds; a floor keeps the bonus zone (10-25%) intact",
+  "ref": "lane/battle-a-wasted-heal-spares-a-last-stand-ally@b13535843",
+  "revert": "set the const to 0"
  }
 ]
