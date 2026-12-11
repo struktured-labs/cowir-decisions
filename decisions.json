@@ -688,5 +688,15 @@
   "why": "Tesla re-downloaded 308 MB per visit and froze on load; lowmem bought nothing under a 1950 MB cap (grokbot tmp/web-tesla-load)",
   "ref": "lane/web-tesla-cache 6a3f3da4f",
   "revert": "git revert 6a3f3da4f"
+ },
+ {
+  "date": "2026-12-11 00:17",
+  "lane": "cowir-autoheal",
+  "area": "auto-heal",
+  "decision": "Heal stage re-plans after each free Pray/Channel refill",
+  "value": "loop top-up+plan+cast while party HP rises, max 64 rounds",
+  "why": "Pray is free and the cheapest option (12-10 ruling); planning once left deep wounds open with Pray available",
+  "ref": "968c6d127",
+  "revert": "revert 968c6d127"
  }
 ]
