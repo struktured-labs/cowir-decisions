@@ -788,5 +788,15 @@
   "why": "one 200-attack blow killed him from 35% before the line (.878 try3); dropping HP inside the tip raced the spoken flag",
   "ref": "PR #631 @ c096c7b52",
   "revert": "revert c096c7b52 54b13f35d"
+ },
+ {
+  "date": "2026-12-11 04:38",
+  "lane": "cowir-overworld",
+  "area": "exploration",
+  "decision": "Quest marker draws over the sprites",
+  "value": "pin_above_sprites(_quest_marker), same layer as the name label; stays a child of its NPC",
+  "why": "the player or a prop in front of the giver covered the !/?; position still marks the NPC",
+  "ref": "6a444cd46",
+  "revert": "revert 6a444cd46"
  }
 ]
