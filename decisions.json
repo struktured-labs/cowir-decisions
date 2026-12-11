@@ -898,5 +898,15 @@
   "why": "Quest, cutscenes and Quest Log all said Firewall Attendant / Mail Carrier; only the nameplate differed, so the player met two names for one person. Both are guard-archetype, so art and face/body pair are unchanged. New guard test_a_quest_giver_speaks_under_the_name_over_their_head",
   "ref": "PR #636 @ b1945c506",
   "revert": "restore the two _create_npc names and the two test names, drop the new test"
+ },
+ {
+  "date": "2026-12-11 11:11",
+  "lane": "cowir-autoheal",
+  "area": "auto-heal",
+  "decision": "Regen reach wording",
+  "value": "summary and refusal say 'Regen is kept for anyone below 70% HP, and no one's Regen reaches who is.' when only a self-only Regen is known and the low member is someone else",
+  "why": "the old text claimed nobody knew a healing spell right after Recreatio was cast",
+  "ref": "feat/auto-heal 0a32f5052 #525",
+  "revert": "drop the _regen_misses_the_low branches"
  }
 ]
