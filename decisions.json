@@ -608,5 +608,15 @@
   "why": "24px arrow box hung 8px below the 32px tile; glyph sat ~6px low. Kept the arrow out of Text Size: it is a tile icon, not text",
   "ref": "PR #617 @ e8382be22",
   "revert": "revert e8382be22"
+ },
+ {
+  "date": "2026-12-10 19:04",
+  "lane": "cowir-autoheal",
+  "area": "auto-heal",
+  "decision": "Pray/Channel top-up only for a caster with pending paid work",
+  "value": "refill iff a heal/revive/cleanse/regen spell has a valid target now",
+  "why": "refilling idle casters burns turns/feedback for nothing and reports MP restored that was never needed",
+  "ref": "bf4798483",
+  "revert": "revert bf4798483"
  }
 ]
