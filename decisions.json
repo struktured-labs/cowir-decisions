@@ -738,5 +738,15 @@
   "why": "stop_music keeps .stream, so a prior file's cave bed made the CONTROL read before==after (order-dependent red)",
   "ref": "PR #627",
   "revert": "drop the stream=null line from before_each"
+ },
+ {
+  "date": "2026-12-11 03:29",
+  "lane": "cowir-story",
+  "area": "inn-dialogue",
+  "decision": "Ironhaven greeting names both inn signs",
+  "value": "ironhaven greeting: Ironclad Inn, Miner's Tavern: two signs, same beds. The forge keeps them warm whether you asked or not.",
+  "why": "Both Ironhaven signs route to the one inn_interior room, which knows only the village, so the old forge-only line greeted a Miner's Tavern guest without naming it; new guard test_a_shared_inn_room_greets_every_door pins every door of a shared room",
+  "ref": "PR #626 @ 67db42323",
+  "revert": "restore the old ironhaven greeting in data/inn_dialogue.json and drop the test file"
  }
 ]
