@@ -1038,5 +1038,15 @@
   "why": "8 of 12 prompts sat 10-31 px right of their prop because text wider than the fixed box grew it right; all authored boxes were centred on the origin",
   "ref": "#647 @ 559397364",
   "revert": "revert 559397364"
+ },
+ {
+  "date": "2026-12-11 18:36",
+  "lane": "ai",
+  "area": "llm-local-model",
+  "decision": "poll a started local model until it answers",
+  "value": "every 4s up to 90s",
+  "why": "one 8s look missed a weak box still loading; scripted lines until the 30s re-probe",
+  "ref": "lane/ai-a-slow-local-model-is-still-found",
+  "revert": "revert ea37cce7f"
  }
 ]
