@@ -938,5 +938,15 @@
   "why": "a footer naming the pad went stale until the screen was reopened; same mechanism #629 put on five menus",
   "ref": "#642",
   "revert": "drop the watch line from the three _build_ui"
+ },
+ {
+  "date": "2026-12-11 15:22",
+  "lane": "cowir-sprites",
+  "area": "tools",
+  "decision": "gpt-image: billing refusal checked before the 429 rate arm",
+  "value": "call_gpt + 4 copies raise at once on billing/quota/credit; new --selftest on regen_archetype_portraits",
+  "why": "an empty account answers 429 and was slept on 3x then failed with no reason (rogue hit_<world>, 2026-12-10)",
+  "ref": "PR #644 @ 11fdb3820",
+  "revert": "revert 11fdb3820"
  }
 ]
