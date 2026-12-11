@@ -808,5 +808,15 @@
   "why": "a bar that holds one Esuna/Regen stopped after one cast while free Pray could refill; same shape as the heal-stage round fix",
   "ref": "feat/auto-heal 1e5fb3414 #525",
   "revert": "drop the _top_up_mp line before _cast_for in the cleanse loop and in _regen_the_low"
+ },
+ {
+  "date": "2026-12-11 05:05",
+  "lane": "cowir-battle",
+  "area": "ui-text-size",
+  "decision": "log reposition refits the enemy list first",
+  "value": "_reposition_battle_log_panel_now calls _fit_enemy_scroll before budgeting the log",
+  "why": "the list's cap reserves the log chrome but only refit when the list changed; a later-grown header hid the log (.878 drop)",
+  "ref": "PR #619 @ 64d7d81cb",
+  "revert": "revert 64d7d81cb 9475c8d7a"
  }
 ]
