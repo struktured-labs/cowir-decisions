@@ -638,5 +638,15 @@
   "why": "At 200% Text Size the conversation menu covered the line it answers; #590 fixed only story choices",
   "ref": "84138ba55",
   "revert": "git revert 84138ba55"
+ },
+ {
+  "date": "2026-12-10 20:15",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "re-record eight broken party barks; --recast takes bark keys",
+  "value": "lane/sfx-a-bark-can-be-recorded-again@184339ded",
+  "why": "the #542 audit named 8 shipped barks that repeat, trail or drop words; Chatterbox re-takes score 1.000",
+  "ref": "PR pending",
+  "revert": "git revert 184339ded"
  }
 ]
