@@ -978,5 +978,15 @@
   "why": "cowir-adhoc 32509: skipping at any HP lets a 1 HP ally die while the heal holds; a floor keeps the bonus zone (10-25%) intact",
   "ref": "lane/battle-a-wasted-heal-spares-a-last-stand-ally@b13535843",
   "revert": "set the const to 0"
+ },
+ {
+  "date": "2026-12-11 16:43",
+  "lane": "cowir-main",
+  "area": "tools",
+  "decision": "chain_when_quiet.sh",
+  "value": "#645 @ 43f444cfb",
+  "why": ".880's load-wait died with the reboot/session and never said so; detach + EC line",
+  "ref": "PR #645",
+  "revert": "don't fold it; arm chains by hand"
  }
 ]
