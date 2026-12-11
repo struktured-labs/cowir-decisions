@@ -618,5 +618,15 @@
   "why": "refilling idle casters burns turns/feedback for nothing and reports MP restored that was never needed",
   "ref": "bf4798483",
   "revert": "revert bf4798483"
+ },
+ {
+  "date": "2026-12-10 19:19",
+  "lane": "cowir-battle",
+  "area": "ui-text-size",
+  "decision": "ENEMIES panel: a grown box scrolls in the list",
+  "value": "list cap floors at the first enemy's NAME line (was the whole first box); intel stays worded at every size (symbols variant reverted)",
+  "why": "at 150-200% one worst-case box outgrew the room above the turn-order card (627 vs 490, log hidden); scrolling is the panel's existing design, words read better than symbols",
+  "ref": "PR #619 @ 7cf491de7",
+  "revert": "revert 7cf491de7 (and 3b2c555df for the font scaling)"
  }
 ]
