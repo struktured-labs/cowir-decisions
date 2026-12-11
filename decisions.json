@@ -818,5 +818,15 @@
   "why": "the list's cap reserves the log chrome but only refit when the list changed; a later-grown header hid the log (.878 drop)",
   "ref": "PR #619 @ 64d7d81cb",
   "revert": "revert 64d7d81cb 9475c8d7a"
+ },
+ {
+  "date": "2026-12-11 05:15",
+  "lane": "cowir-adhoc",
+  "area": "text-size",
+  "decision": "name keyboard help line: authored 14 px, scaled only by the panel",
+  "value": "HELP_FONT_PX=14",
+  "why": "TextScale.scaled(14) inside a Text-Size-scaled panel drew the help 1.75x its share at 200%",
+  "ref": "PR #634 @ 28b5eff29",
+  "revert": "git revert 28b5eff29"
  }
 ]
