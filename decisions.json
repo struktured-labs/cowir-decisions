@@ -878,5 +878,15 @@
   "why": "gate green 20160/0, Scripts==authored, adhoc pre-audit clean; green folds always publish (Carmelo)",
   "ref": "intercom 32337",
   "revert": "re-tag a fix; never force-push"
+ },
+ {
+  "date": "2026-12-11 10:46",
+  "lane": "cowir-adhoc",
+  "area": "ui",
+  "decision": "New Game panel text scales once",
+  "value": "every panel font = PANEL_TEXT_PX 14; panel_scale is the only Text Size growth",
+  "why": "fonts were TextScale.scaled inside a scaled panel: 200% overflowed, 80% half size",
+  "ref": "PR #431 @ c4ed3afc2",
+  "revert": "revert c4ed3afc2"
  }
 ]
