@@ -798,5 +798,15 @@
   "why": "the player or a prop in front of the giver covered the !/?; position still marks the NPC",
   "ref": "6a444cd46",
   "revert": "revert 6a444cd46"
+ },
+ {
+  "date": "2026-12-11 05:01",
+  "lane": "cowir-autoheal",
+  "area": "auto-heal",
+  "decision": "free MP top-up before every Esuna and Regen cast",
+  "value": "per cast (was once per stage)",
+  "why": "a bar that holds one Esuna/Regen stopped after one cast while free Pray could refill; same shape as the heal-stage round fix",
+  "ref": "feat/auto-heal 1e5fb3414 #525",
+  "revert": "drop the _top_up_mp line before _cast_for in the cleanse loop and in _regen_the_low"
  }
 ]
