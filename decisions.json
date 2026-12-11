@@ -858,5 +858,15 @@
   "why": "a bark's source_sha hashes its text, so a re-record kept the old take's transcript in the audit",
   "ref": "PR #637 @ 766d60048",
   "revert": "revert 766d60048"
+ },
+ {
+  "date": "2026-12-11 07:53",
+  "lane": "cowir-sfx",
+  "area": "voice-audit",
+  "decision": "--audit-barks prints a ready --recast list",
+  "value": "recast_arg: voiced under-bar barks, worst first, Fighter excluded",
+  "why": "re-recording ~43 under-bar barks by hand-copied keys is error-prone; --recast refuses Fighter anyway",
+  "ref": "lane/sfx-the-bark-audit-hands-over-its-recast @ 4b925782b",
+  "revert": "revert 4b925782b"
  }
 ]
