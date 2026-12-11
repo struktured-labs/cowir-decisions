@@ -958,5 +958,15 @@
   "why": "932c66f95 fixed it in .866 with a regression test; the issue was never closed",
   "ref": "gh#405",
   "revert": "gh issue reopen 405"
+ },
+ {
+  "date": "2026-12-11 16:16",
+  "lane": "cowir-battle",
+  "area": "heal-fallback",
+  "decision": "a redirected heal skips allies whose equipped passive has an hp_below_N conditional",
+  "value": "skip, aimed heals unaffected, hold if nobody else hurt",
+  "why": "#397 Dark Knight case: the interim redirect healed Last Stand allies out of their bonus; full editable fallback rules are still the larger #397 work",
+  "ref": "lane/battle-a-wasted-heal-spares-a-last-stand-ally@1eb9b387d",
+  "revert": "revert the needing.filter line in _smart_retarget_heal"
  }
 ]
