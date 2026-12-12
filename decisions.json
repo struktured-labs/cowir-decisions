@@ -1458,5 +1458,15 @@
   "why": "the single-ally re-aim stacked a Mega Potion on the most hurt ally once per full ally (menu), and autobattle's one-ally list healed one ally",
   "ref": "lane/battle-a-mega-potion-heals-each-ally-once@0a4d0dbef",
   "revert": "drop is_group_heal_item in BattleManager._execute_item"
+ },
+ {
+  "date": "2026-12-12 12:14",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "--recast takes boss_line_* keys",
+  "value": "boss lines re-record in their recorded voice + delivery; refused when the server's tuning differs or is missing; Glacius refused",
+  "why": "16 audit-flagged boss lines had no way to be redone; re-voicing with different delivery would silently change the character",
+  "ref": "PR #682",
+  "revert": "revert 800f776e4"
  }
 ]
