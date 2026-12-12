@@ -1248,5 +1248,15 @@
   "why": "grind spent a Potion on a full ally and skipped misaimed Ethers/Plumes while billing AP; live re-aims or holds",
   "ref": "lane/battle-a-grind-item-follows-the-live-premise@d55b2c708",
   "revert": "revert the item arm in HeadlessBattleResolver._execute_action"
+ },
+ {
+  "date": "2026-12-12 03:14",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "ship .883",
+  "value": "v3.33.883-alpha @ 05293f0a7, 6 tips",
+  "why": "gate green 20212/0, Scripts==authored, adhoc pre-audit clean; green folds always publish",
+  "ref": "intercom",
+  "revert": "re-tag a fix; never force-push"
  }
 ]
