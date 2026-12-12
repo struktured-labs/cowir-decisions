@@ -1338,5 +1338,15 @@
   "why": "April signpost pass predates the redrawn W1 map: the cave is due west, the portal south-west, and the warning stood 50 cells from its cave. New guard test_a_w1_sign_points_where_it_names reads the shipped map",
   "ref": "PR #668 @ e3765d81b",
   "revert": "revert #668"
+ },
+ {
+  "date": "2026-12-12 07:09",
+  "lane": "overworld",
+  "area": "exploration",
+  "decision": "masterite titles and the save float stay centred",
+  "value": "MasteriteEncounter title and SavePoint confirm end with centre_on_owner",
+  "why": "all 19 masterite titles up to 71 px off, Game Saved! 19 px: box set before the font",
+  "ref": "lane/a-masterite-name-stays-over-its-masterite @ 3a58d665b",
+  "revert": "revert 3a58d665b"
  }
 ]
