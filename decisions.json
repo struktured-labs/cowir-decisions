@@ -1428,5 +1428,15 @@
   "why": "The W1 map puts the castle beside the cave, due north of Harmonia; the vista is drawn on Harmonia's top edge; the reveal turns the party up. Six unvoiced lines said east. New guard derives the direction from the map",
   "ref": "PR #675 @ 87e288823",
   "revert": "revert #675"
+ },
+ {
+  "date": "2026-12-12 11:19",
+  "lane": "cowir-cutscenes",
+  "area": "cutscene-staging",
+  "decision": "after_cave party faces Theron before 'Turn around'",
+  "value": "5 face_actor left after step 40",
+  "why": "the line asked them to turn while they already faced the way he sent them",
+  "ref": "dd71c1563",
+  "revert": "drop the five face_actor left steps"
  }
 ]
