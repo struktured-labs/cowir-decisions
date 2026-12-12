@@ -1468,5 +1468,15 @@
   "why": "16 audit-flagged boss lines had no way to be redone; re-voicing with different delivery would silently change the character",
   "ref": "PR #682",
   "revert": "revert 800f776e4"
+ },
+ {
+  "date": "2026-12-12 12:16",
+  "lane": "cowir-sprites",
+  "area": "art",
+  "decision": "repo job masters = Leo's current Drive masters",
+  "value": "Cleric/Fighter/Mage/Rogue .aseprite replaced byte-for-byte (md5 = Drive); export-excluded, no importer",
+  "why": "the tracked copies were March 1-3 frame stubs; currency audit flagged 4 every run; shipped PNGs already current (re-ingest = 0 byte change)",
+  "ref": "PR #683 @ bb1ce1742",
+  "revert": "revert bb1ce1742"
  }
 ]
