@@ -1278,5 +1278,15 @@
   "why": "hint kept naming the old pad; a bare _build_ui would stack a second list",
   "ref": "lane/controller-crystal-warp-follows-the-pad",
   "revert": "drop the watch and _refresh_for_pad"
+ },
+ {
+  "date": "2026-12-12 04:26",
+  "lane": "overworld",
+  "area": "exploration",
+  "decision": "the bar's own name stays over the bar",
+  "value": "VillageBar._setup_name_label ends with centre_on_owner",
+  "why": "The Dancing Lantern sat 32 px right; #666 had centred only the Enter prompt",
+  "ref": "#666 @ cd1844e3e",
+  "revert": "revert cd1844e3e"
  }
 ]
