@@ -1358,5 +1358,15 @@
   "why": "battle command labels live only in BattleScene.tscn; all draw today",
   "ref": "PR #672 @ 0cad4dd38",
   "revert": "revert 0cad4dd38"
+ },
+ {
+  "date": "2026-12-12 07:24",
+  "lane": "cowir-controller",
+  "area": "input-hints",
+  "decision": "Bestiary footer re-derives in place on pad connect/disconnect/rebind",
+  "value": "PadCaptionRefresh.watch -> _refresh_footer_for_pad (footer only, via _sync_scroll_hint)",
+  "why": "only the footer names the pad; a full rebuild would stack a second screen and drop sprite/scroll state",
+  "ref": "lane/controller-bestiary-footer-follows-the-pad",
+  "revert": "drop the watch, _refresh_footer_for_pad and _footer_base_text"
  }
 ]
