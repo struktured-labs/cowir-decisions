@@ -1128,5 +1128,15 @@
   "why": "grind paid 20 MP + AP raising nobody when the target was already up; live re-aims or holds (2026-10-03)",
   "ref": "lane/battle-a-grind-heal-follows-the-live-premise@418f9575a",
   "revert": "drop the revive kind from HeadlessBattleResolver._premise_kind"
+ },
+ {
+  "date": "2026-12-11 21:24",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "ship .881",
+  "value": "v3.33.881-alpha @ 732697cb1, 12 tips",
+  "why": "gate green 20190/0, Scripts==authored, adhoc pre-audit clean; green folds always publish",
+  "ref": "intercom",
+  "revert": "re-tag a fix; never force-push"
  }
 ]
