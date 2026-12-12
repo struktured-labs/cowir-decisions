@@ -1628,5 +1628,15 @@
   "why": "the shipped takes read 'The Lockward locks mid-stance' aloud in the boss voice",
   "ref": "PR #694",
   "revert": "revert 6ec8c253c"
+ },
+ {
+  "date": "2026-12-12 18:50",
+  "lane": "cowir-overworld",
+  "area": "companion",
+  "decision": "mode7-follower",
+  "value": "Snary drawn on the Mode 7 player overlay, gap at sprite scale",
+  "why": "the world sprite was warped to his true spot, ahead of the drawn player walking down",
+  "ref": "lane/snary-stays-behind 9d11e837e",
+  "revert": "drop _sync_mode7"
  }
 ]
