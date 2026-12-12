@@ -1348,5 +1348,15 @@
   "why": "all 19 masterite titles up to 71 px off, Game Saved! 19 px: box set before the font",
   "ref": "lane/a-masterite-name-stays-over-its-masterite @ 3a58d665b",
   "revert": "revert 3a58d665b"
+ },
+ {
+  "date": "2026-12-12 07:16",
+  "lane": "cowir-adhoc",
+  "area": "ui",
+  "decision": "tofu guard reads scenes",
+  "value": "src .tscn/.tres strings join the corpus, floor 5 files",
+  "why": "battle command labels live only in BattleScene.tscn; all draw today",
+  "ref": "PR #672 @ 0cad4dd38",
+  "revert": "revert 0cad4dd38"
  }
 ]
