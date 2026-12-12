@@ -1138,5 +1138,15 @@
   "why": "gate green 20190/0, Scripts==authored, adhoc pre-audit clean; green folds always publish",
   "ref": "intercom",
   "revert": "re-tag a fix; never force-push"
+ },
+ {
+  "date": "2026-12-11 22:22",
+  "lane": "overworld",
+  "area": "exploration",
+  "decision": "labels back from Mode 7 centre on their owner",
+  "value": "Mode7Prompt.drop centres on the owner origin and grows BOTH; chest re-pin to row+centred",
+  "why": "drop left-anchored labels at the raw offset: NPC names +36, chest -7, wanderer +42 px after a Mode 7 trip; 3 callers patched it by hand, 3 never did",
+  "ref": "lane/a-label-back-from-mode7-stays-centred @ 999b44d16",
+  "revert": "revert 999b44d16"
  }
 ]
