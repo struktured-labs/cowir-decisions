@@ -1408,5 +1408,15 @@
   "why": "all 11 overworld banners 9-17 px off-centre: guessed width, +2 px nudge, box set before font",
   "ref": "lane/a-village-banner-fits-its-name @ c1041c500",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-12 10:50",
+  "lane": "cowir-controller",
+  "area": "input-hints",
+  "decision": "Jukebox footer rebuilds on pad connect/disconnect/rebind",
+  "value": "PadCaptionRefresh.watch in JukeboxMenu._build_ui",
+  "why": "footer said PgUp/PgDn after a pad was plugged in; _build_ui already clears and re-selects",
+  "ref": "lane/controller-jukebox-footer-follows-the-pad",
+  "revert": "drop the watch line"
  }
 ]
