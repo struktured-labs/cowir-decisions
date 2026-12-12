@@ -1638,5 +1638,15 @@
   "why": "the world sprite was warped to his true spot, ahead of the drawn player walking down",
   "ref": "lane/snary-stays-behind 9d11e837e",
   "revert": "drop _sync_mode7"
+ },
+ {
+  "date": "2026-12-12 18:51",
+  "lane": "cowir-overworld",
+  "area": "companion",
+  "decision": "snap-draw-order",
+  "value": "follower sits just before the player in the shared layer",
+  "why": "a snap stacks him on the player and the later child wins a Y-sort tie",
+  "ref": "lane/snary-stays-behind 9d11e837e",
+  "revert": "drop _stay_under_player"
  }
 ]
