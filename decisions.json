@@ -1448,5 +1448,15 @@
   "why": "his 10-17 re-open: 40.6% of the screen was flat fog, and no preset's clouds ever drew (horizon 0)",
   "ref": "lane/a-horizon-that-leaves-room-for-the-world @ 4469b7a4c",
   "revert": "revert 4469b7a4c"
+ },
+ {
+  "date": "2026-12-12 11:57",
+  "lane": "cowir-battle",
+  "area": "heal-fallback",
+  "decision": "an all-ally heal item reaches the user's living side once, or holds",
+  "value": "expand Mega Potion/Ether/Megalixir to the living side; hold at no cost if nobody would be helped; non-heal all-ally items unchanged",
+  "why": "the single-ally re-aim stacked a Mega Potion on the most hurt ally once per full ally (menu), and autobattle's one-ally list healed one ally",
+  "ref": "lane/battle-a-mega-potion-heals-each-ally-once@0a4d0dbef",
+  "revert": "drop is_group_heal_item in BattleManager._execute_item"
  }
 ]
