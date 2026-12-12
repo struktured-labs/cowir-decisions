@@ -1118,5 +1118,15 @@
   "why": "a tie or worse re-take erased the shipped take for nothing (4 of 43 in #651)",
   "ref": "#654",
   "revert": "revert 3e1f374ce"
+ },
+ {
+  "date": "2026-12-11 20:52",
+  "lane": "cowir-battle",
+  "area": "grind-parity",
+  "decision": "grind one-ally Raise uses live's revive premise via shared BattleManager.smart_revive_target",
+  "value": "shared; holds with no MP/AP when everyone is standing",
+  "why": "grind paid 20 MP + AP raising nobody when the target was already up; live re-aims or holds (2026-10-03)",
+  "ref": "lane/battle-a-grind-heal-follows-the-live-premise@418f9575a",
+  "revert": "drop the revive kind from HeadlessBattleResolver._premise_kind"
  }
 ]
