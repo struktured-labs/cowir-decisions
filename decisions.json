@@ -1148,5 +1148,15 @@
   "why": "drop left-anchored labels at the raw offset: NPC names +36, chest -7, wanderer +42 px after a Mode 7 trip; 3 callers patched it by hand, 3 never did",
   "ref": "lane/a-label-back-from-mode7-stays-centred @ 999b44d16",
   "revert": "revert 999b44d16"
+ },
+ {
+  "date": "2026-12-11 22:30",
+  "lane": "cowir-adhoc",
+  "area": "ui",
+  "decision": "a corpus guard against tofu",
+  "value": "every non-ASCII char in src literals + data JSON strings must be in the pixel face or its fallback chain",
+  "why": "the tofu tests checked hand-picked strings only; 0 player-facing misses today, so this is a tripwire",
+  "ref": "PR #657 @ ed3066e9b",
+  "revert": "revert ed3066e9b"
  }
 ]
