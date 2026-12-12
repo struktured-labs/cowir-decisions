@@ -1178,5 +1178,15 @@
   "why": "gate green 20203/0, Scripts==authored, adhoc pre-audit clean; green folds always publish",
   "ref": "intercom",
   "revert": "re-tag a fix; never force-push"
+ },
+ {
+  "date": "2026-12-12 00:32",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "audit-flagged cutscene lines re-recorded through the keep-better recast",
+  "value": "4 of 8 hero lines replaced, 4 held; mana respelled manna didn't help",
+  "why": "the audit heard a different word; re-take only ships when heard better",
+  "ref": "#659",
+  "revert": "git revert the PR commit"
  }
 ]
