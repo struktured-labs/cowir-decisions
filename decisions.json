@@ -1298,5 +1298,15 @@
   "why": "Esuna cast on an ally already cured paid 10 MP + AP for nothing; ailment = what the cleanse executor lifts",
   "ref": "lane/battle-an-esuna-finds-the-one-still-ailing@6e3f50b75",
   "revert": "drop the is_smart_cleanse arm in _execute_ability"
+ },
+ {
+  "date": "2026-12-12 05:39",
+  "lane": "cowir-battle",
+  "area": "grind-parity",
+  "decision": "grind one-ally cleanse (Esuna) uses live's smart_cleanse_target",
+  "value": "stay, re-aim, or hold with no MP/AP",
+  "why": "grind Esuna on an already-cured ally paid MP + AP for nothing; parity with the live fix",
+  "ref": "lane/battle-a-grind-esuna-finds-the-one-still-ailing@c4bbb3bf9",
+  "revert": "drop the cleanse kind from HeadlessBattleResolver._premise_kind"
  }
 ]
