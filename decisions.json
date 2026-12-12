@@ -1568,5 +1568,15 @@
   "why": "her turn to look at the party changed nothing on screen",
   "ref": "cff1bdeec",
   "revert": "spawn facing down again and delete the test"
+ },
+ {
+  "date": "2026-12-12 15:30",
+  "lane": "ai",
+  "area": "llm-settings",
+  "decision": "the LLM Connection row names a loading local model",
+  "value": "LOCAL MODEL LOADING (<file>), then Connected - the local model this game started",
+  "why": "read UNREACHABLE during the start-up wait and never said whose model answered",
+  "ref": "lane/ai-settings-says-the-local-model-is-loading",
+  "revert": "revert 00e466507"
  }
 ]
