@@ -1218,5 +1218,15 @@
   "why": "The player read one name on the card and in the boss's lines and another the moment the fight opened. Reverses this lane's 3e4f2310b (2026-09-11) dungeon-framed pin, which was an inference from 3-of-3, not a ruling",
   "ref": "PR #658 @ aad6831bb",
   "revert": "revert #658's three commits"
+ },
+ {
+  "date": "2026-12-12 01:39",
+  "lane": "cowir-controller",
+  "area": "input-hints",
+  "decision": "World Map footer rebuilds on pad connect/disconnect/rebind; its start selection moves from _build_ui to _ready",
+  "value": "PadCaptionRefresh.watch -> _refresh_for_pad (_build_ui + _highlight)",
+  "why": "footer kept naming the old pad; _build_ui reset the cursor to the current world and left the highlight off",
+  "ref": "lane/controller-world-map-footer-follows-the-pad",
+  "revert": "drop the watch and _refresh_for_pad; move the clamp back into _build_ui"
  }
 ]
