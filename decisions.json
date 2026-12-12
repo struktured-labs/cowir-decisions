@@ -1258,5 +1258,15 @@
   "why": "gate green 20212/0, Scripts==authored, adhoc pre-audit clean; green folds always publish",
   "ref": "intercom",
   "revert": "re-tag a fix; never force-push"
+ },
+ {
+  "date": "2026-12-12 04:00",
+  "lane": "overworld",
+  "area": "exploration",
+  "decision": "building names stay over their building",
+  "value": "VillageShop/Inn/Fountain/Bar builders end with Mode7Prompt.centre_on_owner",
+  "why": "44 of 47 building labels drew up to 65 px off: fixed box set before the font, same order bug as #662",
+  "ref": "lane/a-shop-sign-stays-over-its-shop @ f51a6e94e",
+  "revert": "revert fbcb7ac5d"
  }
 ]
