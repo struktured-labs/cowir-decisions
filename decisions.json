@@ -1518,5 +1518,15 @@
   "why": "hint named stale buttons; list height depends on hint wrap, so refit in place rather than rebuild",
   "ref": "lane/controller-party-chat-follows-the-pad",
   "revert": "drop the watch line"
+ },
+ {
+  "date": "2026-12-12 14:55",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "recast barks levelled to -18 LUFS, not -16",
+  "value": "render_dialogue_voice levels barks at the party target; the 49 recast barks get voice_level_trim's gain",
+  "why": "they shipped ~2 dB loud vs the party pack; the two tools disagreed on the bark target",
+  "ref": "PR #686",
+  "revert": "revert d276a2ae2"
  }
 ]
