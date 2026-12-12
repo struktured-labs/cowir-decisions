@@ -1168,5 +1168,15 @@
   "why": "Ether at a full-HP 0-MP mage was held or sent to the lowest-HP ally; the HP-only premise misjudged every MP/status item",
   "ref": "lane/battle-an-ether-reaches-a-full-hp-mage@4e4c79f24",
   "revert": "drop item_id from the _smart_retarget_heal call in _execute_item"
+ },
+ {
+  "date": "2026-12-12 00:01",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "ship .882",
+  "value": "v3.33.882-alpha @ 51b0bba65, 4 tips",
+  "why": "gate green 20203/0, Scripts==authored, adhoc pre-audit clean; green folds always publish",
+  "ref": "intercom",
+  "revert": "re-tag a fix; never force-push"
  }
 ]
