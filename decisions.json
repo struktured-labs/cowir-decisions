@@ -1378,5 +1378,15 @@
   "why": "The other 16 village Masterites float their monsters.json name; these three floated a generic label over a boss with a real name. New guard test_a_masterite_wears_its_battle_name",
   "ref": "PR #673 @ 924064e15",
   "revert": "revert #673"
+ },
+ {
+  "date": "2026-12-12 08:29",
+  "lane": "cowir-battle",
+  "area": "heal-fallback",
+  "decision": "one-ally MP restore (Pray) follows the premise rule, live and grind",
+  "value": "stay while below max MP, else the living ally lowest on MP fraction, else hold",
+  "why": "a Pray at an ally already full restored nothing while a 0-MP ally went without",
+  "ref": "lane/battle-a-pray-finds-the-one-low-on-mp@8acb85a20",
+  "revert": "drop is_smart_mp in BattleManager._execute_ability and the mp kind in HeadlessBattleResolver._premise_kind"
  }
 ]
