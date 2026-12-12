@@ -1108,5 +1108,15 @@
   "why": "grind paid MP healing a full or dead ally; live redirects or holds (2026-10-03 ruling); one function so they cannot drift",
   "ref": "lane/battle-a-grind-heal-follows-the-live-premise@fcf8b1fbe",
   "revert": "revert the heal arm in HeadlessBattleResolver._retarget_ability_targets"
+ },
+ {
+  "date": "2026-12-11 20:28",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "recast apply keeps the better take",
+  "value": "a re-take replaces the shipped one only when Whisper scores it higher; else HELD",
+  "why": "a tie or worse re-take erased the shipped take for nothing (4 of 43 in #651)",
+  "ref": "#654",
+  "revert": "revert 3e1f374ce"
  }
 ]
