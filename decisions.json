@@ -1528,5 +1528,15 @@
   "why": "they shipped ~2 dB loud vs the party pack; the two tools disagreed on the bark target",
   "ref": "PR #686",
   "revert": "revert d276a2ae2"
+ },
+ {
+  "date": "2026-12-12 14:55",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "recast barks levelled to -18 LUFS (ref correction)",
+  "value": "same decision as the previous entry; its ref said PR #686, the PR is #687",
+  "why": "correct the pointer",
+  "ref": "PR #687",
+  "revert": "revert d276a2ae2"
  }
 ]
