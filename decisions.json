@@ -1578,5 +1578,15 @@
   "why": "read UNREACHABLE during the start-up wait and never said whose model answered",
   "ref": "lane/ai-settings-says-the-local-model-is-loading",
   "revert": "revert 00e466507"
+ },
+ {
+  "date": "2026-12-12 16:14",
+  "lane": "cowir-autogrind",
+  "area": "grind editor legend",
+  "decision": "name the pad's top face beside C and Tab",
+  "value": "C/<top>:Cycle  Tab/<top>:Toggle with a pad; keyboard unchanged",
+  "why": "the pad has neither key; JOY_BUTTON_Y does both verbs in _input; matches line one's Del/<X>",
+  "ref": "lane/the-grind-editor-names-the-pads-cycle-button",
+  "revert": "revert b80423505"
  }
 ]
