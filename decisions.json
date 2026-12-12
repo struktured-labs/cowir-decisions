@@ -1268,5 +1268,15 @@
   "why": "44 of 47 building labels drew up to 65 px off: fixed box set before the font, same order bug as #662",
   "ref": "lane/a-shop-sign-stays-over-its-shop @ f51a6e94e",
   "revert": "revert fbcb7ac5d"
+ },
+ {
+  "date": "2026-12-12 04:22",
+  "lane": "cowir-controller",
+  "area": "input-hints",
+  "decision": "Crystal Warp paging hint rebuilds on pad connect/disconnect/rebind",
+  "value": "PadCaptionRefresh.watch -> _refresh_for_pad (free children + clear refs, then _build_ui; rows/selection kept)",
+  "why": "hint kept naming the old pad; a bare _build_ui would stack a second list",
+  "ref": "lane/controller-crystal-warp-follows-the-pad",
+  "revert": "drop the watch and _refresh_for_pad"
  }
 ]
