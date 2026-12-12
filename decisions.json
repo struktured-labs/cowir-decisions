@@ -1618,5 +1618,15 @@
   "why": "gate green, store read-back matches all 3",
   "ref": "intercom 33022",
   "revert": "re-tag a fix"
+ },
+ {
+  "date": "2026-12-12 18:21",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "Lockward boss lines speak only their quoted speech",
+  "value": "re-recorded lockward_20/21 with --say dropping the stage narration; line unchanged, spoken updated",
+  "why": "the shipped takes read 'The Lockward locks mid-stance' aloud in the boss voice",
+  "ref": "PR #694",
+  "revert": "revert 6ec8c253c"
  }
 ]
