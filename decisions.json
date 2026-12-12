@@ -1498,5 +1498,15 @@
   "why": "adhoc 32894: sky at the sides read as holes in the dark-sky futuristic world (render confirmed)",
   "ref": "#680 @ f62ce81a9",
   "revert": "revert 322ca6d1a"
+ },
+ {
+  "date": "2026-12-12 14:22",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "nine flagged boss lines re-recorded",
+  "value": "keep a re-take only where Whisper scores it higher; same voice file + delivery; Glacius and untuned voices skipped",
+  "why": "--audit flagged them as passed on look-alike words; rat_king_17 was heard as 'gods'",
+  "ref": "PR #685",
+  "revert": "revert b9a832154"
  }
 ]
