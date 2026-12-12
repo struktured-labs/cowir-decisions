@@ -1508,5 +1508,15 @@
   "why": "--audit flagged them as passed on look-alike words; rat_king_17 was heard as 'gods'",
   "ref": "PR #685",
   "revert": "revert b9a832154"
+ },
+ {
+  "date": "2026-12-12 14:37",
+  "lane": "cowir-controller",
+  "area": "input-hints",
+  "decision": "Party Chat hint re-derives on pad connect/disconnect/rebind, in place",
+  "value": "PadCaptionRefresh.watch -> _place_hint",
+  "why": "hint named stale buttons; list height depends on hint wrap, so refit in place rather than rebuild",
+  "ref": "lane/controller-party-chat-follows-the-pad",
+  "revert": "drop the watch line"
  }
 ]
