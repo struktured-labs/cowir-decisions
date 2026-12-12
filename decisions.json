@@ -1598,5 +1598,15 @@
   "why": "41 of 48 boss voices are untuned; tuning entries would make cowir_tts check fail on every existing player install",
   "ref": "PR #692",
   "revert": "revert da3be35e6"
+ },
+ {
+  "date": "2026-12-12 17:51",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "ship .887",
+  "value": "v3.33.887-alpha @ 9b708cba4, 12 tips",
+  "why": "gate green 20269/0, Scripts==authored, adhoc pre-audit clean; green folds always publish",
+  "ref": "intercom",
+  "revert": "re-tag a fix; never force-push"
  }
 ]
