@@ -1058,5 +1058,15 @@
   "why": "a pad has no E/D key and OPTIONS named no button; matches the hint strip and #618",
   "ref": "#649",
   "revert": "revert b01d766da's parent af3d00bd3"
+ },
+ {
+  "date": "2026-12-11 19:06",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "re-record the 41 barks the live audit flagged",
+  "value": "41 replaced, 2 kept (tie), 43->5 under the bar",
+  "why": "a take replaces the old one only where Whisper scores it higher; all Chatterbox, no ElevenLabs touched",
+  "ref": "#651",
+  "revert": "revert 28d038005"
  }
 ]
