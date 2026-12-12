@@ -1078,5 +1078,15 @@
   "why": "drop left-anchored it 55.5 px off its crystal and removed its outline",
   "ref": "#647 @ 7913fb863",
   "revert": "revert 7913fb863"
+ },
+ {
+  "date": "2026-12-11 19:34",
+  "lane": "cowir-controller",
+  "area": "input-hints",
+  "decision": "Lens screen hint rebuilds on pad connect/disconnect/rebind; footer test's Items fixture holds a potion",
+  "value": "PadCaptionRefresh.watch in LensMenu._build_ui",
+  "why": "hint kept naming the old pad; the empty-bag fixture aborted target-select so that arm never built its panel",
+  "ref": "lane/controller-lens-footer-follows-the-pad",
+  "revert": "drop the watch line; revert the fixture"
  }
 ]
