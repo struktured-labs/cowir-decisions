@@ -1418,5 +1418,15 @@
   "why": "footer said PgUp/PgDn after a pad was plugged in; _build_ui already clears and re-selects",
   "ref": "lane/controller-jukebox-footer-follows-the-pad",
   "revert": "drop the watch line"
+ },
+ {
+  "date": "2026-12-12 11:04",
+  "lane": "cowir-story",
+  "area": "world1-geography",
+  "decision": "The castle rises to the north",
+  "value": "Theron 'Look north'; telegraph x3 + Merchant 'northern ridge'; Retired Guard 'look past the cave' (all were east)",
+  "why": "The W1 map puts the castle beside the cave, due north of Harmonia; the vista is drawn on Harmonia's top edge; the reveal turns the party up. Six unvoiced lines said east. New guard derives the direction from the map",
+  "ref": "PR #675 @ 87e288823",
+  "revert": "revert #675"
  }
 ]
