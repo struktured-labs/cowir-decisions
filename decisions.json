@@ -1588,5 +1588,15 @@
   "why": "the pad has neither key; JOY_BUTTON_Y does both verbs in _input; matches line one's Del/<X>",
   "ref": "lane/the-grind-editor-names-the-pads-cycle-button",
   "revert": "revert b80423505"
+ },
+ {
+  "date": "2026-12-12 17:19",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "untuned boss voices recast via the dev /tts route",
+  "value": "a boss line whose voice the server does not tune as recorded is rendered on /tts (COWIR_TTS_DEV=1) with its recorded exaggeration/cfg; voice_tuning.json unchanged",
+  "why": "41 of 48 boss voices are untuned; tuning entries would make cowir_tts check fail on every existing player install",
+  "ref": "PR #692",
+  "revert": "revert da3be35e6"
  }
 ]
