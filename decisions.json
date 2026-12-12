@@ -1318,5 +1318,15 @@
   "why": "gate green 20220/0, Scripts==authored, adhoc pre-audit clean; green folds always publish",
   "ref": "intercom",
   "revert": "re-tag a fix; never force-push"
+ },
+ {
+  "date": "2026-12-12 06:33",
+  "lane": "cowir-controller",
+  "area": "input-hints",
+  "decision": "Debug Teleport instructions rebuild on pad connect/disconnect/rebind",
+  "value": "PadCaptionRefresh.watch in TeleportMenu._build_ui",
+  "why": "the line kept naming the old pad; _build_ui already clears and re-selects, so the one-line form fits",
+  "ref": "lane/controller-teleport-follows-the-pad",
+  "revert": "drop the watch line"
  }
 ]
