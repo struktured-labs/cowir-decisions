@@ -1158,5 +1158,15 @@
   "why": "the tofu tests checked hand-picked strings only; 0 player-facing misses today, so this is a tripwire",
   "ref": "PR #657 @ ed3066e9b",
   "revert": "revert ed3066e9b"
+ },
+ {
+  "date": "2026-12-11 23:23",
+  "lane": "cowir-battle",
+  "area": "heal-fallback",
+  "decision": "an item's heal premise is what it mends, via ItemSystem.ineffective_use_reason",
+  "value": "MP items redirect by lowest MP%, status-only items by party order, abilities keep HP",
+  "why": "Ether at a full-HP 0-MP mage was held or sent to the lowest-HP ally; the HP-only premise misjudged every MP/status item",
+  "ref": "lane/battle-an-ether-reaches-a-full-hp-mage@4e4c79f24",
+  "revert": "drop item_id from the _smart_retarget_heal call in _execute_item"
  }
 ]
