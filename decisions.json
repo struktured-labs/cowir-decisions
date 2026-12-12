@@ -1068,5 +1068,15 @@
   "why": "a take replaces the old one only where Whisper scores it higher; all Chatterbox, no ElevenLabs touched",
   "ref": "#651",
   "revert": "revert 28d038005"
+ },
+ {
+  "date": "2026-12-11 19:32",
+  "lane": "overworld",
+  "area": "exploration",
+  "decision": "save prompt restyled after leaving Mode 7",
+  "value": "SavePoint._drive_save_prompt re-applies style_interact_prompt after Mode7Prompt.drop",
+  "why": "drop left-anchored it 55.5 px off its crystal and removed its outline",
+  "ref": "#647 @ 7913fb863",
+  "revert": "revert 7913fb863"
  }
 ]
