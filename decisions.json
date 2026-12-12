@@ -1308,5 +1308,15 @@
   "why": "grind Esuna on an already-cured ally paid MP + AP for nothing; parity with the live fix",
   "ref": "lane/battle-a-grind-esuna-finds-the-one-still-ailing@c4bbb3bf9",
   "revert": "drop the cleanse kind from HeadlessBattleResolver._premise_kind"
+ },
+ {
+  "date": "2026-12-12 05:46",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "ship .884",
+  "value": "v3.33.884-alpha @ 184aa2541, 4 tips",
+  "why": "gate green 20220/0, Scripts==authored, adhoc pre-audit clean; green folds always publish",
+  "ref": "intercom",
+  "revert": "re-tag a fix; never force-push"
  }
 ]
