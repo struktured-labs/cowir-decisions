@@ -1478,5 +1478,15 @@
   "why": "the tracked copies were March 1-3 frame stubs; currency audit flagged 4 every run; shipped PNGs already current (re-ingest = 0 byte change)",
   "ref": "PR #683 @ bb1ce1742",
   "revert": "revert bb1ce1742"
+ },
+ {
+  "date": "2026-12-12 13:39",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "ship .886",
+  "value": "v3.33.886-alpha @ 98cc90de3, 5 tips",
+  "why": "gate green 20245/0, Scripts==authored, adhoc pre-audit clean; re-run after reboot on same tree; green folds always publish",
+  "ref": "intercom",
+  "revert": "re-tag a fix; never force-push"
  }
 ]
