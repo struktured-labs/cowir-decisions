@@ -1368,5 +1368,15 @@
   "why": "only the footer names the pad; a full rebuild would stack a second screen and drop sprite/scroll state",
   "ref": "lane/controller-bestiary-footer-follows-the-pad",
   "revert": "drop the watch, _refresh_footer_for_pad and _footer_base_text"
+ },
+ {
+  "date": "2026-12-12 07:40",
+  "lane": "cowir-story",
+  "area": "boss-names",
+  "decision": "A Maple Heights Masterite wears its battle name",
+  "value": "display_name: Arbiter of the Grade / Curator of the Budget / Tempo of the Rush Hour (were Masterite Arbiter/Curator/Tempo)",
+  "why": "The other 16 village Masterites float their monsters.json name; these three floated a generic label over a boss with a real name. New guard test_a_masterite_wears_its_battle_name",
+  "ref": "PR #673 @ 924064e15",
+  "revert": "revert #673"
  }
 ]
