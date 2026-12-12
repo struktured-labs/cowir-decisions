@@ -1208,5 +1208,15 @@
   "why": "123 of 163 NPC names drew up to 88 px off: the fixed box was sized before the font override and never shrank",
   "ref": "lane/a-long-npc-name-stays-over-its-npc @ 617e71e8f",
   "revert": "revert 1561138c0"
+ },
+ {
+  "date": "2026-12-12 01:17",
+  "lane": "cowir-story",
+  "area": "boss-names",
+  "decision": "A dungeon boss is introduced by the name it fights under",
+  "value": "Intro cards + boss lines: Warden of the Assembly Line / Arbiter of the Benchmark / Curator of Entropy (were Assembly Core / Root Process / Null Chamber); Theater titles The Assembly Core / The Root Process / The Null Chamber",
+  "why": "The player read one name on the card and in the boss's lines and another the moment the fight opened. Reverses this lane's 3e4f2310b (2026-09-11) dungeon-framed pin, which was an inference from 3-of-3, not a ruling",
+  "ref": "PR #658 @ aad6831bb",
+  "revert": "revert #658's three commits"
  }
 ]
