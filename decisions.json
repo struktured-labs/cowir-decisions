@@ -1558,5 +1558,15 @@
   "why": "a rebuild would close an open overwrite dialog; legends stay .text literals for the legend-claims guard",
   "ref": "lane/controller-save-screen-follows-the-pad",
   "revert": "drop the watch line"
+ },
+ {
+  "date": "2026-12-12 15:29",
+  "lane": "cowir-cutscenes",
+  "area": "cutscene-staging",
+  "decision": "Mordaine watch_castle spawns facing up; guard against no-op staged turns",
+  "value": "spawn facing up + test_a_staged_turn_changes_the_facing",
+  "why": "her turn to look at the party changed nothing on screen",
+  "ref": "cff1bdeec",
+  "revert": "spawn facing down again and delete the test"
  }
 ]
