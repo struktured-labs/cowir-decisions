@@ -1238,5 +1238,15 @@
   "why": "LD_LIBRARY_PATH set in-process is never read by the loader; every take scored nothing without a hand export",
   "ref": "#664",
   "revert": "revert 8d551e8e6"
+ },
+ {
+  "date": "2026-12-12 02:53",
+  "lane": "cowir-battle",
+  "area": "grind-parity",
+  "decision": "grind one-ally items use live's item premise (smart_heal_target with item_id, smart_revive_target)",
+  "value": "re-aim or hold in bag, no AP on hold; all-ally/enemy items unchanged",
+  "why": "grind spent a Potion on a full ally and skipped misaimed Ethers/Plumes while billing AP; live re-aims or holds",
+  "ref": "lane/battle-a-grind-item-follows-the-live-premise@d55b2c708",
+  "revert": "revert the item arm in HeadlessBattleResolver._execute_action"
  }
 ]
