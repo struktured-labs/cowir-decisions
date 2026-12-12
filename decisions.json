@@ -1538,5 +1538,15 @@
   "why": "correct the pointer",
   "ref": "PR #687",
   "revert": "revert d276a2ae2"
+ },
+ {
+  "date": "2026-12-12 15:05",
+  "lane": "cowir-story",
+  "area": "world1-geography",
+  "decision": "The Ironhaven portal lies west",
+  "value": "Koss x3 + his cutscene line + description + Mysterious Stranger: south -> west",
+  "why": "The W1 map puts the World Portal 84 cells due west of Ironhaven; Ironhaven has no other gate. Six unvoiced lines said south. New guard derives each village's direction to the portal from the map",
+  "ref": "PR #681 @ 6ac033a9e",
+  "revert": "revert #681"
  }
 ]
