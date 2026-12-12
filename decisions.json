@@ -1398,5 +1398,15 @@
   "why": "gate green 20236/0, Scripts==authored, adhoc pre-audit clean; green folds always publish",
   "ref": "intercom",
   "revert": "re-tag a fix; never force-push"
+ },
+ {
+  "date": "2026-12-12 10:18",
+  "lane": "overworld",
+  "area": "exploration",
+  "decision": "a village banner fits and centres its name",
+  "value": "VillageMarker measures the name first, sizes the backdrop from it, re-fits on resize",
+  "why": "all 11 overworld banners 9-17 px off-centre: guessed width, +2 px nudge, box set before font",
+  "ref": "lane/a-village-banner-fits-its-name @ c1041c500",
+  "revert": "revert the branch"
  }
 ]
