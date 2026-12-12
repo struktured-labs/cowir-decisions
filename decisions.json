@@ -1328,5 +1328,15 @@
   "why": "the line kept naming the old pad; _build_ui already clears and re-selects, so the one-line form fits",
   "ref": "lane/controller-teleport-follows-the-pad",
   "revert": "drop the watch line"
+ },
+ {
+  "date": "2026-12-12 07:02",
+  "lane": "cowir-story",
+  "area": "signage",
+  "decision": "W1 signs point where they name",
+  "value": "'← Whispering Cave' (was ↑) at (35,20); '← World Portal ⚙ Mundane Sprawl' (was →) at (88,30); Stormspire warning moved (60,58)->(8,57)",
+  "why": "April signpost pass predates the redrawn W1 map: the cave is due west, the portal south-west, and the warning stood 50 cells from its cave. New guard test_a_w1_sign_points_where_it_names reads the shipped map",
+  "ref": "PR #668 @ e3765d81b",
+  "revert": "revert #668"
  }
 ]
