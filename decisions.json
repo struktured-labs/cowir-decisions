@@ -1088,5 +1088,15 @@
   "why": "hint kept naming the old pad; the empty-bag fixture aborted target-select so that arm never built its panel",
   "ref": "lane/controller-lens-footer-follows-the-pad",
   "revert": "drop the watch line; revert the fixture"
+ },
+ {
+  "date": "2026-12-11 19:38",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "bark audit: dictionary homophones not sent to re-record",
+  "value": "a bark lifted to the bar by same-sounding swaps prints as homophones, out of --recast",
+  "why": "matches the cutscene --audit; saves re-records of correct takes (4 on main)",
+  "ref": "#652",
+  "revert": "revert 36ff7bdad"
  }
 ]
