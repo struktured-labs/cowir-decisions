@@ -1648,5 +1648,15 @@
   "why": "a snap stacks him on the player and the later child wins a Y-sort tie",
   "ref": "lane/snary-stays-behind 9d11e837e",
   "revert": "drop _stay_under_player"
+ },
+ {
+  "date": "2026-12-12 18:51",
+  "lane": "cowir-overworld",
+  "area": "companion",
+  "decision": "reslot-route",
+  "value": "re-slot from in front heads for the player's side first",
+  "why": "the straight line ran him through the player",
+  "ref": "lane/snary-stays-behind 9d11e837e",
+  "revert": "move_toward(rear)"
  }
 ]
