@@ -1288,5 +1288,15 @@
   "why": "The Dancing Lantern sat 32 px right; #666 had centred only the Enter prompt",
   "ref": "#666 @ cd1844e3e",
   "revert": "revert cd1844e3e"
+ },
+ {
+  "date": "2026-12-12 04:48",
+  "lane": "cowir-battle",
+  "area": "heal-fallback",
+  "decision": "one-ally cleanse (Esuna) follows the heal premise rule",
+  "value": "stay if ailing, else first ailing ally in party order, else hold at no cost",
+  "why": "Esuna cast on an ally already cured paid 10 MP + AP for nothing; ailment = what the cleanse executor lifts",
+  "ref": "lane/battle-an-esuna-finds-the-one-still-ailing@6e3f50b75",
+  "revert": "drop the is_smart_cleanse arm in _execute_ability"
  }
 ]
