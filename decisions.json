@@ -1228,5 +1228,15 @@
   "why": "footer kept naming the old pad; _build_ui reset the cursor to the current world and left the highlight off",
   "ref": "lane/controller-world-map-footer-follows-the-pad",
   "revert": "drop the watch and _refresh_for_pad; move the clamp back into _build_ui"
+ },
+ {
+  "date": "2026-12-12 02:03",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "Whisper preloads cuBLAS/cuDNN by full path",
+  "value": "ctypes.CDLL RTLD_GLOBAL from venv nvidia/*/lib",
+  "why": "LD_LIBRARY_PATH set in-process is never read by the loader; every take scored nothing without a hand export",
+  "ref": "#664",
+  "revert": "revert 8d551e8e6"
  }
 ]
