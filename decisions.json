@@ -1098,5 +1098,15 @@
   "why": "matches the cutscene --audit; saves re-records of correct takes (4 on main)",
   "ref": "#652",
   "revert": "revert 36ff7bdad"
+ },
+ {
+  "date": "2026-12-11 20:03",
+  "lane": "cowir-battle",
+  "area": "grind-parity",
+  "decision": "grind single-ally heals use live's heal-premise rule via one shared BattleManager.smart_heal_target",
+  "value": "shared function; grind holds with no MP when nobody needs it",
+  "why": "grind paid MP healing a full or dead ally; live redirects or holds (2026-10-03 ruling); one function so they cannot drift",
+  "ref": "lane/battle-a-grind-heal-follows-the-live-premise@fcf8b1fbe",
+  "revert": "revert the heal arm in HeadlessBattleResolver._retarget_ability_targets"
  }
 ]
