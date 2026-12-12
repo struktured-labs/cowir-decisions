@@ -1548,5 +1548,15 @@
   "why": "The W1 map puts the World Portal 84 cells due west of Ironhaven; Ironhaven has no other gate. Six unvoiced lines said south. New guard derives each village's direction to the portal from the map",
   "ref": "PR #681 @ 6ac033a9e",
   "revert": "revert #681"
+ },
+ {
+  "date": "2026-12-12 15:09",
+  "lane": "cowir-controller",
+  "area": "input-hints",
+  "decision": "Save screen footer + Overwrite? hint re-derive on pad change, in place",
+  "value": "PadCaptionRefresh.watch -> _refresh_captions_for_pad",
+  "why": "a rebuild would close an open overwrite dialog; legends stay .text literals for the legend-claims guard",
+  "ref": "lane/controller-save-screen-follows-the-pad",
+  "revert": "drop the watch line"
  }
 ]
