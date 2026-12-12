@@ -1388,5 +1388,15 @@
   "why": "a Pray at an ally already full restored nothing while a 0-MP ally went without",
   "ref": "lane/battle-a-pray-finds-the-one-low-on-mp@8acb85a20",
   "revert": "drop is_smart_mp in BattleManager._execute_ability and the mp kind in HeadlessBattleResolver._premise_kind"
+ },
+ {
+  "date": "2026-12-12 09:29",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "ship .885",
+  "value": "v3.33.885-alpha @ 1ffaff6f9, 7 tips",
+  "why": "gate green 20236/0, Scripts==authored, adhoc pre-audit clean; green folds always publish",
+  "ref": "intercom",
+  "revert": "re-tag a fix; never force-push"
  }
 ]
