@@ -1188,5 +1188,15 @@
   "why": "the audit heard a different word; re-take only ships when heard better",
   "ref": "#659",
   "revert": "git revert the PR commit"
+ },
+ {
+  "date": "2026-12-12 00:33",
+  "lane": "cowir-adhoc",
+  "area": "ui",
+  "decision": "tofu guard reads more text",
+  "value": "also single-quoted src literals and JSON dictionary keys",
+  "why": "cowir-main's #657 read named both blind spots; 0 instances today",
+  "ref": "PR #660 @ 0859e9d82",
+  "revert": "revert 0859e9d82"
  }
 ]
