@@ -1198,5 +1198,15 @@
   "why": "cowir-main's #657 read named both blind spots; 0 instances today",
   "ref": "PR #660 @ 0859e9d82",
   "revert": "revert 0859e9d82"
+ },
+ {
+  "date": "2026-12-12 00:54",
+  "lane": "overworld",
+  "area": "exploration",
+  "decision": "a long NPC name stays over its NPC",
+  "value": "Mode7Prompt.centre_on_owner used by NPC/wanderer/chest builders, drop and the interact styler",
+  "why": "123 of 163 NPC names drew up to 88 px off: the fixed box was sized before the font override and never shrank",
+  "ref": "lane/a-long-npc-name-stays-over-its-npc @ 617e71e8f",
+  "revert": "revert 1561138c0"
  }
 ]
