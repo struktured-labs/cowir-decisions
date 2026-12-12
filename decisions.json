@@ -1438,5 +1438,15 @@
   "why": "the line asked them to turn while they already faced the way he sent them",
   "ref": "dd71c1563",
   "revert": "drop the five face_actor left steps"
+ },
+ {
+  "date": "2026-12-12 11:31",
+  "lane": "overworld",
+  "area": "mode7",
+  "decision": "rows with no ground show the sky and clouds",
+  "value": "sky_behind() replaces the fog slab above the seam; geometry unchanged",
+  "why": "his 10-17 re-open: 40.6% of the screen was flat fog, and no preset's clouds ever drew (horizon 0)",
+  "ref": "lane/a-horizon-that-leaves-room-for-the-world @ 4469b7a4c",
+  "revert": "revert 4469b7a4c"
  }
 ]
