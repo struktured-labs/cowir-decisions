@@ -1488,5 +1488,15 @@
   "why": "gate green 20245/0, Scripts==authored, adhoc pre-audit clean; re-run after reboot on same tree; green folds always publish",
   "ref": "intercom",
   "revert": "re-tag a fix; never force-push"
+ },
+ {
+  "date": "2026-12-12 14:06",
+  "lane": "overworld",
+  "area": "mode7",
+  "decision": "past the sides the far ground fades to fog; only above-seam rows show sky",
+  "value": "edge split: edge_x -> fog_color (as main), edge_y -> sky_behind",
+  "why": "adhoc 32894: sky at the sides read as holes in the dark-sky futuristic world (render confirmed)",
+  "ref": "#680 @ f62ce81a9",
+  "revert": "revert 322ca6d1a"
  }
 ]
