@@ -2218,5 +2218,15 @@
   "why": "all reviewed; #385 folded via lane/battle-provoke-lasts-two-turns, a new name for its exact commit 9967c7531 since fold.sh reads origin/lane only",
   "ref": "intercom 33420",
   "revert": "drop the fold branch"
+ },
+ {
+  "date": "2026-12-13 17:47",
+  "lane": "cowir-sfx",
+  "area": "voice-tooling",
+  "decision": "a hero recast finds its own scene",
+  "value": "--recast hero_line_* locates its cutscene/quest source files itself; a key spoken nowhere is refused",
+  "why": "re-taking 4 mis-heard hero lines needed hand-found file paths",
+  "ref": "PR #724",
+  "revert": "revert 7dcbcc195"
  }
 ]
