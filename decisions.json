@@ -1868,5 +1868,15 @@
   "why": "gate green, store read-back matches all 3",
   "ref": "intercom 33248",
   "revert": "re-tag a fix"
+ },
+ {
+  "date": "2026-12-13 07:29",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "Calibrant B says its whole readout",
+  "value": "re-recorded b_01/39/43/44/58 with the full line (they dropped text before the first colon); meta_knight_04 held pending naming ruling",
+  "why": "5 shipped takes omitted their opening words",
+  "ref": "PR #712",
+  "revert": "revert b040893d3"
  }
 ]
