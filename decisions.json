@@ -2158,5 +2158,15 @@
   "why": "art unused since 2026-11-01; his 2026-11-30 sign-size report",
   "ref": "lane/a-sign-stands-drawn a959d20e1",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-13 13:53",
+  "lane": "cowir-adhoc",
+  "area": "tooling",
+  "decision": "#716 READY",
+  "value": "e2fc3bc2d",
+  "why": "box_busy 24/24, box_hold 10/10, pre_ready_guards 19 scripts 136/136 EC 0",
+  "ref": "PR#716",
+  "revert": "close PR #716"
  }
 ]
