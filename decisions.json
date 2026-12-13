@@ -1818,5 +1818,15 @@
   "why": "a bad hand-edited entry aborted the status panel build; the next save would silently delete dropped entries",
   "ref": "lane/a-bad-preset-entry-costs-only-itself",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-13 05:39",
+  "lane": "ai",
+  "area": "llm-settings",
+  "decision": "the STOPPED row reads the unit name from LocalModelServer.UNIT",
+  "value": "no typed unit name in SettingsMenu",
+  "why": "adhoc review of #702: a rename would point the row at the wrong unit",
+  "ref": "lane/ai-the-stopped-row-names-the-real-unit",
+  "revert": "revert eeaee73eb"
  }
 ]
