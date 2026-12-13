@@ -1808,5 +1808,15 @@
   "why": "Directions are judged from the speaker's own patrol on the W1 map; my #675 Merchant line was judged from Harmonia. New guard: each wanderer's place+direction line within 45 deg of the map bearing",
   "ref": "PR #706 @ 51d7b73d9",
   "revert": "revert #706"
+ },
+ {
+  "date": "2026-12-13 05:33",
+  "lane": "cowir-autogrind",
+  "area": "custom presets load",
+  "decision": "validate entries; keep a .dropped copy",
+  "value": "Dictionary with rules Array, up to MAX_CUSTOM_PRESETS; every parsed entry kept at autogrind_presets.json.dropped when any is dropped",
+  "why": "a bad hand-edited entry aborted the status panel build; the next save would silently delete dropped entries",
+  "ref": "lane/a-bad-preset-entry-costs-only-itself",
+  "revert": "revert the branch"
  }
 ]
