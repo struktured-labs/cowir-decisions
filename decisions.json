@@ -2288,5 +2288,15 @@
   "why": "leak shape from main 33449; same-file re-parse per pass",
   "ref": "lane/cutscene-guards-read-once bde7da16a",
   "revert": "revert the three hoists"
+ },
+ {
+  "date": "2026-12-13 18:24",
+  "lane": "cowir-adhoc",
+  "area": "tests",
+  "decision": "font guards parse once",
+  "value": "#728 33cf4b81a",
+  "why": "same loader-in-loop shape as the .892 gate leak; test-only",
+  "ref": "PR#728",
+  "revert": "close PR #728"
  }
 ]
