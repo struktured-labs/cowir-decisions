@@ -2238,5 +2238,15 @@
   "why": "the old walk crossed the Rogue's own spot; staged walks are straight lines",
   "ref": "PR #725 f45dcc36b",
   "revert": "restore the single (896,480) move"
+ },
+ {
+  "date": "2026-12-13 18:18",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".892 refold with provenance fix",
+  "value": "fold/v3.33.892 @ 37077fa4c, 13 tips",
+  "why": "gate 1 killed at 56 GB by grokbot; capped bisect pinned test_identical_assets_agree_on_provenance (re-parsed 2.1 MB manifest per key, 8 GB cap killed alone; fixed 0.5 s 522 MB); regate under MemoryMax=24G",
+  "ref": "intercom 33423",
+  "revert": "drop the 13th tip"
  }
 ]
