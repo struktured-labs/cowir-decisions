@@ -1828,5 +1828,15 @@
   "why": "adhoc review of #702: a rename would point the row at the wrong unit",
   "ref": "lane/ai-the-stopped-row-names-the-real-unit",
   "revert": "revert eeaee73eb"
+ },
+ {
+  "date": "2026-12-13 06:28",
+  "lane": "cowir-sfx",
+  "area": "voice-tooling",
+  "decision": "a boss recast refuses to drop a readout's opening label",
+  "value": "boss_recast_jobs refuses when the spoken text starts right after an opening 'X:' that does not name the speaker; prints the --say with the whole speech",
+  "why": "5 Calibrant B takes shipped without their first words (a first-colon speaker-label split)",
+  "ref": "PR #709",
+  "revert": "revert 4ab37be62"
  }
 ]
