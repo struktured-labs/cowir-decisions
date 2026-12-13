@@ -2018,5 +2018,15 @@
   "why": "signpost_medieval prop art is unused by Signpost.gd; sign read size not on main",
   "ref": "PR #460",
   "revert": "drop the re-cut"
+ },
+ {
+  "date": "2026-12-13 10:38",
+  "lane": "cowir-overworld",
+  "area": "triage",
+  "decision": "pr427",
+  "value": "CLAIM, re-cut after #460",
+  "why": "probe 40 + grab 40 reach and centre-placed 4px collision still on main; his Dec 1 report",
+  "ref": "PR #427",
+  "revert": "leave #427 to cowir-main"
  }
 ]
