@@ -2048,5 +2048,15 @@
   "why": "main's box_hold runs without the GUT flock and box_busy has no --gut-lock; a box_hold-only replay fails its selftest, so neither half is superseded",
   "ref": "PR#408 7023272f9",
   "revert": "drop the re-cut branch; #408 stays as is"
+ },
+ {
+  "date": "2026-12-13 10:43",
+  "lane": "cowir-sprites",
+  "area": "roamers",
+  "decision": "re-derive all 74 tool-derived roamers from current battle art, sha256 provenance + guard",
+  "value": "PR #715 @ 150332ab6",
+  "why": "64/74 roamers stale vs regenerated battle sheets; 21 visibly wrong (slash arcs, two creatures)",
+  "ref": "#715",
+  "revert": "close #715; roamers revert to 18e06ba5f cuts"
  }
 ]
