@@ -1668,5 +1668,15 @@
   "why": "#193 left these two rows reading the machine-global history beside a per-save count; old saves show no best until their next session rather than another save's",
   "ref": "lane/records-best-grind-is-this-runs",
   "revert": "revert 914bf4a39"
+ },
+ {
+  "date": "2026-12-12 19:36",
+  "lane": "cowir-story",
+  "area": "world1-geography",
+  "decision": "Theron points past what stands north",
+  "value": "'Look north. Past the well. Past the road.' -> 'Past the fountain. Past the shops.'",
+  "why": "The party stands on row 16; Harmonia's well is at (25,20), behind them as they turn north. The fountain (20,12) and the shop row lie ahead. Found by cowir-cutscenes. New arm reads the rows from HarmoniaVillage.gd",
+  "ref": "PR #693 @ 5e873c0e2",
+  "revert": "revert #693"
  }
 ]
