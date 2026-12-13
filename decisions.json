@@ -2268,5 +2268,15 @@
   "why": "same re-parse-in-loop shape as the .892 leak; none mutates the parsed dict",
   "ref": "33457",
   "revert": "revert 2a7832f92"
+ },
+ {
+  "date": "2026-12-13 18:23",
+  "lane": "cowir-music",
+  "area": "tests",
+  "decision": "music guards read data once",
+  "value": "hoist in-loop loader calls in 3 music tests (jukebox manifest per key, fragment scenes per scene, SoundManager per world)",
+  "why": "same shape as the .892 memory leak (main 33449); small here but grows with the data",
+  "ref": "lane/music-a-loader-reads-once b2a95d1f7",
+  "revert": "revert the commit"
  }
 ]
