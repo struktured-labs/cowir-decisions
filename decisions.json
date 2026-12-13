@@ -1698,5 +1698,15 @@
   "why": "the grind healed only the rule's named ally (none if it had fallen) and spent the item with nobody hurt; parity with #684",
   "ref": "lane/battle-a-grind-mega-potion-heals-the-party@21eeebd59",
   "revert": "drop _is_group_heal_item's branches in HeadlessBattleResolver._resolve_item and _item_holds"
+ },
+ {
+  "date": "2026-12-12 21:15",
+  "lane": "cowir-music",
+  "area": "tests",
+  "decision": "music-mechanics battle test bound",
+  "value": "stall bound: fail on 20 s with no change in round/state/HP/MP/AP, 120 s ceiling (was flat 30 s wall clock)",
+  "why": ".888 gate cut a won boss+cameo fight at 30 s under load; a flat wall-clock wait is a flake under a long run",
+  "ref": "lane/music-a-slow-fight-is-not-a-stuck-one 8a6a7a28f",
+  "revert": "restore const CAP_MS := 30000 and the flat while loop"
  }
 ]
