@@ -2138,5 +2138,15 @@
   "why": "does not reproduce on 0cbc4c5a8 (2178 asserts, every subjob x every Text Size); 5f1b53a32 fixed it in .866; positive control reds 62",
   "ref": "lane/controller-a-field-ability-name-fits-its-panel",
   "revert": "fix AbilitiesMenu row widths if a field repro appears"
+ },
+ {
+  "date": "2026-12-13 13:08",
+  "lane": "cowir-battle",
+  "area": "battle-ui",
+  "decision": "a battle Ability-list name gets as many lines as it wraps to",
+  "value": "TextParagraph line count at the name column, AUTOWRAP_WORD_SMART flags, floor 2",
+  "why": "a fixed 2 lines cut longer names (Rogue Smoke Bomb at 150%, secondary kits from 100%)",
+  "ref": "lane/battle-the-rogue-list-reads-whole@0df3799b6",
+  "revert": "restore lines = 2 in Win98Menu._build_menu"
  }
 ]
