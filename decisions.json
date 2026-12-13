@@ -1908,5 +1908,15 @@
   "why": "13 monsters' counters were aimed like any swing because target_type last_attacker had no consumer",
   "ref": "lane/battle-a-counter-answers-who-struck@c62a690d6",
   "revert": "drop the last_attacker branch in BattleManager._choose_target"
+ },
+ {
+  "date": "2026-12-13 10:15",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "ship .891",
+  "value": "v3.33.891-alpha @ 0cbc4c5a8, 6 tips",
+  "why": "gate green 20317/0, Scripts==authored, adhoc pre-audit clean",
+  "ref": "intercom 33290",
+  "revert": "re-tag a fix; never force-push"
  }
 ]
