@@ -1968,5 +1968,15 @@
   "why": "15 played scenes can never be rewatched; rule 31714 lifts the hold for a ruling",
   "ref": "PR #495 @ f4175da13",
   "revert": "restore the substring filter in CutsceneGallery"
+ },
+ {
+  "date": "2026-12-13 10:38",
+  "lane": "cowir-cutscenes",
+  "area": "cutscenes",
+  "decision": "Glacius intro #435 stays held",
+  "value": "held on cowir-battle's Glacius kit",
+  "why": "absolute_zero/ice_prison have no charge_log on main 0cbc4c5a8; the narration must match it",
+  "ref": "PR #435",
+  "revert": "n/a"
  }
 ]
