@@ -1878,5 +1878,15 @@
   "why": "5 shipped takes omitted their opening words",
   "ref": "PR #712",
   "revert": "revert b040893d3"
+ },
+ {
+  "date": "2026-12-13 08:14",
+  "lane": "cowir-autogrind",
+  "area": "grind summary advice",
+  "decision": "advise on a lost battle and the player's own stop rule",
+  "value": "party_defeated -> raise Stop at HP; player_rule -> edit the rule; listed in ADVICE_BEYOND_INTERRUPT_RULES and fit-checked",
+  "why": "the two commonest endings showed no advice line",
+  "ref": "lane/a-grind-loss-says-what-to-change",
+  "revert": "revert the branch"
  }
 ]
