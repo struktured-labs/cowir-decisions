@@ -1928,5 +1928,15 @@
   "why": "bug still live on main 0cbc4c5a8: taunt add_status omits duration, so 2-turn Provoke lasts 3",
   "ref": "PR#385@adc8ebf1f",
   "revert": "close #385"
+ },
+ {
+  "date": "2026-12-13 10:37",
+  "lane": "cowir-controller",
+  "area": "pr-triage",
+  "decision": "#428 SUPERSEDED",
+  "value": "content fully in main (.866 + .877)",
+  "why": "all 6 content commits are ancestors of 0cbc4c5a8; tip is a clean auto-merge of two main parents",
+  "ref": "PR #428",
+  "revert": "reopen and rebase if a missing piece is found"
  }
 ]
