@@ -1998,5 +1998,15 @@
   "why": "gate covered by test_a_masterite_is_not_reachable_before_its_quest + test_encounter_prereq_opens_with_its_quest_prereq on main",
   "ref": "PR #457",
   "revert": "reopen #457"
+ },
+ {
+  "date": "2026-12-13 10:38",
+  "lane": "cowir-overworld",
+  "area": "triage",
+  "decision": "pr426",
+  "value": "SUPERSEDED (code); sheet handed to cowir-sprites",
+  "why": "#695 shipped the Mode 7 overlay; its 48px sheet is a different design from main's, a sprite call",
+  "ref": "PR #426",
+  "revert": "rebase #426"
  }
 ]
