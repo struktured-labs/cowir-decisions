@@ -1848,5 +1848,15 @@
   "why": "story wraps them as Name: '...'; without this the voice tests red",
   "ref": "PR #710",
   "revert": "revert 847198f42"
+ },
+ {
+  "date": "2026-12-13 07:01",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "ship .890",
+  "value": "v3.33.890-alpha @ 4b9fe2532, 3 tips",
+  "why": "gate green 20309/0, Scripts==authored, adhoc pre-audit clean",
+  "ref": "intercom 33226",
+  "revert": "re-tag a fix; never force-push"
  }
 ]
