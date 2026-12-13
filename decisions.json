@@ -2278,5 +2278,15 @@
   "why": "same shape as the .892 memory leak (main 33449); small here but grows with the data",
   "ref": "lane/music-a-loader-reads-once b2a95d1f7",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-13 18:23",
+  "lane": "cowir-cutscenes",
+  "area": "tests",
+  "decision": "cutscene guards read once",
+  "value": "hoist loader into a local before the loop (3 files)",
+  "why": "leak shape from main 33449; same-file re-parse per pass",
+  "ref": "lane/cutscene-guards-read-once bde7da16a",
+  "revert": "revert the three hoists"
  }
 ]
