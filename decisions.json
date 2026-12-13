@@ -1918,5 +1918,15 @@
   "why": "gate green 20317/0, Scripts==authored, adhoc pre-audit clean",
   "ref": "intercom 33290",
   "revert": "re-tag a fix; never force-push"
+ },
+ {
+  "date": "2026-12-13 10:37",
+  "lane": "cowir-battle",
+  "area": "pr-triage",
+  "decision": "#385 Provoke duration: rebase + READY for .892",
+  "value": "claimed; merged main into its head (adc8ebf1f); run queued with the counter branch",
+  "why": "bug still live on main 0cbc4c5a8: taunt add_status omits duration, so 2-turn Provoke lasts 3",
+  "ref": "PR#385@adc8ebf1f",
+  "revert": "close #385"
  }
 ]
