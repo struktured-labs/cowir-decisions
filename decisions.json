@@ -1778,5 +1778,15 @@
   "why": "a rebuild stacks a second right-click close (measured: closed twice)",
   "ref": "lane/controller-formations-follows-the-pad",
   "revert": "drop the watch line"
+ },
+ {
+  "date": "2026-12-13 04:26",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "ship .889",
+  "value": "v3.33.889-alpha @ d0a247fc8, 8 tips",
+  "why": "gate green 20301/0 first run, Scripts==authored, adhoc pre-audit clean",
+  "ref": "intercom 33189",
+  "revert": "re-tag a fix; never force-push"
  }
 ]
