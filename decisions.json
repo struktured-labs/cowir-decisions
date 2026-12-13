@@ -2038,5 +2038,15 @@
   "why": "no WorldAtlas on main; 31714 says decide, not wait",
   "ref": "PR #461",
   "revert": "mark #461 superseded"
+ },
+ {
+  "date": "2026-12-13 10:39",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "PR #408 box_hold GUT flock",
+  "value": "REBASE (re-cut from main 0cbc4c5a8)",
+  "why": "main's box_hold runs without the GUT flock and box_busy has no --gut-lock; a box_hold-only replay fails its selftest, so neither half is superseded",
+  "ref": "PR#408 7023272f9",
+  "revert": "drop the re-cut branch; #408 stays as is"
  }
 ]
