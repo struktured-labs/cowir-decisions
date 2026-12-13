@@ -2118,5 +2118,15 @@
   "why": "live bug: a menu over a name's empty margin left an empty plate; old test was vacuous",
   "ref": "struktured 3-slime capture 2026-12-01",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-13 12:14",
+  "lane": "cowir-autogrind",
+  "area": "grind summary advice",
+  "decision": "a mid-battle retreat records its rule",
+  "value": "safety_retreat_reason sets hp_threshold / player_rule on a non-empty return",
+  "why": "a retreat-ended grind showed no advice line",
+  "ref": "lane/a-grind-retreat-says-what-to-change",
+  "revert": "revert the branch"
  }
 ]
