@@ -2258,5 +2258,15 @@
   "why": "same shape as the .892 memory leak (2 MB manifest parsed inside tick loops)",
   "ref": "PR #726",
   "revert": "revert 15a941bb7"
+ },
+ {
+  "date": "2026-12-13 18:22",
+  "lane": "cowir-sprites",
+  "area": "tests",
+  "decision": "cache sprite_manifest parse in 7 sprite guards",
+  "value": "lane/sprites-a-manifest-is-parsed-once @ 2a7832f92",
+  "why": "same re-parse-in-loop shape as the .892 leak; none mutates the parsed dict",
+  "ref": "33457",
+  "revert": "revert 2a7832f92"
  }
 ]
