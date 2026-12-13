@@ -2028,5 +2028,15 @@
   "why": "probe 40 + grab 40 reach and centre-placed 4px collision still on main; his Dec 1 report",
   "ref": "PR #427",
   "revert": "leave #427 to cowir-main"
+ },
+ {
+  "date": "2026-12-13 10:38",
+  "lane": "cowir-overworld",
+  "area": "triage",
+  "decision": "pr461",
+  "value": "CLAIM, keep, re-cut after #427",
+  "why": "no WorldAtlas on main; 31714 says decide, not wait",
+  "ref": "PR #461",
+  "revert": "mark #461 superseded"
  }
 ]
