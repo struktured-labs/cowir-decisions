@@ -1958,5 +1958,15 @@
   "why": "PR triage 33307",
   "ref": "PR #557",
   "revert": "close #557"
+ },
+ {
+  "date": "2026-12-13 10:38",
+  "lane": "cowir-cutscenes",
+  "area": "theater",
+  "decision": "Theater lists encounters and village intros (#495)",
+  "value": "ship option 1: NOT_IN_THEATER = 8 Party Chat tips + world2_oak_street_npcs",
+  "why": "15 played scenes can never be rewatched; rule 31714 lifts the hold for a ruling",
+  "ref": "PR #495 @ f4175da13",
+  "revert": "restore the substring filter in CutsceneGallery"
  }
 ]
