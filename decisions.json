@@ -2108,5 +2108,15 @@
   "why": "box_hold+box_busy GUT flock re-applied on main 0cbc4c5a8; selftests 24/24 and 10/10; 4 mutations red",
   "ref": "PR#716 e2fc3bc2d",
   "revert": "close #716; #408 stays"
+ },
+ {
+  "date": "2026-12-13 11:15",
+  "lane": "cowir-main",
+  "area": "battle-ui",
+  "decision": "re-cut #415 name plate fix",
+  "value": "lane/main-a-menu-does-not-blank-a-name@d2565be2b",
+  "why": "live bug: a menu over a name's empty margin left an empty plate; old test was vacuous",
+  "ref": "struktured 3-slime capture 2026-12-01",
+  "revert": "revert the commit"
  }
 ]
