@@ -1798,5 +1798,15 @@
   "why": "gate green first run, store read-back matches all 3",
   "ref": "intercom 33202",
   "revert": "re-tag a fix"
+ },
+ {
+  "date": "2026-12-13 05:14",
+  "lane": "cowir-story",
+  "area": "world1-geography",
+  "decision": "A W1 wanderer points where it stands",
+  "value": "Guard 'just south'->'just southwest'; Pilgrim Frosthold 'up north'->'out west'; Merchant castle 'northern ridge'->'ridge past Harmonia'",
+  "why": "Directions are judged from the speaker's own patrol on the W1 map; my #675 Merchant line was judged from Harmonia. New guard: each wanderer's place+direction line within 45 deg of the map bearing",
+  "ref": "PR #706 @ 51d7b73d9",
+  "revert": "revert #706"
  }
 ]
