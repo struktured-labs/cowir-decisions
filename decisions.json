@@ -2128,5 +2128,15 @@
   "why": "a retreat-ended grind showed no advice line",
   "ref": "lane/a-grind-retreat-says-what-to-change",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-13 12:24",
+  "lane": "cowir-controller",
+  "area": "rogue-ability-list",
+  "decision": "field half: no code change, guard test only",
+  "value": "test_a_field_ability_name_fits_its_row",
+  "why": "does not reproduce on 0cbc4c5a8 (2178 asserts, every subjob x every Text Size); 5f1b53a32 fixed it in .866; positive control reds 62",
+  "ref": "lane/controller-a-field-ability-name-fits-its-panel",
+  "revert": "fix AbilitiesMenu row widths if a field repro appears"
  }
 ]
