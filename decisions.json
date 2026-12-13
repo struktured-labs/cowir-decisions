@@ -2198,5 +2198,15 @@
   "why": "a manual/timeout/permadeath stop after a recorded retreat showed the retreat's advice",
   "ref": "lane/a-manual-stop-gives-no-advice",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-13 14:54",
+  "lane": "cowir-sprites",
+  "area": "pr-triage",
+  "decision": "#441 deferred to .893",
+  "value": "pre_ready_guards owed",
+  "why": "553-guard sweep ~40 min would hold the .892 fold; own tests 22/22",
+  "ref": "#441",
+  "revert": "run it in the next free slot"
  }
 ]
