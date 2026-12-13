@@ -1838,5 +1838,15 @@
   "why": "5 Calibrant B takes shipped without their first words (a first-colon speaker-label split)",
   "ref": "PR #709",
   "revert": "revert 4ab37be62"
+ },
+ {
+  "date": "2026-12-13 06:31",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "manifest follows story's name-once boss lines",
+  "value": "shadow_knight_03/cursed_armor_02/meta_knight_04 manifest line = new boss_dialogue text, source_sha re-hashed; no audio",
+  "why": "story wraps them as Name: '...'; without this the voice tests red",
+  "ref": "PR #710",
+  "revert": "revert 847198f42"
  }
 ]
