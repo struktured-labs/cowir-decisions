@@ -1898,5 +1898,15 @@
   "why": "spoken_line lifts a signature only off a quoted body, so these three were logged as Name: \"Name: ...\". Name kept (Meta Knight rename is held for struktured). New arm in test_a_boss_line_is_not_signed_twice_regression; sfx #710 carries the manifest side",
   "ref": "PR #711 @ 90a3634ee (+ #710 @ 44de7ad88)",
   "revert": "revert #711 with #710"
+ },
+ {
+  "date": "2026-12-13 09:43",
+  "lane": "cowir-battle",
+  "area": "enemy-ai",
+  "decision": "a last_attacker ability (Counter, Royal Spite) strikes whoever last struck the caster",
+  "value": "record the attacker on each foe an attack/offensive ability reaches; _choose_target prefers them while legal; taunt outranks; fallback to the usual pick",
+  "why": "13 monsters' counters were aimed like any swing because target_type last_attacker had no consumer",
+  "ref": "lane/battle-a-counter-answers-who-struck@c62a690d6",
+  "revert": "drop the last_attacker branch in BattleManager._choose_target"
  }
 ]
