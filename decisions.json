@@ -1888,5 +1888,15 @@
   "why": "the two commonest endings showed no advice line",
   "ref": "lane/a-grind-loss-says-what-to-change",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-13 08:51",
+  "lane": "cowir-story",
+  "area": "boss-dialogue",
+  "decision": "A boss says its own name once",
+  "value": "Shadow Knight / Cursed Armor / Meta Knight defeat lines wrapped as Name: '...' (house format)",
+  "why": "spoken_line lifts a signature only off a quoted body, so these three were logged as Name: \"Name: ...\". Name kept (Meta Knight rename is held for struktured). New arm in test_a_boss_line_is_not_signed_twice_regression; sfx #710 carries the manifest side",
+  "ref": "PR #711 @ 90a3634ee (+ #710 @ 44de7ad88)",
+  "revert": "revert #711 with #710"
  }
 ]
