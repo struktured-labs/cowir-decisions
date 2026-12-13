@@ -1978,5 +1978,15 @@
   "why": "absolute_zero/ice_prison have no charge_log on main 0cbc4c5a8; the narration must match it",
   "ref": "PR #435",
   "revert": "n/a"
+ },
+ {
+  "date": "2026-12-13 10:38",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".891 live",
+  "value": "web #2698620 linux #2698464 windows #2698509",
+  "why": "gate green, store read-back matches all 3",
+  "ref": "intercom 33298",
+  "revert": "re-tag a fix"
  }
 ]
