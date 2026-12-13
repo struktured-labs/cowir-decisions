@@ -2208,5 +2208,15 @@
   "why": "553-guard sweep ~40 min would hold the .892 fold; own tests 22/22",
   "ref": "#441",
   "revert": "run it in the next free slot"
+ },
+ {
+  "date": "2026-12-13 14:55",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".892 fold",
+  "value": "fold/v3.33.892 @ 685b54161, 12 tips",
+  "why": "all reviewed; #385 folded via lane/battle-provoke-lasts-two-turns, a new name for its exact commit 9967c7531 since fold.sh reads origin/lane only",
+  "ref": "intercom 33420",
+  "revert": "drop the fold branch"
  }
 ]
