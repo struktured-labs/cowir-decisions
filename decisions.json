@@ -2188,5 +2188,15 @@
   "why": "size-guess mirrored 22 left-drawn roamers; registering opted 74 sheets into hand-made review/eye guards (3 false eyes)",
   "ref": "#715",
   "revert": "revert 4e7278f4f"
+ },
+ {
+  "date": "2026-12-13 14:52",
+  "lane": "cowir-autogrind",
+  "area": "grind summary advice",
+  "decision": "advice key belongs to the stop that recorded it",
+  "value": "_record_stop_rule(rule, reason); stop_autogrind clears the key for any other reason",
+  "why": "a manual/timeout/permadeath stop after a recorded retreat showed the retreat's advice",
+  "ref": "lane/a-manual-stop-gives-no-advice",
+  "revert": "revert the branch"
  }
 ]
