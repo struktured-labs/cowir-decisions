@@ -1948,5 +1948,15 @@
   "why": "Main's later rule accepts the nameplate or a speaker label from the quest's own scenes; every giver passes. #462's 16-file rename to nameplate forms is 11 days stale and unneeded",
   "ref": "PR #462 @ 9f80745e4",
   "revert": "reopen #462 and rebase"
+ },
+ {
+  "date": "2026-12-13 10:37",
+  "lane": "cowir-sfx",
+  "area": "voice-tests",
+  "decision": "#557 kept: rebased (merge of main) for .892",
+  "value": "its new arm (every hero/bark recording plays as itself) is not on main; its KNOWN exemption is dropped since main removed the clip; offline replica: 959 seen, 0 shadowed",
+  "why": "PR triage 33307",
+  "ref": "PR #557",
+  "revert": "close #557"
  }
 ]
