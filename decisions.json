@@ -1748,5 +1748,15 @@
   "why": "a unit killed at its 1800M cap read LOADING for 90 s",
   "ref": "lane/ai-a-local-model-that-died-is-not-loading",
   "revert": "revert the 3 commits"
+ },
+ {
+  "date": "2026-12-13 02:29",
+  "lane": "cowir-cutscenes",
+  "area": "cutscenes",
+  "decision": "after_cave child's mother cast as a woman",
+  "value": "child_mother young_woman, pump_villager young_man",
+  "why": "speaker is Child's mother; young_man is a moustached man; pump villager's lines name no gender",
+  "ref": "lane/the-mother-is-a-woman@6b8d50ce5",
+  "revert": "swap the two archetypes back"
  }
 ]
