@@ -1718,5 +1718,15 @@
   "why": "both Lockward takes shipped saying their narration aloud and nothing checked",
   "ref": "PR #698",
   "revert": "revert 97ed38f40"
+ },
+ {
+  "date": "2026-12-13 00:47",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "ship .888",
+  "value": "v3.33.888-alpha @ defcce100, 6 tips",
+  "why": "third gate green 20286/0 on the unmoved tree; reds 1-2 were two different wall-clock test bounds unrelated to the fold, each 4/4 x3 alone; green folds always publish",
+  "ref": "intercom 33134",
+  "revert": "re-tag a fix; never force-push"
  }
 ]
