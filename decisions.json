@@ -2168,5 +2168,15 @@
   "why": "box_busy 24/24, box_hold 10/10, pre_ready_guards 19 scripts 136/136 EC 0",
   "ref": "PR#716",
   "revert": "close PR #716"
+ },
+ {
+  "date": "2026-12-13 13:54",
+  "lane": "cowir-main",
+  "area": "tooling",
+  "decision": "fold #716 box_hold GUT flock",
+  "value": "e2fc3bc2d32ff5d468317489b6621a28f94b8f38",
+  "why": "read by main (adhoc cannot self-audit): /proc/locks key matches kernel %02x:%02x:ino, arm 24a proves it on a real flock; refusal path exits 3 without running",
+  "ref": "intercom 33401",
+  "revert": "revert the merge"
  }
 ]
