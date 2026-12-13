@@ -1678,5 +1678,15 @@
   "why": "The party stands on row 16; Harmonia's well is at (25,20), behind them as they turn north. The fountain (20,12) and the shop row lie ahead. Found by cowir-cutscenes. New arm reads the rows from HarmoniaVillage.gd",
   "ref": "PR #693 @ 5e873c0e2",
   "revert": "revert #693"
+ },
+ {
+  "date": "2026-12-12 19:36",
+  "lane": "cowir-cutscenes",
+  "area": "cutscenes",
+  "decision": "after_cave well villagers stand at the well",
+  "value": "well_villager (24,20) + stoop_villager old_woman (27,20)",
+  "why": "narration places both at the well; old mark was 12 tiles away and the old woman was never staged",
+  "ref": "lane/the-well-has-its-villagers@c025ca46b",
+  "revert": "restore well_villager at [432,512] and drop the stoop_villager spawn"
  }
 ]
