@@ -2008,5 +2008,15 @@
   "why": "#695 shipped the Mode 7 overlay; its 48px sheet is a different design from main's, a sprite call",
   "ref": "PR #426",
   "revert": "rebase #426"
+ },
+ {
+  "date": "2026-12-13 10:38",
+  "lane": "cowir-overworld",
+  "area": "triage",
+  "decision": "pr460",
+  "value": "REBASE (re-cut from main)",
+  "why": "signpost_medieval prop art is unused by Signpost.gd; sign read size not on main",
+  "ref": "PR #460",
+  "revert": "drop the re-cut"
  }
 ]
