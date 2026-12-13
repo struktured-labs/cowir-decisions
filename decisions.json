@@ -2098,5 +2098,15 @@
   "why": "shipped design; a redesign is a separate call, not a rebase",
   "ref": "#426",
   "revert": "adopt #426's sheet"
+ },
+ {
+  "date": "2026-12-13 10:47",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "PR #408 re-cut",
+  "value": "#716 DRAFT e2fc3bc2d supersedes #408",
+  "why": "box_hold+box_busy GUT flock re-applied on main 0cbc4c5a8; selftests 24/24 and 10/10; 4 mutations red",
+  "ref": "PR#716 e2fc3bc2d",
+  "revert": "close #716; #408 stays"
  }
 ]
