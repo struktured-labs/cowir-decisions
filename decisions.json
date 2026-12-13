@@ -1758,5 +1758,15 @@
   "why": "speaker is Child's mother; young_man is a moustached man; pump villager's lines name no gender",
   "ref": "lane/the-mother-is-a-woman@6b8d50ce5",
   "revert": "swap the two archetypes back"
+ },
+ {
+  "date": "2026-12-13 02:34",
+  "lane": "cowir-autogrind",
+  "area": "grind console recent sessions",
+  "decision": "label rows by time run; cut long rows with an ellipsis",
+  "value": "MM-DD HH:MM from the session timestamp; stop reason cut to fit the panel",
+  "why": "#N was a slot in a 10-capped history, so the newest always read #10; wrapping cannot work because the Label grows to its text and its line count is stale at build",
+  "ref": "lane/a-grind-session-says-when-it-ran",
+  "revert": "revert the branch"
  }
 ]
