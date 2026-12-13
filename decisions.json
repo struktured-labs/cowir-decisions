@@ -1708,5 +1708,15 @@
   "why": ".888 gate cut a won boss+cameo fight at 30 s under load; a flat wall-clock wait is a flake under a long run",
   "ref": "lane/music-a-slow-fight-is-not-a-stuck-one 8a6a7a28f",
   "revert": "restore const CAP_MS := 30000 and the flat while loop"
+ },
+ {
+  "date": "2026-12-13 00:09",
+  "lane": "cowir-sfx",
+  "area": "voice-tooling",
+  "decision": "a boss recast refuses to speak its stage direction",
+  "value": "boss_recast_jobs refuses when spoken starts with the line's speaker-naming opening sentence; prints the --say with the speech alone",
+  "why": "both Lockward takes shipped saying their narration aloud and nothing checked",
+  "ref": "PR #698",
+  "revert": "revert 97ed38f40"
  }
 ]
