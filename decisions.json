@@ -1768,5 +1768,15 @@
   "why": "#N was a slot in a 10-capped history, so the newest always read #10; wrapping cannot work because the Label grows to its text and its line count is stale at build",
   "ref": "lane/a-grind-session-says-when-it-ran",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-13 02:50",
+  "lane": "cowir-controller",
+  "area": "input-hints",
+  "decision": "Formations hint re-derives on pad change, in place",
+  "value": "PadCaptionRefresh.watch -> _refresh_hint_for_pad",
+  "why": "a rebuild stacks a second right-click close (measured: closed twice)",
+  "ref": "lane/controller-formations-follows-the-pad",
+  "revert": "drop the watch line"
  }
 ]
