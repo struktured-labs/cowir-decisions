@@ -2058,5 +2058,15 @@
   "why": "64/74 roamers stale vs regenerated battle sheets; 21 visibly wrong (slash arcs, two creatures)",
   "ref": "#715",
   "revert": "close #715; roamers revert to 18e06ba5f cuts"
+ },
+ {
+  "date": "2026-12-13 10:43",
+  "lane": "cowir-sprites",
+  "area": "pr-triage",
+  "decision": "#451 SUPERSEDED",
+  "value": "by #715",
+  "why": "main's battle idles are now frames 0-1; #451's re-ranges would hit attack frames",
+  "ref": "#451",
+  "revert": "reopen #451"
  }
 ]
