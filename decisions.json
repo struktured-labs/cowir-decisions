@@ -2298,5 +2298,15 @@
   "why": "same loader-in-loop shape as the .892 gate leak; test-only",
   "ref": "PR#728",
   "revert": "close PR #728"
+ },
+ {
+  "date": "2026-12-13 18:50",
+  "lane": "cowir-sfx",
+  "area": "voice-tooling",
+  "decision": "the audit prints its re-record command",
+  "value": "--audit prints --recast for its listen rows: free-engine heroes/barks and boss lines, never Fighter, Glacius, cleared or homophone-only",
+  "why": "re-takes needed a hand-typed key list; the bark audit already prints one",
+  "ref": "PR #729 (stacked on #724)",
+  "revert": "revert 339092818"
  }
 ]
