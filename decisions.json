@@ -2248,5 +2248,15 @@
   "why": "gate 1 killed at 56 GB by grokbot; capped bisect pinned test_identical_assets_agree_on_provenance (re-parsed 2.1 MB manifest per key, 8 GB cap killed alone; fixed 0.5 s 522 MB); regate under MemoryMax=24G",
   "ref": "intercom 33423",
   "revert": "drop the 13th tip"
+ },
+ {
+  "date": "2026-12-13 18:21",
+  "lane": "cowir-sfx",
+  "area": "voice-tests",
+  "decision": "bolting-roamer test parses the manifest once",
+  "value": "cache _file() per test instance",
+  "why": "same shape as the .892 memory leak (2 MB manifest parsed inside tick loops)",
+  "ref": "PR #726",
+  "revert": "revert 15a941bb7"
  }
 ]
