@@ -1938,5 +1938,15 @@
   "why": "all 6 content commits are ancestors of 0cbc4c5a8; tip is a clean auto-merge of two main parents",
   "ref": "PR #428",
   "revert": "reopen and rebase if a missing piece is found"
+ },
+ {
+  "date": "2026-12-13 10:37",
+  "lane": "cowir-story",
+  "area": "pr-triage",
+  "decision": "#462 superseded",
+  "value": "SUPERSEDED by 518d34475 (test_a_quest_giver_is_named_as_the_world_names_them)",
+  "why": "Main's later rule accepts the nameplate or a speaker label from the quest's own scenes; every giver passes. #462's 16-file rename to nameplate forms is 11 days stale and unneeded",
+  "ref": "PR #462 @ 9f80745e4",
+  "revert": "reopen #462 and rebase"
  }
 ]
