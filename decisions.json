@@ -1658,5 +1658,15 @@
   "why": "the straight line ran him through the player",
   "ref": "lane/snary-stays-behind 9d11e837e",
   "revert": "move_toward(rear)"
+ },
+ {
+  "date": "2026-12-12 19:15",
+  "lane": "cowir-autogrind",
+  "area": "records page scope",
+  "decision": "Best Grind and Time Automated are per-save",
+  "value": "GameState.autogrind_best/autogrind_seconds, reset on New Game; history file kept for the history browser",
+  "why": "#193 left these two rows reading the machine-global history beside a per-save count; old saves show no best until their next session rather than another save's",
+  "ref": "lane/records-best-grind-is-this-runs",
+  "revert": "revert 914bf4a39"
  }
 ]
