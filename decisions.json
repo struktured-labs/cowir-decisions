@@ -2178,5 +2178,15 @@
   "why": "read by main (adhoc cannot self-audit): /proc/locks key matches kernel %02x:%02x:ino, arm 24a proves it on a real flock; refusal path exits 3 without running",
   "ref": "intercom 33401",
   "revert": "revert the merge"
+ },
+ {
+  "date": "2026-12-13 13:57",
+  "lane": "cowir-sprites",
+  "area": "roamers",
+  "decision": "derive facing from declared drawn_facing; provenance in a sidecar, not overworld_monster_sheets",
+  "value": "#715 @ 4e7278f4f",
+  "why": "size-guess mirrored 22 left-drawn roamers; registering opted 74 sheets into hand-made review/eye guards (3 false eyes)",
+  "ref": "#715",
+  "revert": "revert 4e7278f4f"
  }
 ]
