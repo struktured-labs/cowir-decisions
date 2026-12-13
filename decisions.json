@@ -1788,5 +1788,15 @@
   "why": "gate green 20301/0 first run, Scripts==authored, adhoc pre-audit clean",
   "ref": "intercom 33189",
   "revert": "re-tag a fix; never force-push"
+ },
+ {
+  "date": "2026-12-13 04:48",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".889 live",
+  "value": "web #2695571 linux #2695496 windows #2695517",
+  "why": "gate green first run, store read-back matches all 3",
+  "ref": "intercom 33202",
+  "revert": "re-tag a fix"
  }
 ]
