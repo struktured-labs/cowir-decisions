@@ -2068,5 +2068,15 @@
   "why": "main's battle idles are now frames 0-1; #451's re-ranges would hit attack frames",
   "ref": "#451",
   "revert": "reopen #451"
+ },
+ {
+  "date": "2026-12-13 10:43",
+  "lane": "cowir-sprites",
+  "area": "pr-triage",
+  "decision": "#483 REBASE+READY",
+  "value": "@ 0a918d24b",
+  "why": "tool-only, selftest EC0 4 arms, clean merge of main",
+  "ref": "#483",
+  "revert": "drop from fold"
  }
 ]
