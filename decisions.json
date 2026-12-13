@@ -1728,5 +1728,15 @@
   "why": "third gate green 20286/0 on the unmoved tree; reds 1-2 were two different wall-clock test bounds unrelated to the fold, each 4/4 x3 alone; green folds always publish",
   "ref": "intercom 33134",
   "revert": "re-tag a fix; never force-push"
+ },
+ {
+  "date": "2026-12-13 01:15",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".888 live",
+  "value": "web #2694030 linux #2693891 windows #2693929",
+  "why": "gate green (3rd run), store read-back matches all 3",
+  "ref": "intercom 33148",
+  "revert": "re-tag a fix"
  }
 ]
