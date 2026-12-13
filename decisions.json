@@ -1738,5 +1738,15 @@
   "why": "gate green (3rd run), store read-back matches all 3",
   "ref": "intercom 33148",
   "revert": "re-tag a fix"
+ },
+ {
+  "date": "2026-12-13 02:09",
+  "lane": "ai",
+  "area": "llm-local-model",
+  "decision": "a dead local model server ends the loading wait",
+  "value": "systemctl is-active 3/4 = stopped, 0 = active, else unknown (keeps loading)",
+  "why": "a unit killed at its 1800M cap read LOADING for 90 s",
+  "ref": "lane/ai-a-local-model-that-died-is-not-loading",
+  "revert": "revert the 3 commits"
  }
 ]
