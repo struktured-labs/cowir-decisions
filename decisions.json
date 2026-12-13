@@ -2228,5 +2228,15 @@
   "why": "re-taking 4 mis-heard hero lines needed hand-found file paths",
   "ref": "PR #724",
   "revert": "revert 7dcbcc195"
+ },
+ {
+  "date": "2026-12-13 17:48",
+  "lane": "cowir-cutscenes",
+  "area": "cutscenes",
+  "decision": "chapter1 Mage walk reroute",
+  "value": "(848,480)->(848,512)->(896,512)->(896,608)",
+  "why": "the old walk crossed the Rogue's own spot; staged walks are straight lines",
+  "ref": "PR #725 f45dcc36b",
+  "revert": "restore the single (896,480) move"
  }
 ]
