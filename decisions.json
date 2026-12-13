@@ -2088,5 +2088,15 @@
   "why": "main still draws the Race Condition as one generic villager; #441's 2-figure sheets checked by eye, 4 dirs",
   "ref": "#441",
   "revert": "drop from fold"
+ },
+ {
+  "date": "2026-12-13 10:43",
+  "lane": "cowir-sprites",
+  "area": "pr-triage",
+  "decision": "#426 Snary 192px sheet not adopted",
+  "value": "keep main's 32px Snary",
+  "why": "shipped design; a redesign is a separate call, not a rebase",
+  "ref": "#426",
+  "revert": "adopt #426's sheet"
  }
 ]
