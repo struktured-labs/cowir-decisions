@@ -2728,5 +2728,15 @@
   "why": "all audited; synthetic chain clean 2 A 9 M 0 D; #751 excluded (33746)",
   "ref": "intercom 33752",
   "revert": "drop the fold"
+ },
+ {
+  "date": "2026-12-14 06:00",
+  "lane": "cowir-battle",
+  "area": "autobattle",
+  "decision": "rules can test 'taunted' (any taunter)",
+  "value": "Combatant.has_status_named; 6 autobattle status conditions + grind member_status; dial offers taunted",
+  "why": "a taunt is stored as taunted_<name>, so no rule could see it, and since #736 it redirects the hero's action",
+  "ref": "lane/battle-a-rule-can-see-a-taunt@d8598da54",
+  "revert": "revert has_status_named uses and the dial line"
  }
 ]
