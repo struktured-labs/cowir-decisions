@@ -3018,5 +3018,15 @@
   "why": "positive control on .896 code reds 1 of 11 with the parity failure, seeded with 12 saves; closes the .896 split-publish gap and .892's save-only class",
   "ref": "intercom 33914",
   "revert": "revert chain.sh.tmpl"
+ },
+ {
+  "date": "2026-12-14 13:32",
+  "lane": "cowir-battle",
+  "area": "tests",
+  "decision": "All In and random_stat_change source pins read the shared consts",
+  "value": "BRAVE_AP_GRANT / REASSIGN_STATS",
+  "why": "#768 hoisted the literals they pinned",
+  "ref": "lane/battle-grind-twins-read-live-consts@5b49ae2a0",
+  "revert": "revert the two test lines"
  }
 ]
