@@ -2748,5 +2748,15 @@
   "why": "court/caught is one sound in the Mage's Surrey accent; 5 re-takes could not change it",
   "ref": "lane/sfx-an-english-voice-drops-its-r@64cc3e894",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-14 06:48",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "Adapt: honest description now, learning version to struktured",
+  "value": "text-only fix in .896",
+  "why": "Adapt text says it learns resistance to the last ability; arm is a flat +30% DEF that magic ignores. Text fix changes no numbers; the learning version changes 3 bosses incl. the autogrind meta-boss = balance",
+  "ref": "intercom 33763",
+  "revert": "keep the old text"
  }
 ]
