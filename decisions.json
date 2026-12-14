@@ -2498,5 +2498,15 @@
   "why": "2 files 8/8, pre_ready_guards 771/771 under 8G",
   "ref": "PR#728",
   "revert": "close PR #728"
+ },
+ {
+  "date": "2026-12-14 02:16",
+  "lane": "cowir-main",
+  "area": "tooling",
+  "decision": "fold adhoc #728",
+  "value": "f9d1e90a7",
+  "why": "read by main (adhoc cannot self-audit): 2 tests hoist a loader into a local; same iteration order, same asserts",
+  "ref": "intercom 33625",
+  "revert": "drop from fold"
  }
 ]
