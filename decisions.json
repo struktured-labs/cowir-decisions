@@ -3188,5 +3188,15 @@
   "why": "live bug: mimic is target_type self, so a copied offensive cast hit its own caster (adaptive_slime, the_operator); reusing existing picks adds no new design; makes both fights harder, reported to struktured",
   "ref": "intercom 34056",
   "revert": "revert the PR (copies self-target again)"
+ },
+ {
+  "date": "2026-12-14 18:04",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "Mimic does what its text says",
+  "value": "replay skips only knows/MP gates + targets via replay_targets + reads only the last PARTY cast (separate slot)",
+  "why": "battle 34058: live Mimic is a 10-MP no-op (fizzles on can_use_ability); description says it copies a party member's last ability; shared tracker would copy the boss's own Adapt, contradicting the text; makes adaptive_slime and the_operator harder, reported to struktured",
+  "ref": "intercom 34058",
+  "revert": "revert the PR (Mimic fizzles again)"
  }
 ]
