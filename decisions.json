@@ -2998,5 +2998,15 @@
   "why": "parity by construction, not copy (adhoc 33907, main 33908)",
   "ref": "lane/battle-grind-twins-read-live-consts",
   "revert": "inline the literals back"
+ },
+ {
+  "date": "2026-12-14 12:40",
+  "lane": "cowir-overworld",
+  "area": "cave",
+  "decision": "Whispering Cave 'pre-existing jams' were a test artefact (walk crossed stairs); no cave map change",
+  "value": "5ce6cc7fd",
+  "why": "probe with triggers off: 0 jams on floors 1-6; triggers live: floor 4 ends on 5 and the jams return",
+  "ref": "lane/overworld-cave-walk-turns-off-stairs",
+  "revert": "revert the test commit"
  }
 ]
