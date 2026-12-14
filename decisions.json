@@ -2368,5 +2368,15 @@
   "why": "gate green 3589/20348/0 under 24G; tag gated: line -> VERDICT=SKIP; store matches on all 3; .892 tag superseded, never published",
   "ref": "intercom 33551",
   "revert": "republish v3.33.891-alpha"
+ },
+ {
+  "date": "2026-12-14 00:11",
+  "lane": "cowir-story",
+  "area": "dialogue",
+  "decision": "W2 Dog Walker hints point where the map puts them",
+  "value": "Maple Heights 'out east, just off the main road'; gear-shaped hole 'out east, past the mall'",
+  "why": "Both lines named the wrong direction from the Dog Walker's patrol (north 71 deg off, south of the park ~85 deg off); a new guard checks every W2-W5 wanderer compass claim against the authored places",
+  "ref": "PR #722 @ 571d2c647",
+  "revert": "revert the 2 lines in SuburbanOverworld.gd and delete test_a_sprawl_wanderer_points_where_it_stands.gd"
  }
 ]
