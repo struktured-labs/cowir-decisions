@@ -3078,5 +3078,15 @@
   "why": "gate green 20430/0, 3606 scripts, seeded isolated 11/11; re-unifies .896's split",
   "ref": "intercom 33981",
   "revert": "re-point channels to .896 desktop / .895 web"
+ },
+ {
+  "date": "2026-12-14 15:52",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".897 LIVE, store re-unified",
+  "value": "web #2715092 linux #2714904 windows #2714976 @ 03d61f916",
+  "why": "publish ec 0, read-back identical on all three; web pck 185.95 MB (+1.84 MB, the Arbiter), 13.05 MB to the 199 MB limit",
+  "ref": "intercom 33986",
+  "revert": "re-point channels to the .896/.895 builds"
  }
 ]
