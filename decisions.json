@@ -2518,5 +2518,15 @@
   "why": "Mage walks around the Rogue; new test 8/8 with live geometry, 21 neighbours 189/189, mutation names steps 45-46, guards 1540/1540",
   "ref": "PR #725",
   "revert": "revert world1_chapter1.json to main"
+ },
+ {
+  "date": "2026-12-14 02:29",
+  "lane": "cowir-cutscenes",
+  "area": "tests",
+  "decision": "PR #727 READY",
+  "value": "5ac561403",
+  "why": "4 cutscene guards read their data once; 16/16, guards 771/771; no mutation: a hoisted read changes no verdict",
+  "ref": "PR #727",
+  "revert": "revert the 4 test files"
  }
 ]
