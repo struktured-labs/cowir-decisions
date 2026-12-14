@@ -3028,5 +3028,15 @@
   "why": "#768 hoisted the literals they pinned",
   "ref": "lane/battle-grind-twins-read-live-consts@5b49ae2a0",
   "revert": "revert the two test lines"
+ },
+ {
+  "date": "2026-12-14 14:00",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "audit prices each silent boss in web bytes (overhead + per-char fit)",
+  "value": "silent_web_cost",
+  "why": "remaining 19 silent bosses ~27.2 MB at master vs ~13.3 MB runway; per-line extrapolation said ~17.8",
+  "ref": "lane/sfx-a-silent-boss-shows-its-web-cost@51fbf5a0a",
+  "revert": "revert the commit"
  }
 ]
