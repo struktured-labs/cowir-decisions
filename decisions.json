@@ -2348,5 +2348,15 @@
   "why": "mixed hero+boss recast with a boss --say was refused",
   "ref": "lane/sfx-a-boss-say-rides-a-mixed-recast@d45ebefb7",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-13 23:18",
+  "lane": "cowir-adhoc",
+  "area": "audit",
+  "decision": "audit_tag checks the publish-skip marker",
+  "value": "PUBLISH RE-RUNS THE SUITE finding",
+  "why": ".892 tag lacked the marker, publish re-ran and failed; I had called it FORMAT",
+  "ref": "cowir-adhoc/tools/audit_tag.sh",
+  "revert": "restore tmp/audit/audit_tag.sh.bak"
  }
 ]
