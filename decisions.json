@@ -2968,5 +2968,15 @@
   "why": "deploy 33895: production ships voice at master; struktured 2026-12-05 ruled max web quality, which supersedes the 11-02 note I cited; 469 lines at master need ~19.4 MB vs 14.9 MB left",
   "ref": "intercom 33895",
   "revert": "n/a"
+ },
+ {
+  "date": "2026-12-14 12:10",
+  "lane": "cowir-controller",
+  "area": "ui",
+  "decision": "Controls footer re-derives in place on bindings_changed",
+  "value": "30fdcd1ff",
+  "why": "A rebind on the Controls screen left its footer naming the old Confirm/Back (backwards after the Nintendo toggle); in place keeps the row and any overlay",
+  "ref": "lane/controller-the-controls-footer-follows-a-rebind",
+  "revert": "revert 30fdcd1ff"
  }
 ]
