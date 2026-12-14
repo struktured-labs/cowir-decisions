@@ -2988,5 +2988,15 @@
   "why": "Brave/Default read inert once their junk status went; census was blind to AP and the defending flag",
   "ref": "lane/battle-grind-parity-five@f4d59e47d",
   "revert": "drop the two fingerprint fields"
+ },
+ {
+  "date": "2026-12-14 12:12",
+  "lane": "cowir-battle",
+  "area": "autogrind",
+  "decision": "grind support twins read BattleManager consts",
+  "value": "7 shared consts, no value change",
+  "why": "parity by construction, not copy (adhoc 33907, main 33908)",
+  "ref": "lane/battle-grind-twins-read-live-consts",
+  "revert": "inline the literals back"
  }
 ]
