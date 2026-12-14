@@ -2848,5 +2848,15 @@
   "why": "64 scenes main vs tip; 5 grid zeros all pressable off-grid; hedge-nook lost only its through-hedge press",
   "ref": "tmp/census/compare.txt",
   "revert": "re-run census"
+ },
+ {
+  "date": "2026-12-14 09:38",
+  "lane": "cowir-overworld",
+  "area": "interact",
+  "decision": "#758 collider kept: real-body 1-tile-gap walk in all interiors/villages/cave, 0 worse than old collider; 8 census zero-on-both are grid artefacts",
+  "value": "f05721a4f",
+  "why": "main 33790 asked for real-map gap coverage; fine scan answers 33829",
+  "ref": "#758 @ f05721a4f",
+  "revert": "move the collider to its own PR"
  }
 ]
