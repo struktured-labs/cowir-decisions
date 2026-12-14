@@ -2718,5 +2718,15 @@
   "why": "no measured saving; per-instance cache couples tests (main 33746)",
   "ref": "PR#751",
   "revert": "re-queue #751"
+ },
+ {
+  "date": "2026-12-14 05:34",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".895 fold",
+  "value": "fold/v3.33.895 @ 45ef651f0, 7 tips",
+  "why": "all audited; synthetic chain clean 2 A 9 M 0 D; #751 excluded (33746)",
+  "ref": "intercom 33752",
+  "revert": "drop the fold"
  }
 ]
