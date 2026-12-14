@@ -2828,5 +2828,15 @@
   "why": "they red with any saved profiles.json, the .892 publish shape (main 33808)",
   "ref": "lane/battle-grind-profile-tests-own-their-profiles@524770614",
   "revert": "drop the two lines"
+ },
+ {
+  "date": "2026-12-14 09:08",
+  "lane": "cowir-battle",
+  "area": "tests",
+  "decision": "grind-profile tests restore AutobattleSystem persistence flag",
+  "value": "capture in before_each, restore last in after_each",
+  "why": "nothing restored it, so later files depended on order (adhoc 33824)",
+  "ref": "lane/battle-grind-profile-tests-restore-the-flag@820875ed6",
+  "revert": "drop the capture/restore lines"
  }
 ]
