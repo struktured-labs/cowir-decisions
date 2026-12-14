@@ -3068,5 +3068,15 @@
   "why": "minimap abbreviations on a map with room; two keys on one cell would hide one by iteration order, and a combined label names the post-game spot early",
   "ref": "PR #773 @ 8f8932671",
   "revert": "revert WorldAtlasView.gd's FULL_NAMES/shown_places and delete test_the_world_map_says_each_place_in_full.gd"
+ },
+ {
+  "date": "2026-12-14 15:23",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".897 tagged and publishing",
+  "value": "v3.33.897-alpha @ 03d61f916",
+  "why": "gate green 20430/0, 3606 scripts, seeded isolated 11/11; re-unifies .896's split",
+  "ref": "intercom 33981",
+  "revert": "re-point channels to .896 desktop / .895 web"
  }
 ]
