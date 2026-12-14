@@ -2888,5 +2888,15 @@
   "why": "grind is meant to model live; these store an unread status where live changes the fight; live's values only, no new numbers; Guardian (player-side) fixes ship with enemy-side so difficulty does not drift one way",
   "ref": "intercom 33852",
   "revert": "leave the grind as is"
+ },
+ {
+  "date": "2026-12-14 10:17",
+  "lane": "cowir-battle",
+  "area": "autogrind",
+  "decision": "five grind support twins: ability_weaken, dispel_one, random_stat_change, brave_actions, default_stance",
+  "value": "live's values, one PR, Guardian pair with the enemy three",
+  "why": "grind stored junk statuses; cowir-main 33853 ruled D as parity fixes",
+  "ref": "lane/battle-grind-parity-five@9a7e09c37",
+  "revert": "remove the five elif arms"
  }
 ]
