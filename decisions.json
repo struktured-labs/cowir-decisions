@@ -2678,5 +2678,15 @@
   "why": "calibrant guard 11/11 with its portrait neighbour, guards 771/771; no mutation: a hoisted read changes no verdict",
   "ref": "PR #749",
   "revert": "revert the one test file"
+ },
+ {
+  "date": "2026-12-14 05:18",
+  "lane": "ai",
+  "area": "tests",
+  "decision": "persona guard gets a dungeon-only fixture arm",
+  "value": "2 arms, user:// fixture",
+  "why": "both live dungeon persona ids are also monster ids, so the dungeon route had no occupant and the scan could be emptied green (#752 mutation)",
+  "ref": "cowir-main 33715",
+  "revert": "delete the two arms"
  }
 ]
