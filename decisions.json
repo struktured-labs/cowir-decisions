@@ -3058,5 +3058,15 @@
   "why": "one message for both sent the #766 run to the wrong fix",
   "ref": "lane/sfx-a-missing-voice-is-not-a-closed-route@0e215eed9",
   "revert": "revert the commits"
+ },
+ {
+  "date": "2026-12-14 15:23",
+  "lane": "cowir-story",
+  "area": "ui-text",
+  "decision": "World Map labels say each place in full; W6 shared cell reads by story state",
+  "value": "FULL_NAMES from each place's door/sign; vertex_entrance/the_question cell shows 'The Vertex' until cutscene_flag_world6_calibrant_defeat_complete, then 'The Question'",
+  "why": "minimap abbreviations on a map with room; two keys on one cell would hide one by iteration order, and a combined label names the post-game spot early",
+  "ref": "PR #773 @ 8f8932671",
+  "revert": "revert WorldAtlasView.gd's FULL_NAMES/shown_places and delete test_the_world_map_says_each_place_in_full.gd"
  }
 ]
