@@ -2768,5 +2768,15 @@
   "why": "it promised learning and resistance; the arm is a flat DEF buff that magic ignores; learning version held for struktured (cowir-main 33764)",
   "ref": "lane/battle-adapt-says-what-it-does@3e90c782d",
   "revert": "restore the old description"
+ },
+ {
+  "date": "2026-12-14 07:29",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "publish v3.33.895-alpha",
+  "value": "web #2709971 linux #2709842 windows #2709890",
+  "why": "gate green 45ef651f0 (20387/0, 2845 s, peak 8.07 GB); adhoc tag audit clean; VERDICT=SKIP",
+  "ref": "intercom 33767",
+  "revert": "re-point channels to .894 builds #2708645/#2708516/#2708549"
  }
 ]
