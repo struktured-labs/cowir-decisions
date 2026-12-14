@@ -2908,5 +2908,15 @@
   "why": "509 lines from 20 voiced bosses play as blips and no command could record them",
   "ref": "lane/sfx-a-boss-speaks-its-cutscene-lines@d5563f44f",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-14 11:42",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".896 partial: desktop live, web blocked",
+  "value": "linux #2712159 windows #2712221 at .896 (read back clean); web #2709971 at .895",
+  "why": "web publish blocked by test/isolated mis-pin from #758 (feet collider asymmetry intended per overworld); desktop read back by main; .897 re-unifies; fold pre-gate now runs --isolated",
+  "ref": "intercom 33877",
+  "revert": "re-point linux/windows to .895 builds #2709842/#2709890"
  }
 ]
