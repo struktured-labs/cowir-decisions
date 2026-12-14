@@ -2548,5 +2548,15 @@
   "why": "Mode 7 renders showed a mid-glide camera; main 33577",
   "ref": "lane/overworld-a-shot-waits-for-its-camera 9ee31abfb",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-14 02:35",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".894 fold",
+  "value": "fold/v3.33.894 @ f07e41786, 23 tips",
+  "why": "all audited (adhoc, main for adhoc's own); synthetic chain clean 16 A 135 M 0 D; gate under 24G",
+  "ref": "intercom 33641",
+  "revert": "drop the fold"
  }
 ]
