@@ -2948,5 +2948,15 @@
   "why": "web pck 184.1 of 199 MB; 469 silent boss lines at master need ~19.4 MB (over by ~6.2), ~12.6 MB at 40k (fits); desktop keeps masters; web audio quality delegated by struktured 2026-11-02",
   "ref": "intercom 33891",
   "revert": "set WEB_VOICE_KBPS=0"
+ },
+ {
+  "date": "2026-12-14 11:48",
+  "lane": "cowir-main",
+  "area": "deploy",
+  "decision": "withdraw web voice tier change",
+  "value": "no change: WEB_VOICE_KBPS=40 already in production since .494",
+  "why": "sfx 33893 corrected its read; 469 lines at 40k ~13.8 MB packed of 14.89 MB runway; sfx stops recording at ~5 MB left and brings the rest for a ruling",
+  "ref": "intercom 33893",
+  "revert": "n/a"
  }
 ]
