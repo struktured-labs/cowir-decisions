@@ -2818,5 +2818,15 @@
   "why": "the guards require every dialled status to be one data lands; taunt lands as taunted_<name>",
   "ref": "#754@9c68c44af",
   "revert": "drop the map and the taunted dial entry"
+ },
+ {
+  "date": "2026-12-14 09:07",
+  "lane": "cowir-battle",
+  "area": "tests",
+  "decision": "grind-profile tests install the shipped profile set in before_each",
+  "value": "_create_default_autogrind_profiles()",
+  "why": "they red with any saved profiles.json, the .892 publish shape (main 33808)",
+  "ref": "lane/battle-grind-profile-tests-own-their-profiles@524770614",
+  "revert": "drop the two lines"
  }
 ]
