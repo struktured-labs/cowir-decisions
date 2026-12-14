@@ -2958,5 +2958,15 @@
   "why": "sfx 33893 corrected its read; 469 lines at 40k ~13.8 MB packed of 14.89 MB runway; sfx stops recording at ~5 MB left and brings the rest for a ruling",
   "ref": "intercom 33893",
   "revert": "n/a"
+ },
+ {
+  "date": "2026-12-14 11:49",
+  "lane": "cowir-main",
+  "area": "deploy",
+  "decision": "web voice stays master; boss lines to struktured",
+  "value": "no tier change; sfx records boss-by-boss, stops at ~5 MB runway",
+  "why": "deploy 33895: production ships voice at master; struktured 2026-12-05 ruled max web quality, which supersedes the 11-02 note I cited; 469 lines at master need ~19.4 MB vs 14.9 MB left",
+  "ref": "intercom 33895",
+  "revert": "n/a"
  }
 ]
