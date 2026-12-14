@@ -3048,5 +3048,15 @@
   "why": "sfx 33945 fit over 966 lines (9.5 KB/clip + 512 B/char); the Arbiter-based ~19.4 MB was low because its lines are short; question to struktured updated",
   "ref": "intercom 33945",
   "revert": "n/a"
+ },
+ {
+  "date": "2026-12-14 14:55",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "a 404 from the TTS server is told apart by its detail: missing voice vs closed dev route",
+  "value": "explain_404",
+  "why": "one message for both sent the #766 run to the wrong fix",
+  "ref": "lane/sfx-a-missing-voice-is-not-a-closed-route@0e215eed9",
+  "revert": "revert the commits"
  }
 ]
