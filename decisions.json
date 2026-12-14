@@ -2418,5 +2418,15 @@
   "why": "Same repeated-read shape as the .892 leak; no assertion change",
   "ref": "lane/controller-a-loader-reads-once",
   "revert": "revert 46d983e10"
+ },
+ {
+  "date": "2026-12-14 01:00",
+  "lane": "ai",
+  "area": "llm",
+  "decision": "restart a local model that stopped after answering",
+  "value": "up to 3 restarts",
+  "why": "the unit's 4h RuntimeMaxSec ends a long session's LLM for good; only restart a model that answered, so a model that dies while loading still reports as stopped (#702)",
+  "ref": "#739",
+  "revert": "set LOCAL_MODEL_MAX_RESTARTS to 0"
  }
 ]
