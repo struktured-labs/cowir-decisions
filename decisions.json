@@ -2918,5 +2918,15 @@
   "why": "web publish blocked by test/isolated mis-pin from #758 (feet collider asymmetry intended per overworld); desktop read back by main; .897 re-unifies; fold pre-gate now runs --isolated",
   "ref": "intercom 33877",
   "revert": "re-point linux/windows to .895 builds #2709842/#2709890"
+ },
+ {
+  "date": "2026-12-14 11:45",
+  "lane": "cowir-overworld",
+  "area": "collider",
+  "decision": "isolated wall-grid: asymmetry is the intended feet collider; test derives COLLISION_OFFSET_Y",
+  "value": "b972f86d9",
+  "why": "main 33865 asked (a) or (b); the test already compensates by the offset, it had copied 0.0",
+  "ref": "lane/overworld-isolated-wall-grid-follows-the-feet",
+  "revert": "revert the derivation"
  }
 ]
