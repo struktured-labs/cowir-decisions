@@ -2588,5 +2588,15 @@
   "why": "the .892 56 GB leak shape; lanes' hand scans missed nested headers and helpers",
   "ref": "cowir-adhoc/tools",
   "revert": "delete the file"
+ },
+ {
+  "date": "2026-12-14 03:38",
+  "lane": "cowir-sprites",
+  "area": "tests",
+  "decision": "leave icon + calibrant in-loop parses",
+  "value": "no change",
+  "why": "outer loops are fixed literals (3 and 2 passes), not data-sized; a slot run costs more",
+  "ref": "33647",
+  "revert": "cache _ability_ids/_monster_ids per file"
  }
 ]
