@@ -3118,5 +3118,15 @@
   "why": "sfx #766 and overworld #775 both reached READY missing a .import; .896's publish blocked on an isolated test no lane ran",
   "ref": "cowir-adhoc/tools/ready_check.sh",
   "revert": "restore tmp/audit/ready_check.sh.bak"
+ },
+ {
+  "date": "2026-12-14 17:09",
+  "lane": "cowir-sprites",
+  "area": "assets",
+  "decision": "sdxl hero_reference.png stay sidecar-less, export-excluded",
+  "value": "no change",
+  "why": "all 5 presets exclude *_sdxl/*; .gitignore:122 ignores their .import (per-worktree uid churn); gap is ready_check.sh not honouring gitignored sidecars",
+  "ref": "34025",
+  "revert": "commit the 3 .import files and drop .gitignore:122"
  }
 ]
