@@ -3208,5 +3208,15 @@
   "why": "was a 10-MP no-op live; cowir-main 34057/34059",
   "ref": "lane/battle-a-mimic-aims-at-the-foe@2999b3b72",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-14 18:56",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "ready_check NO-IMPORT delegates to the repo's check_new_assets_have_sidecars.sh",
+  "value": "cowir-adhoc/tools/ready_check.sh",
+  "why": "one definition with the fold gate and pre_ready_guards (#777, main 34028); built-in loop kept only for trees without the tool; a tool failure or unparsed exit 1 is a FINDING",
+  "ref": "cowir-adhoc/tools/ready_check.sh",
+  "revert": "restore tmp/audit/rc_pre_delegate.sh"
  }
 ]
