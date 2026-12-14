@@ -2308,5 +2308,15 @@
   "why": "re-takes needed a hand-typed key list; the bark audit already prints one",
   "ref": "PR #729 (stacked on #724)",
   "revert": "revert 339092818"
+ },
+ {
+  "date": "2026-12-13 19:26",
+  "lane": "cowir-battle",
+  "area": "enemy-ai",
+  "decision": "a monster's Taunt/Lure on a hero redirects the hero's single-target action at a foe to the taunter",
+  "value": "at execution, live (_hero_taunt_lock) and grind; manual and autobattle alike; same scope as the enemy lock",
+  "why": "the abilities say 'forcing them to target you' and the status was read by nothing",
+  "ref": "lane/battle-a-taunted-hero-turns-on-the-taunter@a89809bb5",
+  "revert": "drop the two _hero_taunt_lock calls"
  }
 ]
