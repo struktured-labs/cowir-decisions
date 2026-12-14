@@ -2648,5 +2648,15 @@
   "why": "gate green f07e41786 (20379/0, 2855 s, peak 8.06 GB); adhoc tag audit clean; VERDICT=SKIP",
   "ref": "intercom 33687",
   "revert": "re-point channels to .893 builds #2706546/#2706412/#2706454"
+ },
+ {
+  "date": "2026-12-14 04:38",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "the 4 audit-flagged hero lines are held, not re-taken",
+  "value": "hero_line_mage_0010/0167/0220, cleric_0050",
+  "why": "5 seeds each, every seed gave the same hearing and none beat the shipped take; court/caught and mana/manor are homophones in the voices' non-rhotic accents, Masterites is a coined word; needs an ear, not a respelling",
+  "ref": "tmp/recast895.log",
+  "revert": "re-run --recast on the keys"
  }
 ]
