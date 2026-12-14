@@ -2798,5 +2798,15 @@
   "why": "one voice was judged two ways by the two audits; no bark moves today",
   "ref": "lane/sfx-a-bark-hears-its-voice-drop-its-r@7699ed88d",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-14 08:53",
+  "lane": "ai",
+  "area": "llm",
+  "decision": "a local model down for the session says so in Settings",
+  "value": "LOCAL MODEL STOPPED ... for this session (N of 3 restarts used) — restart the game",
+  "why": "past the restart cap or after a failed restart the row fell through to UNREACHABLE, promising a retry that never brings the game's own server back",
+  "ref": "#757",
+  "revert": "drop the gave-up row so it falls back to UNREACHABLE"
  }
 ]
