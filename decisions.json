@@ -2708,5 +2708,15 @@
   "why": "measured no saving (641 vs 637 MB); adds a cross-test ranking cache keyed to the first test's revealed-intel state",
   "ref": "intercom 33743",
   "revert": "fold 98ebe7d86"
+ },
+ {
+  "date": "2026-12-14 05:33",
+  "lane": "cowir-adhoc",
+  "area": "tests",
+  "decision": "#751 dropped",
+  "value": "not folded, draft left open",
+  "why": "no measured saving; per-instance cache couples tests (main 33746)",
+  "ref": "PR#751",
+  "revert": "re-queue #751"
  }
 ]
