@@ -2898,5 +2898,15 @@
   "why": "grind stored junk statuses; cowir-main 33853 ruled D as parity fixes",
   "ref": "lane/battle-grind-parity-five@9a7e09c37",
   "revert": "remove the five elif arms"
+ },
+ {
+  "date": "2026-12-14 10:40",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "--boss-scenes renders a voiced boss's silent cutscene lines in its recorded voice",
+  "value": "boss_scene_jobs",
+  "why": "509 lines from 20 voiced bosses play as blips and no command could record them",
+  "ref": "lane/sfx-a-boss-speaks-its-cutscene-lines@d5563f44f",
+  "revert": "revert the commit"
  }
 ]
