@@ -2568,5 +2568,15 @@
   "why": "it was hidden as 'internal targeting'; with #736 a hero's action is redirected and the panel must say why",
   "ref": "lane/battle-a-taunt-shows-its-badge@05757d286",
   "revert": "restore the skip in _refresh_status_icons"
+ },
+ {
+  "date": "2026-12-14 03:37",
+  "lane": "cowir-story",
+  "area": "dialogue",
+  "decision": "Maple Heights rumour names the storm drains, southwest",
+  "value": "'Old Mrs. Petrov says the storm drains out southwest started HUMMING.'",
+  "why": "W2's only underground (storm drains, door at 10,30) lies southwest of the village (43,9); 'caves north' pointed 122 deg off; unvoiced, unpinned",
+  "ref": "PR #748 @ 831dd1cc5",
+  "revert": "revert the line in MapleHeightsVillage.gd and delete test_a_village_rumour_points_where_it_is.gd"
  }
 ]
