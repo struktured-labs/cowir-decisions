@@ -2668,5 +2668,15 @@
   "why": "the scan re-walked every dungeon script per persona id it found; hoisted to a local, verdict unchanged",
   "ref": "#752",
   "revert": "revert the hoist"
+ },
+ {
+  "date": "2026-12-14 05:16",
+  "lane": "cowir-cutscenes",
+  "area": "tests",
+  "decision": "PR #749 READY",
+  "value": "08c179ddb",
+  "why": "calibrant guard 11/11 with its portrait neighbour, guards 771/771; no mutation: a hoisted read changes no verdict",
+  "ref": "PR #749",
+  "revert": "revert the one test file"
  }
 ]
