@@ -2858,5 +2858,15 @@
   "why": "main 33790 asked for real-map gap coverage; fine scan answers 33829",
   "ref": "#758 @ f05721a4f",
   "revert": "move the collider to its own PR"
+ },
+ {
+  "date": "2026-12-14 09:39",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".896 fold",
+  "value": "fold/v3.33.896 @ 97df58e84, 6 tips",
+  "why": "all audited; #758 census clean + 1-tile gap walk; synthetic chain 5 A 31 M 0 D",
+  "ref": "intercom 33843",
+  "revert": "drop the fold"
  }
 ]
