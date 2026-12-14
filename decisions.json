@@ -2448,5 +2448,15 @@
   "why": "re-parsing a whole file per key inside loops is the 33449 memory shape; none of the five writes to the parse",
   "ref": "#740",
   "revert": "revert the five helpers"
+ },
+ {
+  "date": "2026-12-14 01:32",
+  "lane": "cowir-sprites",
+  "area": "overworld",
+  "decision": "#441 READY for .894",
+  "value": "c9afdeeae",
+  "why": "pre_ready_guards 2900/2900 under 8G on main 150fbc20d",
+  "ref": "33591",
+  "revert": "drop #441 from the fold"
  }
 ]
