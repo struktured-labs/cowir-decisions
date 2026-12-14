@@ -2478,5 +2478,15 @@
   "why": "7 files 38/38, pre_ready_guards 770/770 under 8G; worst test 2.43s->0.23s, RSS flat",
   "ref": "33591",
   "revert": "drop #733 from the fold"
+ },
+ {
+  "date": "2026-12-14 01:56",
+  "lane": "cowir-battle",
+  "area": "autogrind",
+  "decision": "the grind's _struck_by meta is cleared at every battle boundary",
+  "value": "literal key in PER_BATTLE_METAS",
+  "why": "it holds a Combatant; without the clear it reached into the next grind battle (caught by test_autogrind_a_battle_starts_clean_regression)",
+  "ref": "#734@3cb9bcf1e",
+  "revert": "drop _struck_by from PER_BATTLE_METAS"
  }
 ]
