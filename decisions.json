@@ -2638,5 +2638,15 @@
   "why": "overworld claimed the same one-line fix first (33656) and owns quests; save_write candidate cleared as bounded (literal 2-entry loop)",
   "ref": "intercom 33656/33657",
   "revert": "fold dfaf7c303 instead"
+ },
+ {
+  "date": "2026-12-14 04:36",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "publish v3.33.894-alpha",
+  "value": "web #2708645 linux #2708516 windows #2708549",
+  "why": "gate green f07e41786 (20379/0, 2855 s, peak 8.06 GB); adhoc tag audit clean; VERDICT=SKIP",
+  "ref": "intercom 33687",
+  "revert": "re-point channels to .893 builds #2706546/#2706412/#2706454"
  }
 ]
