@@ -3128,5 +3128,15 @@
   "why": "all 5 presets exclude *_sdxl/*; .gitignore:122 ignores their .import (per-worktree uid churn); gap is ready_check.sh not honouring gitignored sidecars",
   "ref": "34025",
   "revert": "commit the 3 .import files and drop .gitignore:122"
+ },
+ {
+  "date": "2026-12-14 17:27",
+  "lane": "cowir-controller",
+  "area": "ui",
+  "decision": "Open DialogueChoiceMenu rebuilds on a pad change, carrying its placed top",
+  "value": "fbaef76f0",
+  "why": "The hint sizes the panel; placement runs once at open, so the top is carried across",
+  "ref": "lane/controller-the-dialogue-choice-hint-follows-the-pad",
+  "revert": "revert fbaef76f0"
  }
 ]
