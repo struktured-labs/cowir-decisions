@@ -2488,5 +2488,15 @@
   "why": "it holds a Combatant; without the clear it reached into the next grind battle (caught by test_autogrind_a_battle_starts_clean_regression)",
   "ref": "#734@3cb9bcf1e",
   "revert": "drop _struck_by from PER_BATTLE_METAS"
+ },
+ {
+  "date": "2026-12-14 02:16",
+  "lane": "cowir-adhoc",
+  "area": "tests",
+  "decision": "#728 READY",
+  "value": "f9d1e90a7",
+  "why": "2 files 8/8, pre_ready_guards 771/771 under 8G",
+  "ref": "PR#728",
+  "revert": "close PR #728"
  }
 ]
