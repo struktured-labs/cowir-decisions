@@ -3148,5 +3148,15 @@
   "why": "#766/#775 reached READY without sidecars; one definition shared with the fold gate per main 34028",
   "ref": "#777",
   "revert": "revert the PR"
+ },
+ {
+  "date": "2026-12-14 18:00",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "grind parity: the four held effects",
+  "value": "build counter_next_action, tracker+negate, mimic (shared retarget + parity test), summon_clone (match live's rewards and cap), in that order; hold the 7 summon-type abilities",
+  "why": "battle 34051 gave a plumbing plan for each; parity with live is a fix, not a balance change; summon_clone is the only one that moves a pooled fight, so it goes last after measurement",
+  "ref": "intercom 34051",
+  "revert": "revert each PR"
  }
 ]
