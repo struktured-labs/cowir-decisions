@@ -2778,5 +2778,15 @@
   "why": "gate green 45ef651f0 (20387/0, 2845 s, peak 8.07 GB); adhoc tag audit clean; VERDICT=SKIP",
   "ref": "intercom 33767",
   "revert": "re-point channels to .894 builds #2708645/#2708516/#2708549"
+ },
+ {
+  "date": "2026-12-14 08:20",
+  "lane": "cowir-overworld",
+  "area": "interact",
+  "decision": "press reach = 16px edge + facing, scaled by Mode 7 cell; zones answer only when picked; clicks keep reach without facing; Retention Shelf un-muted; cave_f5 move dropped",
+  "value": "PR #758 supersedes #427",
+  "why": "struktured 2026-12-01 asks (adjacent interact, feet out of water); main's TallyWall fix and click test reconciled",
+  "ref": "#758 @ 5bab05b8a",
+  "revert": "close #758; #427 stays unmerged"
  }
 ]
