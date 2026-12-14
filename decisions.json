@@ -3138,5 +3138,15 @@
   "why": "The hint sizes the panel; placement runs once at open, so the top is carried across",
   "ref": "lane/controller-the-dialogue-choice-hint-follows-the-pad",
   "revert": "revert fbaef76f0"
+ },
+ {
+  "date": "2026-12-14 17:38",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "pre_ready_guards calls check_new_assets_have_sidecars (exit 5) + PUBLISH-ONLY lines",
+  "value": "PR #777 @ 7cc091f24",
+  "why": "#766/#775 reached READY without sidecars; one definition shared with the fold gate per main 34028",
+  "ref": "#777",
+  "revert": "revert the PR"
  }
 ]
