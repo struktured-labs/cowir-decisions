@@ -2398,5 +2398,15 @@
   "why": "A rebuild on each would stack a page, drop the companion's speech or close the name grid mid-typing; in place is the only correct refresh",
   "ref": "PR #742",
   "revert": "revert 71d8e0d58"
+ },
+ {
+  "date": "2026-12-14 00:35",
+  "lane": "cowir-overworld",
+  "area": "tests",
+  "decision": "read-once",
+  "value": "8 overworld/quest/examine guards keep their first parse",
+  "why": "main 33449 leak shape",
+  "ref": "lane/overworld-a-loader-reads-once 29b92b4fd",
+  "revert": "revert the branch"
  }
 ]
