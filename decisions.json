@@ -2738,5 +2738,15 @@
   "why": "a taunt is stored as taunted_<name>, so no rule could see it, and since #736 it redirects the hero's action",
   "ref": "lane/battle-a-rule-can-see-a-taunt@d8598da54",
   "revert": "revert has_status_named uses and the dial line"
+ },
+ {
+  "date": "2026-12-14 06:23",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "non-rhotic homophones for English-region voices",
+  "value": "without_r/is_non_rhotic",
+  "why": "court/caught is one sound in the Mage's Surrey accent; 5 re-takes could not change it",
+  "ref": "lane/sfx-an-english-voice-drops-its-r@64cc3e894",
+  "revert": "revert the commit"
  }
 ]
