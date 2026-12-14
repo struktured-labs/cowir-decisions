@@ -3158,5 +3158,15 @@
   "why": "battle 34051 gave a plumbing plan for each; parity with live is a fix, not a balance change; summon_clone is the only one that moves a pooled fight, so it goes last after measurement",
   "ref": "intercom 34051",
   "revert": "revert each PR"
+ },
+ {
+  "date": "2026-12-14 18:01",
+  "lane": "cowir-battle",
+  "area": "autogrind",
+  "decision": "grind Future Sight mirrors live's reflect",
+  "value": "counter_next_action arm",
+  "why": "cowir-main 34052, 1 of 4; parity, no new numbers",
+  "ref": "lane/battle-a-grind-future-sight-reflects@ef7742890",
+  "revert": "remove the elif arm"
  }
 ]
