@@ -2528,5 +2528,15 @@
   "why": "4 cutscene guards read their data once; 16/16, guards 771/771; no mutation: a hoisted read changes no verdict",
   "ref": "PR #727",
   "revert": "revert the 4 test files"
+ },
+ {
+  "date": "2026-12-14 02:34",
+  "lane": "cowir-main",
+  "area": "tooling",
+  "decision": "fold adhoc #745 into .894",
+  "value": "82a74e9e9",
+  "why": "read by main: one env key isolates the selftest's nested hold from an enclosing box_hold's GUT flock, as box_hold/box_busy selftests already do; fixes lanes' false red under box_hold",
+  "ref": "intercom 33637",
+  "revert": "drop from fold"
  }
 ]
