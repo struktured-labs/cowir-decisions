@@ -3098,5 +3098,15 @@
   "why": "Its help line sizes the panel and scale, so in-place text would overflow; the typed state is members",
   "ref": "lane/controller-the-name-keyboard-follows-the-pad",
   "revert": "revert 2a0167d0c"
+ },
+ {
+  "date": "2026-12-14 16:35",
+  "lane": "cowir-overworld",
+  "area": "world_map",
+  "decision": "ship the World Map as proposed on the 12-01 board (fog, objective marker, zoom steps)",
+  "value": "f589792ee",
+  "why": "rule 31714: lanes decide; #461 waited on a board call for 12 days",
+  "ref": "lane/overworld-world-map-recut",
+  "revert": "revert the merge commit"
  }
 ]
