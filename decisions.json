@@ -2878,5 +2878,15 @@
   "why": "grind stored an unread status, so the meta-boss never hardened; parity, no new numbers",
   "ref": "lane/battle-a-grind-adapt-hardens@d6261af53",
   "revert": "remove the elif arm"
+ },
+ {
+  "date": "2026-12-14 10:16",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "grind parity: fix 5 effects, hold 4",
+  "value": "ability_weaken dispel_one random_stat_change brave_actions default_stance as live twins; summon_clone copy_last_ability counter_next_action negate_last_ability held",
+  "why": "grind is meant to model live; these store an unread status where live changes the fight; live's values only, no new numbers; Guardian (player-side) fixes ship with enemy-side so difficulty does not drift one way",
+  "ref": "intercom 33852",
+  "revert": "leave the grind as is"
  }
 ]
