@@ -2468,5 +2468,15 @@
   "why": "redirect makes a dead mechanism live and can't harm; statuses tick at round start so duration-1 Taunt only binds heroes acting after the caster that round, not 'next turn' per its text; extending it is a balance change, left to struktured",
   "ref": "intercom 33600",
   "revert": "drop #736 from the fold"
+ },
+ {
+  "date": "2026-12-14 01:41",
+  "lane": "cowir-sprites",
+  "area": "tests",
+  "decision": "#733 READY for .894",
+  "value": "2a7832f92",
+  "why": "7 files 38/38, pre_ready_guards 770/770 under 8G; worst test 2.43s->0.23s, RSS flat",
+  "ref": "33591",
+  "revert": "drop #733 from the fold"
  }
 ]
