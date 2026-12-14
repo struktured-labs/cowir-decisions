@@ -2328,5 +2328,15 @@
   "why": "try1 stopped at the 2700s deploy suite budget before any push (store unchanged); suite now ~2974s and run_tests.sh's own budget is 5400; raised for this run only, deploy owns the default",
   "ref": "intercom 33512",
   "revert": "rerun with default"
+ },
+ {
+  "date": "2026-12-13 21:51",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".893 = .892 + title test fix",
+  "value": "fold/v3.33.893 @ 150fbc20d",
+  "why": ".892 publish ran the suite (tag lacked gated: line) in a save-seeded sandbox; title 1x arm failed on a Continue row that grows by design; fixed test (seeded 7/7, mutation red); .892 tag can't publish without re-tagging, so ship as .893",
+  "ref": "intercom 33526",
+  "revert": "drop the fold"
  }
 ]
