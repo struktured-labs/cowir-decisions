@@ -2938,5 +2938,15 @@
   "why": "first --boss-scenes trial; all picks >=0.95; silent 509->469",
   "ref": "lane/sfx-the-arbiter-of-the-grade-speaks@be699dd54",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-14 11:48",
+  "lane": "cowir-main",
+  "area": "deploy",
+  "decision": "web voice tier on",
+  "value": "WEB_VOICE_KBPS=40 default in deploy_web.sh, web only",
+  "why": "web pck 184.1 of 199 MB; 469 silent boss lines at master need ~19.4 MB (over by ~6.2), ~12.6 MB at 40k (fits); desktop keeps masters; web audio quality delegated by struktured 2026-11-02",
+  "ref": "intercom 33891",
+  "revert": "set WEB_VOICE_KBPS=0"
  }
 ]
