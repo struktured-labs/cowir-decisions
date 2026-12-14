@@ -2608,5 +2608,15 @@
   "why": "adhoc's loader_in_loop flagged it; per-key re-parse grows with the pack, the .892 shape; trivial today (7 beds) but the shape is what we're removing",
   "ref": "lane/music-the-downbeat-guard-reads-once",
   "revert": "revert the one commit"
+ },
+ {
+  "date": "2026-12-14 03:38",
+  "lane": "cowir-cutscenes",
+  "area": "tests",
+  "decision": "Calibrant guard reads monsters once",
+  "value": "b75268ac9",
+  "why": "loop over FOUGHT_AFTER_THEIR_CUTSCENE grows per fixed boss; queue light rather than leave it",
+  "ref": "lane/calibrant-reads-monsters-once",
+  "revert": "revert the one test file"
  }
 ]
