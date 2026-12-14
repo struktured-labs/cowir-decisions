@@ -2788,5 +2788,15 @@
   "why": "struktured 2026-12-01 asks (adjacent interact, feet out of water); main's TallyWall fix and click test reconciled",
   "ref": "#758 @ 5bab05b8a",
   "revert": "close #758; #427 stays unmerged"
+ },
+ {
+  "date": "2026-12-14 08:49",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "bark audit uses the voice's rhoticity like the line audit",
+  "value": "split_homophones",
+  "why": "one voice was judged two ways by the two audits; no bark moves today",
+  "ref": "lane/sfx-a-bark-hears-its-voice-drop-its-r@7699ed88d",
+  "revert": "revert the commit"
  }
 ]
