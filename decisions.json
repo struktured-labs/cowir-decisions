@@ -2358,5 +2358,15 @@
   "why": ".892 tag lacked the marker, publish re-ran and failed; I had called it FORMAT",
   "ref": "cowir-adhoc/tools/audit_tag.sh",
   "revert": "restore tmp/audit/audit_tag.sh.bak"
+ },
+ {
+  "date": "2026-12-13 23:44",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "v3.33.893-alpha published",
+  "value": "web #2706546 linux #2706412 windows #2706454",
+  "why": "gate green 3589/20348/0 under 24G; tag gated: line -> VERDICT=SKIP; store matches on all 3; .892 tag superseded, never published",
+  "ref": "intercom 33551",
+  "revert": "republish v3.33.891-alpha"
  }
 ]
