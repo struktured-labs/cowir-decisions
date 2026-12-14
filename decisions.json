@@ -2688,5 +2688,15 @@
   "why": "both live dungeon persona ids are also monster ids, so the dungeon route had no occupant and the scan could be emptied green (#752 mutation)",
   "ref": "cowir-main 33715",
   "revert": "delete the two arms"
+ },
+ {
+  "date": "2026-12-14 05:32",
+  "lane": "cowir-adhoc",
+  "area": "tests",
+  "decision": "#751 measured",
+  "value": "READY, optional fold",
+  "why": "peak RSS 641->637 MB, no measurable saving; behaviour-neutral",
+  "ref": "PR#751",
+  "revert": "close PR #751"
  }
 ]
