@@ -3198,5 +3198,15 @@
   "why": "battle 34058: live Mimic is a 10-MP no-op (fizzles on can_use_ability); description says it copies a party member's last ability; shared tracker would copy the boss's own Adapt, contradicting the text; makes adaptive_slime and the_operator harder, reported to struktured",
   "ref": "intercom 34058",
   "revert": "revert the PR (Mimic fizzles again)"
+ },
+ {
+  "date": "2026-12-14 18:06",
+  "lane": "cowir-battle",
+  "area": "battle",
+  "decision": "Mimic copies the last PARTY cast and aims it at the foe, live and grind",
+  "value": "party-only slot; replay skips knows/MP gates only; shared replay_targets",
+  "why": "was a 10-MP no-op live; cowir-main 34057/34059",
+  "ref": "lane/battle-a-mimic-aims-at-the-foe@2999b3b72",
+  "revert": "revert the commit"
  }
 ]
