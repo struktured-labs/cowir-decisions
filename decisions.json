@@ -2808,5 +2808,15 @@
   "why": "past the restart cap or after a failed restart the row fell through to UNREACHABLE, promising a retry that never brings the game's own server back",
   "ref": "#757",
   "revert": "drop the gave-up row so it falls back to UNREACHABLE"
+ },
+ {
+  "date": "2026-12-14 09:03",
+  "lane": "cowir-battle",
+  "area": "autobattle",
+  "decision": "the taunt->taunted fold is declared once (Combatant.RULE_STATUS_FOR_EFFECT) and the status-ring guards read it",
+  "value": "editor + 3 guards derive from the map",
+  "why": "the guards require every dialled status to be one data lands; taunt lands as taunted_<name>",
+  "ref": "#754@9c68c44af",
+  "revert": "drop the map and the taunted dial entry"
  }
 ]
