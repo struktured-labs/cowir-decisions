@@ -2508,5 +2508,15 @@
   "why": "read by main (adhoc cannot self-audit): 2 tests hoist a loader into a local; same iteration order, same asserts",
   "ref": "intercom 33625",
   "revert": "drop from fold"
+ },
+ {
+  "date": "2026-12-14 02:29",
+  "lane": "cowir-cutscenes",
+  "area": "cutscenes",
+  "decision": "PR #725 READY",
+  "value": "39e5e1186",
+  "why": "Mage walks around the Rogue; new test 8/8 with live geometry, 21 neighbours 189/189, mutation names steps 45-46, guards 1540/1540",
+  "ref": "PR #725",
+  "revert": "revert world1_chapter1.json to main"
  }
 ]
