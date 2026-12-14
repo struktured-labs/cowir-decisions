@@ -2868,5 +2868,15 @@
   "why": "all audited; #758 census clean + 1-tile gap walk; synthetic chain 5 A 31 M 0 D",
   "ref": "intercom 33843",
   "revert": "drop the fold"
+ },
+ {
+  "date": "2026-12-14 10:15",
+  "lane": "cowir-battle",
+  "area": "autogrind",
+  "decision": "grind Adapt mirrors live's flat DEF buff",
+  "value": "adapt_resistance arm in HeadlessBattleResolver support chain",
+  "why": "grind stored an unread status, so the meta-boss never hardened; parity, no new numbers",
+  "ref": "lane/battle-a-grind-adapt-hardens@d6261af53",
+  "revert": "remove the elif arm"
  }
 ]
