@@ -2428,5 +2428,15 @@
   "why": "the unit's 4h RuntimeMaxSec ends a long session's LLM for good; only restart a model that answered, so a model that dies while loading still reports as stopped (#702)",
   "ref": "#739",
   "revert": "set LOCAL_MODEL_MAX_RESTARTS to 0"
+ },
+ {
+  "date": "2026-12-14 01:07",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "mode-only flags without their mode are refused",
+  "value": "orphan_flags",
+  "why": "--playlist/--audit-base/--say were dropped silently and the run rendered",
+  "ref": "lane/sfx-a-flag-without-its-mode-is-refused@b9b59a048",
+  "revert": "revert the commit"
  }
 ]
