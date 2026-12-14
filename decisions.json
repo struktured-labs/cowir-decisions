@@ -2628,5 +2628,15 @@
   "why": "per-preset parse + ~300 live Combatants per call; ranking is size-independent",
   "ref": "PR#751",
   "revert": "close PR #751"
+ },
+ {
+  "date": "2026-12-14 03:40",
+  "lane": "cowir-main",
+  "area": "tests",
+  "decision": "withdraw duplicate quest-guard fix",
+  "value": "dfaf7c303",
+  "why": "overworld claimed the same one-line fix first (33656) and owns quests; save_write candidate cleared as bounded (literal 2-entry loop)",
+  "ref": "intercom 33656/33657",
+  "revert": "fold dfaf7c303 instead"
  }
 ]
