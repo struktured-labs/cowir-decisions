@@ -2338,5 +2338,15 @@
   "why": ".892 publish ran the suite (tag lacked gated: line) in a save-seeded sandbox; title 1x arm failed on a Continue row that grows by design; fixed test (seeded 7/7, mutation red); .892 tag can't publish without re-tagging, so ship as .893",
   "ref": "intercom 33526",
   "revert": "drop the fold"
+ },
+ {
+  "date": "2026-12-13 22:46",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "--say checked against the full recast, routed per lane",
+  "value": "say_for_dialogue",
+  "why": "mixed hero+boss recast with a boss --say was refused",
+  "ref": "lane/sfx-a-boss-say-rides-a-mixed-recast@d45ebefb7",
+  "revert": "revert the commit"
  }
 ]
