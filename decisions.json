@@ -2618,5 +2618,15 @@
   "why": "loop over FOUGHT_AFTER_THEIR_CUTSCENE grows per fixed boss; queue light rather than leave it",
   "ref": "lane/calibrant-reads-monsters-once",
   "revert": "revert the one test file"
+ },
+ {
+  "date": "2026-12-14 03:40",
+  "lane": "cowir-adhoc",
+  "area": "tests",
+  "decision": "roster guard ranks once",
+  "value": "#751 b725c278e",
+  "why": "per-preset parse + ~300 live Combatants per call; ranking is size-independent",
+  "ref": "PR#751",
+  "revert": "close PR #751"
  }
 ]
