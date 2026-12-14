@@ -2928,5 +2928,15 @@
   "why": "main 33865 asked (a) or (b); the test already compensates by the offset, it had copied 0.0",
   "ref": "lane/overworld-isolated-wall-grid-follows-the-feet",
   "revert": "revert the derivation"
+ },
+ {
+  "date": "2026-12-14 11:46",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "record Arbiter of the Grade's 39 silent cutscene lines",
+  "value": "boss_line_masterite_arbiter_suburban_06..44",
+  "why": "first --boss-scenes trial; all picks >=0.95; silent 509->469",
+  "ref": "lane/sfx-the-arbiter-of-the-grade-speaks@be699dd54",
+  "revert": "revert the commit"
  }
 ]
