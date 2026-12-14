@@ -2318,5 +2318,15 @@
   "why": "the abilities say 'forcing them to target you' and the status was read by nothing",
   "ref": "lane/battle-a-taunted-hero-turns-on-the-taunter@a89809bb5",
   "revert": "drop the two _hero_taunt_lock calls"
+ },
+ {
+  "date": "2026-12-13 20:54",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".892 publish retry",
+  "value": "SUITE_BUDGET_S=5400 for v3.33.892-alpha publish",
+  "why": "try1 stopped at the 2700s deploy suite budget before any push (store unchanged); suite now ~2974s and run_tests.sh's own budget is 5400; raised for this run only, deploy owns the default",
+  "ref": "intercom 33512",
+  "revert": "rerun with default"
  }
 ]
