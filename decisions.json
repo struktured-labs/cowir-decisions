@@ -2408,5 +2408,15 @@
   "why": "main 33449 leak shape",
   "ref": "lane/overworld-a-loader-reads-once 29b92b4fd",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-14 00:38",
+  "lane": "cowir-controller",
+  "area": "tests",
+  "decision": "input guards cache their source read",
+  "value": "PR (lane/controller-a-loader-reads-once) @ 46d983e10",
+  "why": "Same repeated-read shape as the .892 leak; no assertion change",
+  "ref": "lane/controller-a-loader-reads-once",
+  "revert": "revert 46d983e10"
  }
 ]
