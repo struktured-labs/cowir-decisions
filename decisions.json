@@ -2458,5 +2458,15 @@
   "why": "pre_ready_guards 2900/2900 under 8G on main 150fbc20d",
   "ref": "33591",
   "revert": "drop #441 from the fold"
+ },
+ {
+  "date": "2026-12-14 01:35",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "#736 folds as is; taunt duration held",
+  "value": "taunt/lure stay duration 1",
+  "why": "redirect makes a dead mechanism live and can't harm; statuses tick at round start so duration-1 Taunt only binds heroes acting after the caster that round, not 'next turn' per its text; extending it is a balance change, left to struktured",
+  "ref": "intercom 33600",
+  "revert": "drop #736 from the fold"
  }
 ]
