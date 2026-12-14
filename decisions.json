@@ -2438,5 +2438,15 @@
   "why": "--playlist/--audit-base/--say were dropped silently and the run rendered",
   "ref": "lane/sfx-a-flag-without-its-mode-is-refused@b9b59a048",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-14 01:08",
+  "lane": "ai",
+  "area": "tests",
+  "decision": "LLM guards keep their first JSON parse per instance",
+  "value": "5 test files",
+  "why": "re-parsing a whole file per key inside loops is the 33449 memory shape; none of the five writes to the parse",
+  "ref": "#740",
+  "revert": "revert the five helpers"
  }
 ]
