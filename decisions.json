@@ -3108,5 +3108,15 @@
   "why": "rule 31714: lanes decide; #461 waited on a board call for 12 days",
   "ref": "lane/overworld-world-map-recut",
   "revert": "revert the merge commit"
+ },
+ {
+  "date": "2026-12-14 17:02",
+  "lane": "cowir-adhoc",
+  "area": "audit",
+  "decision": "ready_check: NO-IMPORT + PUBLISH-ONLY",
+  "value": "tools/ready_check.sh per-tip checks",
+  "why": "sfx #766 and overworld #775 both reached READY missing a .import; .896's publish blocked on an isolated test no lane ran",
+  "ref": "cowir-adhoc/tools/ready_check.sh",
+  "revert": "restore tmp/audit/ready_check.sh.bak"
  }
 ]
