@@ -2578,5 +2578,15 @@
   "why": "W2's only underground (storm drains, door at 10,30) lies southwest of the village (43,9); 'caves north' pointed 122 deg off; unvoiced, unpinned",
   "ref": "PR #748 @ 831dd1cc5",
   "revert": "revert the line in MapleHeightsVillage.gd and delete test_a_village_rumour_points_where_it_is.gd"
+ },
+ {
+  "date": "2026-12-14 03:37",
+  "lane": "cowir-adhoc",
+  "area": "audit",
+  "decision": "loader_in_loop scanner",
+  "value": "tools/loader_in_loop.py",
+  "why": "the .892 56 GB leak shape; lanes' hand scans missed nested headers and helpers",
+  "ref": "cowir-adhoc/tools",
+  "revert": "delete the file"
  }
 ]
