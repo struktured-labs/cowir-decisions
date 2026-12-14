@@ -2838,5 +2838,15 @@
   "why": "nothing restored it, so later files depended on order (adhoc 33824)",
   "ref": "lane/battle-grind-profile-tests-restore-the-flag@820875ed6",
   "revert": "drop the capture/restore lines"
+ },
+ {
+  "date": "2026-12-14 09:12",
+  "lane": "cowir-adhoc",
+  "area": "audit",
+  "decision": "#758 press census",
+  "value": "no pressable interactable lost",
+  "why": "64 scenes main vs tip; 5 grid zeros all pressable off-grid; hedge-nook lost only its through-hedge press",
+  "ref": "tmp/census/compare.txt",
+  "revert": "re-run census"
  }
 ]
