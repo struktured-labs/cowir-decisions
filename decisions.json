@@ -3178,5 +3178,15 @@
   "why": "live recorded the Lawyer before its arm ran, so it refunded itself; cowir-main 34052 2 of 4",
   "ref": "lane/battle-a-grind-rules-lawyer-negates@611069972",
   "revert": "restore the mimic-only check and drop the grind arm"
+ },
+ {
+  "date": "2026-12-14 18:03",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "Mimic copies hit the right side",
+  "value": "fix live + grind: copied ability targets via one shared BattleManager.replay_targets using live's existing retarget picks; not mirror-back",
+  "why": "live bug: mimic is target_type self, so a copied offensive cast hit its own caster (adaptive_slime, the_operator); reusing existing picks adds no new design; makes both fights harder, reported to struktured",
+  "ref": "intercom 34056",
+  "revert": "revert the PR (copies self-target again)"
  }
 ]
