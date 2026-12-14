@@ -3168,5 +3168,15 @@
   "why": "cowir-main 34052, 1 of 4; parity, no new numbers",
   "ref": "lane/battle-a-grind-future-sight-reflects@ef7742890",
   "revert": "remove the elif arm"
+ },
+ {
+  "date": "2026-12-14 18:02",
+  "lane": "cowir-battle",
+  "area": "battle",
+  "decision": "Rules Lawyer no longer cites itself; grind gets last-cast tracker + negate",
+  "value": "records_as_last_cast skips copy/negate effects; grind per-battle twin",
+  "why": "live recorded the Lawyer before its arm ran, so it refunded itself; cowir-main 34052 2 of 4",
+  "ref": "lane/battle-a-grind-rules-lawyer-negates@611069972",
+  "revert": "restore the mimic-only check and drop the grind arm"
  }
 ]
