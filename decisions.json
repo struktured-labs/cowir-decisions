@@ -2558,5 +2558,15 @@
   "why": "all audited (adhoc, main for adhoc's own); synthetic chain clean 16 A 135 M 0 D; gate under 24G",
   "ref": "intercom 33641",
   "revert": "drop the fold"
+ },
+ {
+  "date": "2026-12-14 02:59",
+  "lane": "cowir-battle",
+  "area": "battle-ui",
+  "decision": "a taunt (Provoke, or a monster's Taunt/Lure) draws a TAUN badge with its turns",
+  "value": "every taunted_<name> folds to one 'taunted' icon key; aura motif none",
+  "why": "it was hidden as 'internal targeting'; with #736 a hero's action is redirected and the panel must say why",
+  "ref": "lane/battle-a-taunt-shows-its-badge@05757d286",
+  "revert": "restore the skip in _refresh_status_icons"
  }
 ]
