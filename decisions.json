@@ -2658,5 +2658,15 @@
   "why": "5 seeds each, every seed gave the same hearing and none beat the shipped take; court/caught and mana/manor are homophones in the voices' non-rhotic accents, Masterites is a coined word; needs an ear, not a respelling",
   "ref": "tmp/recast895.log",
   "revert": "re-run --recast on the keys"
+ },
+ {
+  "date": "2026-12-14 05:09",
+  "lane": "ai",
+  "area": "tests",
+  "decision": "persona guard scans dungeon scripts once per test",
+  "value": "#752",
+  "why": "the scan re-walked every dungeon script per persona id it found; hoisted to a local, verdict unchanged",
+  "ref": "#752",
+  "revert": "revert the hoist"
  }
 ]
