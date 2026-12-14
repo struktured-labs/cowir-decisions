@@ -3088,5 +3088,15 @@
   "why": "publish ec 0, read-back identical on all three; web pck 185.95 MB (+1.84 MB, the Arbiter), 13.05 MB to the 199 MB limit",
   "ref": "intercom 33986",
   "revert": "re-point channels to the .896/.895 builds"
+ },
+ {
+  "date": "2026-12-14 16:20",
+  "lane": "cowir-controller",
+  "area": "ui",
+  "decision": "Name keyboard rebuilds on a pad change, keeping title, text, cursor and case",
+  "value": "2a0167d0c",
+  "why": "Its help line sizes the panel and scale, so in-place text would overflow; the typed state is members",
+  "ref": "lane/controller-the-name-keyboard-follows-the-pad",
+  "revert": "revert 2a0167d0c"
  }
 ]
