@@ -3038,5 +3038,15 @@
   "why": "remaining 19 silent bosses ~27.2 MB at master vs ~13.3 MB runway; per-line extrapolation said ~17.8",
   "ref": "lane/sfx-a-silent-boss-shows-its-web-cost@51fbf5a0a",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-14 14:01",
+  "lane": "cowir-main",
+  "area": "deploy",
+  "decision": "boss voice runway corrected",
+  "value": "remaining silent bosses ~27.2 MB at master; ~13.3 MB runway after #766 = about half fit",
+  "why": "sfx 33945 fit over 966 lines (9.5 KB/clip + 512 B/char); the Arbiter-based ~19.4 MB was low because its lines are short; question to struktured updated",
+  "ref": "intercom 33945",
+  "revert": "n/a"
  }
 ]
