@@ -2388,5 +2388,15 @@
   "why": "billboard sources never filled since c9b57d6f6; main 33398 offer",
   "ref": "lane/mode7-props-stand-on-the-map 9e30e8992",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-14 00:33",
+  "lane": "cowir-controller",
+  "area": "ui",
+  "decision": "Records, Companion Ask and character creation re-derive their pad captions in place",
+  "value": "PR #742 @ 71d8e0d58",
+  "why": "A rebuild on each would stack a page, drop the companion's speech or close the name grid mid-typing; in place is the only correct refresh",
+  "ref": "PR #742",
+  "revert": "revert 71d8e0d58"
  }
 ]
