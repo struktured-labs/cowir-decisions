@@ -3478,5 +3478,15 @@
   "why": "0 callers since c9b57d6f6; a second vocabulary invites edits to dead code (cowir-ai)",
   "ref": "lane/battle-one-rule-evaluator@0901cc5e7",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 07:04",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "audit prices silent bosses on imported .oggvorbisstr + .import bytes (raw fallback, labelled)",
+  "value": "packed_clip_sizes",
+  "why": "leave-one-boss-out: summed error -9.0% raw -> -0.1% packed; under-predicting bosses 11/17 -> 6/17",
+  "ref": "lane/sfx-the-audit-prices-what-the-pck-packs@af5bcd894",
+  "revert": "revert the commit"
  }
 ]
