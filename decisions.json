@@ -3608,5 +3608,15 @@
   "why": "W2 complete; ~9.7 MB runway left after",
   "ref": "lane/sfx-the-warden-of-routine-speaks@89f82fa53",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 13:25",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "audit SILENT rows are a story-order recording plan; --runway marks fits/OVER",
+  "value": "recording_plan",
+  "why": "next recordings were planned by hand against pck headroom",
+  "ref": "lane/sfx-the-audit-plans-the-next-bosses@955045f59",
+  "revert": "revert the commit"
  }
 ]
