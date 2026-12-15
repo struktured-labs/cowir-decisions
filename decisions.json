@@ -3338,5 +3338,15 @@
   "why": "no autogrind lane is active; same mechanism and test shape as the autobattle fix; an unowned gap stays open",
   "ref": "intercom 34221",
   "revert": "n/a"
+ },
+ {
+  "date": "2026-12-15 01:17",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "audit budget line derives cap + voice tier from deploy_web.sh",
+  "value": "web_ship_terms",
+  "why": "literal could drift; cost estimate is only right at master voice",
+  "ref": "lane/sfx-the-audit-reads-the-web-cap-from-the-deploy-script@ca0ccbc6c",
+  "revert": "revert the commit"
  }
 ]
