@@ -3748,5 +3748,15 @@
   "why": "a declared W6 balance hold for him; his mandate bars balance changes he didn't ask for; Mimic is already pending the same question",
   "ref": "intercom 34519",
   "revert": "fold #815 @ bd914de53 once he says yes"
+ },
+ {
+  "date": "2026-12-15 17:03",
+  "lane": "cowir-battle",
+  "area": "battle",
+  "decision": "subset_drain secondary: HELD, not shipped",
+  "value": "withdrawn from .905; branch kept for his yes/no",
+  "why": "a difficulty change is his call under the standing no-balance-changes mandate; the 12-10 rule does not cover it (cowir-main 34520)",
+  "ref": "PR #815 @ bd914de53",
+  "revert": "n/a"
  }
 ]
