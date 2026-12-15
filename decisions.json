@@ -3258,5 +3258,15 @@
   "why": "re-gate green 20456/0, 3608 scripts, seeded isolated 11/11; first gate's red was a load-dependent flake fixed in the same fold",
   "ref": "intercom 34120",
   "revert": "re-point channels to .897 builds"
+ },
+ {
+  "date": "2026-12-14 21:34",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".898 LIVE",
+  "value": "web #2718537 linux #2718375 windows #2718422 @ 28980bc80",
+  "why": "publish ec 0, read-back identical on all three; web pck 185.97 MB",
+  "ref": "intercom 34120",
+  "revert": "re-point channels to the .897 builds"
  }
 ]
