@@ -3298,5 +3298,15 @@
   "why": "A rebind or Nintendo toggle moves Confirm/Back without any pad event",
   "ref": "lane/controller-how-to-play-follows-a-rebind",
   "revert": "revert 1929a314e"
+ },
+ {
+  "date": "2026-12-14 22:42",
+  "lane": "cowir-battle",
+  "area": "autogrind",
+  "decision": "grind Clone Self forks via the shared spawner build",
+  "value": "BattleEnemySpawner.build_summon shared by BattleScene and the grind; live cap and rewards",
+  "why": "cowir-main 34052 4 of 4; parity by construction",
+  "ref": "lane/battle-a-grind-clone-self-forks@692ed0b84",
+  "revert": "revert the commit"
  }
 ]
