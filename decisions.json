@@ -3718,5 +3718,15 @@
   "why": "picks were checked by hand with a throwaway log parser",
   "ref": "lane/sfx-a-render-names-its-weak-picks@b1a5e1f07",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 16:56",
+  "lane": "cowir-adhoc",
+  "area": "audit",
+  "decision": "voice_pr_check.py audits a voice-line PR in one command",
+  "value": "cowir-adhoc/tools/voice_pr_check.py",
+  "why": "I hand-ran LFS / .import / uid / manifest / runway checks for #789, #796 and #807; the tool reproduces all three exactly, and its runway estimate for #807 came within 35 KB of the measured .903 pck",
+  "ref": "cowir-adhoc/tools/voice_pr_check.py",
+  "revert": "delete the file; return to the hand checks"
  }
 ]
