@@ -3288,5 +3288,15 @@
   "why": "13 dungeons / 50 floors / 490 passages were never walked; 0 jams found",
   "ref": "lane/overworld-gap-walk-covers-every-dungeon",
   "revert": "revert the two test commits"
+ },
+ {
+  "date": "2026-12-14 22:39",
+  "lane": "cowir-controller",
+  "area": "ui",
+  "decision": "How to Play re-derives on bindings_changed too",
+  "value": "1929a314e",
+  "why": "A rebind or Nintendo toggle moves Confirm/Back without any pad event",
+  "ref": "lane/controller-how-to-play-follows-a-rebind",
+  "revert": "revert 1929a314e"
  }
 ]
