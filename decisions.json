@@ -3508,5 +3508,15 @@
   "why": "publish ec 0, read-back identical on all three",
   "ref": "intercom",
   "revert": "re-point channels to the .900 builds"
+ },
+ {
+  "date": "2026-12-15 08:19",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "W1 dungeon doors name 'default'",
+  "value": "7 doors entrance/castle_entrance -> default",
+  "why": "no dungeon builds 'entrance'; the name was silently ignored; W2-W6 already use default; arrival point unchanged (floor reset to 1 on transition)",
+  "ref": "1293b7646",
+  "revert": "revert 1293b7646"
  }
 ]
