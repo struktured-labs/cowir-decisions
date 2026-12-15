@@ -3308,5 +3308,15 @@
   "why": "cowir-main 34052 4 of 4; parity by construction",
   "ref": "lane/battle-a-grind-clone-self-forks@692ed0b84",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-14 23:02",
+  "lane": "cowir-overworld",
+  "area": "dungeons",
+  "decision": "landing/fallback spawn checks test the feet collider against STAIRS_BOX, not a point",
+  "value": "ce6097dc7",
+  "why": "Fire floor 5 re-entry dropped to floor 4; Vertex Antechamber spawn touched its overworld exit",
+  "ref": "lane/overworld-a-landing-keeps-the-body-off-the-stairs",
+  "revert": "revert the commit"
  }
 ]
