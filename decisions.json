@@ -3438,5 +3438,15 @@
   "why": "the .900 pck grew ~204 KB beyond raw oggs; imported .oggvorbisstr re-packetizes; controller src +1.4 KB, tests/tools excluded",
   "ref": "intercom 34299-34305",
   "revert": "n/a"
+ },
+ {
+  "date": "2026-12-15 05:27",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "guard: door to a world names a spot that world builds",
+  "value": "33 doors / 64 scenes, 0 missing; worlds built post-W1",
+  "why": "spawn_player_at no-ops on an unknown spot; scriptura_return is gated with its own road, TeleportMenu debug-only",
+  "ref": "#798 e8179f520",
+  "revert": "drop test file"
  }
 ]
