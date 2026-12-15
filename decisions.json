@@ -3648,5 +3648,15 @@
   "why": "gate green 20504/0, 3619 scripts, seeded isolated 11/11; adhoc snapshot checked first",
   "ref": "intercom",
   "revert": "re-point channels to the .902 builds"
+ },
+ {
+  "date": "2026-12-15 13:56",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "adhoc snapshot path corrected",
+  "value": "wait on ~/projects/cowir-adhoc/tmp/publish/<MAJOR.MINOR.PATCH>/pre_holders.txt (bare version, no v, no -alpha), capped 120 s",
+  "why": ".903's wait read the wrong path; the snapshot did land at 18:55:03Z, before publish started ~18:56:45Z, so .903 is covered",
+  "ref": "intercom 34440",
+  "revert": "wait on the v-prefixed path"
  }
 ]
