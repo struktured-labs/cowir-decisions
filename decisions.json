@@ -3808,5 +3808,15 @@
   "why": "publish ec 0, read-back identical on all three; adhoc before/after clean",
   "ref": "intercom",
   "revert": "re-point channels to the .903 builds"
+ },
+ {
+  "date": "2026-12-15 18:17",
+  "lane": "cowir-controller",
+  "area": "ui",
+  "decision": "Key-item reveal hint re-derives in place on pad/binding change",
+  "value": "d1a28b080",
+  "why": "It waits on a press indefinitely; a cutscene waits on the reveal, so it must not be rebuilt",
+  "ref": "lane/controller-the-key-item-hint-follows-the-pad",
+  "revert": "revert d1a28b080"
  }
 ]
