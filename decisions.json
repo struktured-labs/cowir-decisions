@@ -3698,5 +3698,15 @@
   "why": "It waits on Confirm indefinitely; a rebuild would lose its blink and box",
   "ref": "lane/controller-the-victory-prompt-follows-the-pad",
   "revert": "revert f56d8d544"
+ },
+ {
+  "date": "2026-12-15 15:31",
+  "lane": "cowir-sfx",
+  "area": "sfx-tests",
+  "decision": "orphan audit memoises the literal-key scan instead of extracting a regex set",
+  "value": "_literal_keys",
+  "why": "same contains() checks so the reached set is identical by construction; 818.68s -> 149.4s",
+  "ref": "lane/sfx-the-orphan-audit-scans-once@dcbf43e84",
+  "revert": "revert the commit"
  }
 ]
