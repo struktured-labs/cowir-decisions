@@ -3528,5 +3528,15 @@
   "why": "The roll runs minutes; a rebuild would restart it",
   "ref": "lane/controller-the-credits-skip-hint-follows-the-pad",
   "revert": "revert 3349fa952"
+ },
+ {
+  "date": "2026-12-15 09:39",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "cancel_all logs only real cancels",
+  "value": "print only when cancelled+spared>0, with counts; return cancelled count",
+  "why": "his 12-12 log printed it on all 20 scene changes with nothing waiting; the line stays because it was the .808 dropped-proposal evidence",
+  "ref": "lane/ai-a-cancel-says-what-it-dropped@420a1cbc9",
+  "revert": "revert 420a1cbc9"
  }
 ]
