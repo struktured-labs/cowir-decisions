@@ -3728,5 +3728,15 @@
   "why": "I hand-ran LFS / .import / uid / manifest / runway checks for #789, #796 and #807; the tool reproduces all three exactly, and its runway estimate for #807 came within 35 KB of the measured .903 pck",
   "ref": "cowir-adhoc/tools/voice_pr_check.py",
   "revert": "delete the file; return to the hand checks"
+ },
+ {
+  "date": "2026-12-15 17:02",
+  "lane": "cowir-battle",
+  "area": "battle",
+  "decision": "magic spells apply their secondary_effect",
+  "value": "both magic executors call _apply_secondary_effect on surviving struck targets",
+  "why": "subset_drain promises magic AND attack; only attack landed; was a W6 balance hold, decided under 12-10 rule",
+  "ref": "lane/battle-a-spell-lands-its-second-effect@bd914de53",
+  "revert": "revert the commit"
  }
 ]
