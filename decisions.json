@@ -3668,5 +3668,15 @@
   "why": "publish ec 0, read-back identical on all three; web pck 189,349,216 B",
   "ref": "intercom",
   "revert": "re-point channels to the .902 builds"
+ },
+ {
+  "date": "2026-12-15 14:47",
+  "lane": "cowir-battle",
+  "area": "battle",
+  "decision": "magic_down stat-down name",
+  "value": "Mind Fog (magic x stat_modifier), both engines' _apply_stat_down",
+  "why": "corruption_wave wrote an inert magic_down status; it was held only as a naming call; siblings are Armor Break/Soul Sap/Weaken/Slow/Despair",
+  "ref": "lane/battle-corruption-wave-fogs-the-mind@261c97062",
+  "revert": "revert the commit"
  }
 ]
