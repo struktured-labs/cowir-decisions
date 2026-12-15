@@ -3538,5 +3538,15 @@
   "why": "his 12-12 log printed it on all 20 scene changes with nothing waiting; the line stays because it was the .808 dropped-proposal evidence",
   "ref": "lane/ai-a-cancel-says-what-it-dropped@420a1cbc9",
   "revert": "revert 420a1cbc9"
+ },
+ {
+  "date": "2026-12-15 10:06",
+  "lane": "cowir-adhoc",
+  "area": "audit",
+  "decision": "syn_chain.sh builds the fold's synthetic chain",
+  "value": "cowir-adhoc/tools/syn_chain.sh",
+  "why": "the hand loop's '|| CONFLICT' read head's exit code, so a merge-tree conflict would have passed as a tree with markers; the tool stops on a conflict, names the paths, writes no chain; matches my hand chains for .900 and .902 tree-for-tree",
+  "ref": "cowir-adhoc/tools/syn_chain.sh",
+  "revert": "delete the file; go back to the hand loop"
  }
 ]
