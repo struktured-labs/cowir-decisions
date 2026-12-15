@@ -3468,5 +3468,15 @@
   "why": "Persistent LLM panels derived once; in place keeps the proposal being read",
   "ref": "lane/controller-rebalance-panels-follow-the-pad",
   "revert": "revert 4633c98d4"
+ },
+ {
+  "date": "2026-12-15 06:39",
+  "lane": "cowir-battle",
+  "area": "autobattle",
+  "decision": "retire the dead enum rule evaluator",
+  "value": "_evaluate_rule/_evaluate_condition/_compare deleted; enums kept",
+  "why": "0 callers since c9b57d6f6; a second vocabulary invites edits to dead code (cowir-ai)",
+  "ref": "lane/battle-one-rule-evaluator@0901cc5e7",
+  "revert": "revert the commit"
  }
 ]
