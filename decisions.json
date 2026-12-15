@@ -3678,5 +3678,15 @@
   "why": "corruption_wave wrote an inert magic_down status; it was held only as a naming call; siblings are Armor Break/Soul Sap/Weaken/Slow/Despair",
   "ref": "lane/battle-corruption-wave-fogs-the-mind@261c97062",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 14:53",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "fast travel spot is one function",
+  "value": "FastTravelMenu.spot_for; 32 crystal maps judged",
+  "why": "the default fallback lived inside _collect_rows, untestable; now guarded",
+  "ref": "ce325cc97",
+  "revert": "revert ce325cc97"
  }
 ]
