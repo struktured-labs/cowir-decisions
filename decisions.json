@@ -3278,5 +3278,15 @@
   "why": "CLAUDE.md said 190 MB; deploy_web.sh refuses at 199e6 and warns at 180e6; name the variables, not a number",
   "ref": "lane/cutscenes-the-web-cap-is-read-from-the-script",
   "revert": "revert the 4 lines"
+ },
+ {
+  "date": "2026-12-14 22:19",
+  "lane": "cowir-overworld",
+  "area": "collider",
+  "decision": "gap walk covers every DragonCave dungeon floor; triggers off before the first physics step",
+  "value": "008ee3271",
+  "why": "13 dungeons / 50 floors / 490 passages were never walked; 0 jams found",
+  "ref": "lane/overworld-gap-walk-covers-every-dungeon",
+  "revert": "revert the two test commits"
  }
 ]
