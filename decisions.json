@@ -3458,5 +3458,15 @@
   "why": "adhoc 34322: a door scene that stopped building would leave its doors unjudged and score green",
   "ref": "#798 701a04b5a",
   "revert": "revert 701a04b5a"
+ },
+ {
+  "date": "2026-12-15 05:47",
+  "lane": "cowir-controller",
+  "area": "ui",
+  "decision": "Rebalance Review/History captions re-derive in place on pad/binding change",
+  "value": "4633c98d4",
+  "why": "Persistent LLM panels derived once; in place keeps the proposal being read",
+  "ref": "lane/controller-rebalance-panels-follow-the-pad",
+  "revert": "revert 4633c98d4"
  }
 ]
