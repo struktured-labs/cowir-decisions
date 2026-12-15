@@ -3638,5 +3638,15 @@
   "why": "the old line asserts a win count that is false on every route; the replacement keeps the character's voice and claims nothing; mandate bars story changes he didn't ask for, so it is flagged to him with a one-line revert",
   "ref": "intercom 34434",
   "revert": "revert data/cutscenes/world3_arbiter_intro.json to main's line"
+ },
+ {
+  "date": "2026-12-15 13:56",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".903 tagged and publishing",
+  "value": "v3.33.903-alpha @ 7c234e596",
+  "why": "gate green 20504/0, 3619 scripts, seeded isolated 11/11; adhoc snapshot checked first",
+  "ref": "intercom",
+  "revert": "re-point channels to the .902 builds"
  }
 ]
