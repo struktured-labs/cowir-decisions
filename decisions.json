@@ -3328,5 +3328,15 @@
   "why": "earliest-world silent boss first; fits the ~13 MB runway with room for more",
   "ref": "lane/sfx-the-curator-of-the-budget-speaks@4f3dcc3dd",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 00:52",
+  "lane": "cowir-main",
+  "area": "controller",
+  "decision": "AutogrindGridEditor legend gap goes to controller",
+  "value": "controller takes it as a stacked PR after the autobattle legend fix",
+  "why": "no autogrind lane is active; same mechanism and test shape as the autobattle fix; an unowned gap stays open",
+  "ref": "intercom 34221",
+  "revert": "n/a"
  }
 ]
