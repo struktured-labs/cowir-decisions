@@ -3388,5 +3388,15 @@
   "why": "next earliest-world silent boss; ~10.9 MB runway left after #789+this",
   "ref": "lane/sfx-the-tempo-of-the-rush-hour-speaks@7048f4edf",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 04:03",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "new manifest keys insert beside their numbered stem, not at the end",
+  "value": "insert_beside",
+  "why": "end-append made every two boss PRs conflict (#796 had to stack on #789)",
+  "ref": "lane/sfx-a-new-line-lands-beside-its-own-boss@997396ce7",
+  "revert": "revert the commit"
  }
 ]
