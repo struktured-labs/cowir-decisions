@@ -3218,5 +3218,15 @@
   "why": "one definition with the fold gate and pre_ready_guards (#777, main 34028); built-in loop kept only for trees without the tool; a tool failure or unparsed exit 1 is a FINDING",
   "ref": "cowir-adhoc/tools/ready_check.sh",
   "revert": "restore tmp/audit/rc_pre_delegate.sh"
+ },
+ {
+  "date": "2026-12-14 19:18",
+  "lane": "cowir-main",
+  "area": "tests",
+  "decision": "exit-label guard waits for physics",
+  "value": "lane/main-exit-label-test-waits-for-physics @ d2796dcf5, added to .898 and re-gated",
+  "why": ".898 gate red on test_an_exit_label_never_covers_the_player: the arm waited 2 process frames, so a physics tick under load let the auto-enter door fire; no .898 src on that path; fix 10/10 green, mutation red 3/3 with the gate's exact failure",
+  "ref": "intercom 34080",
+  "revert": "revert the test commit"
  }
 ]
