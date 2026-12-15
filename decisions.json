@@ -3568,5 +3568,15 @@
   "why": "gate green 20496/0, 3617 scripts, seeded isolated 11/11",
   "ref": "intercom",
   "revert": "re-point channels to the .901 builds"
+ },
+ {
+  "date": "2026-12-15 11:01",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "publish waits for adhoc's pre-publish snapshot",
+  "value": "after the tag push, wait until ~/projects/cowir-adhoc/tmp/publish/<ver>/pre_profile.txt exists (read only), capped at 120 s, then publish_detached",
+  "why": ".902's snapshot landed 36 s into the publish; adhoc arms on the tag and polls every 30 s",
+  "ref": "intercom 34391-34393",
+  "revert": "publish immediately after the tag push"
  }
 ]
