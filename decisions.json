@@ -3318,5 +3318,15 @@
   "why": "Fire floor 5 re-entry dropped to floor 4; Vertex Antechamber spawn touched its overworld exit",
   "ref": "lane/overworld-a-landing-keeps-the-body-off-the-stairs",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 00:04",
+  "lane": "cowir-sfx",
+  "area": "boss-voice",
+  "decision": "record the Curator of the Budget's 24 silent W2 scene lines",
+  "value": "1,214,636 B web",
+  "why": "earliest-world silent boss first; fits the ~13 MB runway with room for more",
+  "ref": "lane/sfx-the-curator-of-the-budget-speaks@4f3dcc3dd",
+  "revert": "revert the commit"
  }
 ]
