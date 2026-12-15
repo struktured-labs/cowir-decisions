@@ -3628,5 +3628,15 @@
   "why": "masterites are mostly village encounters; the count was false on every route, and the line is next in sfx's recording plan",
   "ref": "lane/story-the-arbiter-counts-no-fights @ b8ab5107d",
   "revert": "restore the old text in data/cutscenes/world3_arbiter_intro.json and delete the new test"
+ },
+ {
+  "date": "2026-12-15 13:52",
+  "lane": "cowir-main",
+  "area": "story",
+  "decision": "#809 Arbiter line counts no fights: treated as a continuity fix, not a story change",
+  "value": "fold it in .904",
+  "why": "the old line asserts a win count that is false on every route; the replacement keeps the character's voice and claims nothing; mandate bars story changes he didn't ask for, so it is flagged to him with a one-line revert",
+  "ref": "intercom 34434",
+  "revert": "revert data/cutscenes/world3_arbiter_intro.json to main's line"
  }
 ]
