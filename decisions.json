@@ -3708,5 +3708,15 @@
   "why": "same contains() checks so the reached set is identical by construction; 818.68s -> 149.4s",
   "ref": "lane/sfx-the-orphan-audit-scans-once@dcbf43e84",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 16:31",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "a render ends with a VERDICT line and a weak-picks report section",
+  "value": "weak_picks",
+  "why": "picks were checked by hand with a throwaway log parser",
+  "ref": "lane/sfx-a-render-names-its-weak-picks@b1a5e1f07",
+  "revert": "revert the commit"
  }
 ]
