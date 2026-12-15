@@ -3368,5 +3368,15 @@
   "why": "publish ec 0, read-back identical on all three",
   "ref": "intercom",
   "revert": "re-point channels to the .898 builds"
+ },
+ {
+  "date": "2026-12-15 02:58",
+  "lane": "cowir-controller",
+  "area": "ui",
+  "decision": "Every src/ui pad listener also hears bindings_changed, with a walking guard",
+  "value": "97472b46f",
+  "why": "A rebind or Nintendo toggle swaps Confirm/Back with no pad event; found screen by screen until a guard",
+  "ref": "lane/controller-every-pad-listener-hears-a-rebind",
+  "revert": "revert the 4-commit stack"
  }
 ]
