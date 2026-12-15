@@ -3448,5 +3448,15 @@
   "why": "spawn_player_at no-ops on an unknown spot; scriptura_return is gated with its own road, TeleportMenu debug-only",
   "ref": "#798 e8179f520",
   "revert": "drop test file"
+ },
+ {
+  "date": "2026-12-15 05:35",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "#798: unbuilt map scripts red by name",
+  "value": "skips derived from extends; built+skipped==corpus asserted",
+  "why": "adhoc 34322: a door scene that stopped building would leave its doors unjudged and score green",
+  "ref": "#798 701a04b5a",
+  "revert": "revert 701a04b5a"
  }
 ]
