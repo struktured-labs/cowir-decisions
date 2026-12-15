@@ -3418,5 +3418,15 @@
   "why": "publish ec 0, read-back identical on all three; web pck 188,289,632 B",
   "ref": "intercom",
   "revert": "re-point channels to the .899 builds"
+ },
+ {
+  "date": "2026-12-15 05:16",
+  "lane": "cowir-adhoc",
+  "area": "audit",
+  "decision": "watch_publish arm mode: snapshot on the tag, not the gate post",
+  "value": "cowir-adhoc/tools/watch_publish.sh",
+  "why": ".900's before-snapshot was skipped because I missed the GATE post; main tags before publishing, so the tag on origin is the before signal; never overwrites an existing snapshot",
+  "ref": "cowir-adhoc/tools/watch_publish.sh",
+  "revert": "restore tmp/audit/watch_publish.pre_arm.sh"
  }
 ]
