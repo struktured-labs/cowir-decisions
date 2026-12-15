@@ -3758,5 +3758,15 @@
   "why": "a difficulty change is his call under the standing no-balance-changes mandate; the 12-10 rule does not cover it (cowir-main 34520)",
   "ref": "PR #815 @ bd914de53",
   "revert": "n/a"
+ },
+ {
+  "date": "2026-12-15 17:03",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "#815 hold WITHDRAWN",
+  "value": "Subset Drain second effect folds in .905 on a clean audit",
+  "why": "the 2026-12-01 no-balance/story order was superseded by the 2026-12-10 ruling (31714): nothing needs his OK; I held it on the stale rule",
+  "ref": "intercom 34520-34521",
+  "revert": "revert #815's two _apply_secondary_effect calls"
  }
 ]
