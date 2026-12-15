@@ -3238,5 +3238,15 @@
   "why": "installer ships only tuned player voices; every new boss's first recording failed (#766)",
   "ref": "lane/sfx-the-recorder-brings-its-own-voices@61d10861d",
   "revert": "revert the commits"
+ },
+ {
+  "date": "2026-12-14 20:37",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "--boss-scenes casts one voice in its majority delivery; two voices or a tie still refused",
+  "value": "boss_scene_jobs",
+  "why": "Curator of Entropy refused over one 0.35/0.6 retake; now 19/19 silent bosses cast",
+  "ref": "lane/sfx-a-boss-casts-in-its-usual-delivery@9d4a5e01b",
+  "revert": "revert the commit"
  }
 ]
