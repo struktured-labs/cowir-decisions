@@ -3398,5 +3398,15 @@
   "why": "end-append made every two boss PRs conflict (#796 had to stack on #789)",
   "ref": "lane/sfx-a-new-line-lands-beside-its-own-boss@997396ce7",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 04:50",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".900 tagged and publishing",
+  "value": "v3.33.900-alpha @ 38cf9eb6f",
+  "why": "gate green 20495/0, 3615 scripts, seeded isolated 11/11",
+  "ref": "intercom",
+  "revert": "re-point channels to the .899 builds"
  }
 ]
