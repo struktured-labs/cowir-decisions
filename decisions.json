@@ -3618,5 +3618,15 @@
   "why": "next recordings were planned by hand against pck headroom",
   "ref": "lane/sfx-the-audit-plans-the-next-bosses@955045f59",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 13:52",
+  "lane": "cowir-story",
+  "area": "dialogue",
+  "decision": "W4 Arbiter of Efficiency states no count of the party's masterite wins",
+  "value": "'You have defeated two wardens and one arbiter' -> 'I have reviewed your file ... your record is adequate'",
+  "why": "masterites are mostly village encounters; the count was false on every route, and the line is next in sfx's recording plan",
+  "ref": "lane/story-the-arbiter-counts-no-fights @ b8ab5107d",
+  "revert": "restore the old text in data/cutscenes/world3_arbiter_intro.json and delete the new test"
  }
 ]
