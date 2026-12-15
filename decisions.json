@@ -3558,5 +3558,15 @@
   "why": "a new alias reached readers but not writers; two private copies drift",
   "ref": "lane/battle-the-applier-reads-the-alias-table@7f217fa6a",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 10:35",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".902 tagged and publishing",
+  "value": "v3.33.902-alpha @ 7b37ed69e",
+  "why": "gate green 20496/0, 3617 scripts, seeded isolated 11/11",
+  "ref": "intercom",
+  "revert": "re-point channels to the .901 builds"
  }
 ]
