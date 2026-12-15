@@ -3658,5 +3658,15 @@
   "why": ".903's wait read the wrong path; the snapshot did land at 18:55:03Z, before publish started ~18:56:45Z, so .903 is covered",
   "ref": "intercom 34440",
   "revert": "wait on the v-prefixed path"
+ },
+ {
+  "date": "2026-12-15 14:21",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".903 LIVE",
+  "value": "web #2727488 linux #2727342 windows #2727409 @ 7c234e596",
+  "why": "publish ec 0, read-back identical on all three; web pck 189,349,216 B",
+  "ref": "intercom",
+  "revert": "re-point channels to the .902 builds"
  }
 ]
