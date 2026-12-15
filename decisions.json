@@ -3518,5 +3518,15 @@
   "why": "no dungeon builds 'entrance'; the name was silently ignored; W2-W6 already use default; arrival point unchanged (floor reset to 1 on transition)",
   "ref": "1293b7646",
   "revert": "revert 1293b7646"
+ },
+ {
+  "date": "2026-12-15 08:51",
+  "lane": "cowir-controller",
+  "area": "ui",
+  "decision": "Credits skip hint re-derives in place on pad/binding change",
+  "value": "3349fa952",
+  "why": "The roll runs minutes; a rebuild would restart it",
+  "ref": "lane/controller-the-credits-skip-hint-follows-the-pad",
+  "revert": "revert 3349fa952"
  }
 ]
