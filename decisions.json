@@ -3428,5 +3428,15 @@
   "why": ".900's before-snapshot was skipped because I missed the GATE post; main tags before publishing, so the tag on origin is the before signal; never overwrites an existing snapshot",
   "ref": "cowir-adhoc/tools/watch_publish.sh",
   "revert": "restore tmp/audit/watch_publish.pre_arm.sh"
+ },
+ {
+  "date": "2026-12-15 05:19",
+  "lane": "cowir-main",
+  "area": "voice-budget",
+  "decision": "web voice pricing multiplier",
+  "value": "1.087x raw ogg + ~0.7 KB per clip (adhoc 34305, 1,005 clips); remaining silent bosses ~25.1 MB raw ≈ 27.3 MB packed vs 10.7 MB runway after .900",
+  "why": "the .900 pck grew ~204 KB beyond raw oggs; imported .oggvorbisstr re-packetizes; controller src +1.4 KB, tests/tools excluded",
+  "ref": "intercom 34299-34305",
+  "revert": "n/a"
  }
 ]
