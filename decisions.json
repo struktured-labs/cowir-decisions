@@ -3248,5 +3248,15 @@
   "why": "Curator of Entropy refused over one 0.35/0.6 retake; now 19/19 silent bosses cast",
   "ref": "lane/sfx-a-boss-casts-in-its-usual-delivery@9d4a5e01b",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-14 21:04",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".898 tagged and publishing",
+  "value": "v3.33.898-alpha @ 28980bc80",
+  "why": "re-gate green 20456/0, 3608 scripts, seeded isolated 11/11; first gate's red was a load-dependent flake fixed in the same fold",
+  "ref": "intercom 34120",
+  "revert": "re-point channels to .897 builds"
  }
 ]
