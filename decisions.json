@@ -3778,5 +3778,15 @@
   "why": "cowir-main 34522: the 12-10 ruling (31714) replaced the 12-01 no-balance order; balance numbers included",
   "ref": "PR #815 @ bd914de53",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 17:27",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "a recording preflights the TTS server (up, voices present, dev route open) before the first take",
+  "value": "tts_preflight",
+  "why": "a down server only failed at the first take with a message naming neither cause nor fix",
+  "ref": "lane/sfx-a-recording-checks-its-server-first@398f1e470",
+  "revert": "revert the commit"
  }
 ]
