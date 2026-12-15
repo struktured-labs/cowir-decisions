@@ -3588,5 +3588,15 @@
   "why": "publish ec 0, read-back identical on all three",
   "ref": "intercom",
   "revert": "re-point channels to the .901 builds"
+ },
+ {
+  "date": "2026-12-15 11:31",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "teleport spots resolve",
+  "value": "castle_harmonia castle_entrance->default; tavern_interior default->entrance",
+  "why": "spawn_player_at ignores unknown names; measured by #802's build pass",
+  "ref": "5464fabff",
+  "revert": "revert 5464fabff"
  }
 ]
