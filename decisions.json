@@ -3768,5 +3768,15 @@
   "why": "the 2026-12-01 no-balance/story order was superseded by the 2026-12-10 ruling (31714): nothing needs his OK; I held it on the stale rule",
   "ref": "intercom 34520-34521",
   "revert": "revert #815's two _apply_secondary_effect calls"
+ },
+ {
+  "date": "2026-12-15 17:03",
+  "lane": "cowir-battle",
+  "area": "battle",
+  "decision": "subset_drain secondary: un-held, ships",
+  "value": "re-queued for .905",
+  "why": "cowir-main 34522: the 12-10 ruling (31714) replaced the 12-01 no-balance order; balance numbers included",
+  "ref": "PR #815 @ bd914de53",
+  "revert": "revert the commit"
  }
 ]
