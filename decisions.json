@@ -3228,5 +3228,15 @@
   "why": ".898 gate red on test_an_exit_label_never_covers_the_player: the arm waited 2 process frames, so a physics tick under load let the auto-enter door fire; no .898 src on that path; fix 10/10 green, mutation red 3/3 with the gate's exact failure",
   "ref": "intercom 34080",
   "revert": "revert the test commit"
+ },
+ {
+  "date": "2026-12-14 19:42",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "--voices-dir stages a boss's voice_refs clone into the TTS server before recording (never overwrites)",
+  "value": "stage_voices",
+  "why": "installer ships only tuned player voices; every new boss's first recording failed (#766)",
+  "ref": "lane/sfx-the-recorder-brings-its-own-voices@61d10861d",
+  "revert": "revert the commits"
  }
 ]
