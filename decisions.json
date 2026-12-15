@@ -3488,5 +3488,15 @@
   "why": "leave-one-boss-out: summed error -9.0% raw -> -0.1% packed; under-predicting bosses 11/17 -> 6/17",
   "ref": "lane/sfx-the-audit-prices-what-the-pck-packs@af5bcd894",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 07:22",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".901 tagged and publishing",
+  "value": "v3.33.901-alpha @ 5e14c8282",
+  "why": "gate green 20497/0, 3616 scripts, seeded isolated 11/11",
+  "ref": "intercom",
+  "revert": "re-point channels to the .900 builds"
  }
 ]
