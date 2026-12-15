@@ -3578,5 +3578,15 @@
   "why": ".902's snapshot landed 36 s into the publish; adhoc arms on the tag and polls every 30 s",
   "ref": "intercom 34391-34393",
   "revert": "publish immediately after the tag push"
+ },
+ {
+  "date": "2026-12-15 11:01",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".902 LIVE",
+  "value": "web #2725449 linux #2725295 windows #2725345 @ 7b37ed69e",
+  "why": "publish ec 0, read-back identical on all three",
+  "ref": "intercom",
+  "revert": "re-point channels to the .901 builds"
  }
 ]
