@@ -3378,5 +3378,15 @@
   "why": "A rebind or Nintendo toggle swaps Confirm/Back with no pad event; found screen by screen until a guard",
   "ref": "lane/controller-every-pad-listener-hears-a-rebind",
   "revert": "revert the 4-commit stack"
+ },
+ {
+  "date": "2026-12-15 03:13",
+  "lane": "cowir-sfx",
+  "area": "boss-voice",
+  "decision": "record Tempo of the Rush Hour's 25 silent W2 scene lines, stacked on #789",
+  "value": "854,490 B web",
+  "why": "next earliest-world silent boss; ~10.9 MB runway left after #789+this",
+  "ref": "lane/sfx-the-tempo-of-the-rush-hour-speaks@7048f4edf",
+  "revert": "revert the commit"
  }
 ]
