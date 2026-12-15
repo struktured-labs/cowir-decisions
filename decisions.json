@@ -3788,5 +3788,15 @@
   "why": "a down server only failed at the first take with a message naming neither cause nor fix",
   "ref": "lane/sfx-a-recording-checks-its-server-first@398f1e470",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 17:32",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".904 tagged and publishing",
+  "value": "v3.33.904-alpha @ e0220c412",
+  "why": "gate green 20511/0, 3621 scripts, seeded isolated 11/11, 2705 s",
+  "ref": "intercom",
+  "revert": "re-point channels to the .903 builds"
  }
 ]
