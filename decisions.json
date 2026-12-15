@@ -3738,5 +3738,15 @@
   "why": "subset_drain promises magic AND attack; only attack landed; was a W6 balance hold, decided under 12-10 rule",
   "ref": "lane/battle-a-spell-lands-its-second-effect@bd914de53",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 17:02",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "#815 Subset Drain second effect HELD for struktured",
+  "value": "not folded; asked as a user question",
+  "why": "a declared W6 balance hold for him; his mandate bars balance changes he didn't ask for; Mimic is already pending the same question",
+  "ref": "intercom 34519",
+  "revert": "fold #815 @ bd914de53 once he says yes"
  }
 ]
