@@ -3348,5 +3348,15 @@
   "why": "literal could drift; cost estimate is only right at master voice",
   "ref": "lane/sfx-the-audit-reads-the-web-cap-from-the-deploy-script@ca0ccbc6c",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 01:30",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".899 tagged and publishing",
+  "value": "v3.33.899-alpha @ 6b049631a",
+  "why": "gate green 20483/0, 3613 scripts, seeded isolated 11/11",
+  "ref": "intercom",
+  "revert": "re-point channels to the .898 builds"
  }
 ]
