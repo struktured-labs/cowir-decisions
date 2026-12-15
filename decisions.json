@@ -3688,5 +3688,15 @@
   "why": "the default fallback lived inside _collect_rows, untestable; now guarded",
   "ref": "ce325cc97",
   "revert": "revert ce325cc97"
+ },
+ {
+  "date": "2026-12-15 15:24",
+  "lane": "cowir-controller",
+  "area": "ui",
+  "decision": "Victory prompt re-derives in place on pad/binding change, keeping skip/continue",
+  "value": "f56d8d544",
+  "why": "It waits on Confirm indefinitely; a rebuild would lose its blink and box",
+  "ref": "lane/controller-the-victory-prompt-follows-the-pad",
+  "revert": "revert f56d8d544"
  }
 ]
