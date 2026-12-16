@@ -4368,5 +4368,15 @@
   "why": "every fragment item has empty effects and no code reads them; the popup promised what nothing delivers; implementing 18 bespoke passives is battle/balance work, so the text tells the truth until someone does",
   "ref": "lane/story-a-fragment-promises-only-what-it-does @ 3d4832198",
   "revert": "restore the 18 sentences from the design doc's table and delete the new test"
+ },
+ {
+  "date": "2026-12-16 12:34",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "#826 auto-merged to main outside the fold",
+  "value": "keep eda83b510; .910 folds on it and its full gate certifies #826",
+  "why": "Carmelo approved it (grokbot 35085); main tree == battle's tested tip 407c47e24; store still .909, nothing shipped ungated",
+  "ref": "intercom 35150/35152",
+  "revert": "git revert -m 1 eda83b510 on a fold branch"
  }
 ]
