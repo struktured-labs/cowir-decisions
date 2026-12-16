@@ -4328,5 +4328,15 @@
   "why": "struktured via grokbot 35084: no caster lunge on a spell",
   "ref": "proto/ai-vfx-skillset 1f42b83a3",
   "revert": "restore layer 2 in data/vfx_sequences.json proto_dash_slash"
+ },
+ {
+  "date": "2026-12-16 10:56",
+  "lane": "cowir-battle",
+  "area": "vfx",
+  "decision": "Fire's dash-slash flourishes around the caster",
+  "value": "no lunge; layers 3 (slash arc) and 6 (afterglow) at the caster; streak, sparks and impact on the enemy; the Mage's cast animation untouched",
+  "why": "struktured via grokbot 35088, replacing the target-only default of 35084",
+  "ref": "proto/ai-vfx-skillset 3259c15cc",
+  "revert": "drop the origin: caster on layers 3 and 6"
  }
 ]
