@@ -4338,5 +4338,15 @@
   "why": "struktured via grokbot 35088, replacing the target-only default of 35084",
   "ref": "proto/ai-vfx-skillset 3259c15cc",
   "revert": "drop the origin: caster on layers 3 and 6"
+ },
+ {
+  "date": "2026-12-16 11:13",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".909 tagged and publishing",
+  "value": "v3.33.909-alpha @ f7d016cc4",
+  "why": "gate green 20554/0, 3632 scripts, seeded isolated 11/11",
+  "ref": "intercom",
+  "revert": "re-point channels to the .908 builds"
  }
 ]
