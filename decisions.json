@@ -3878,5 +3878,15 @@
   "why": "Carmelo asked (voice, Dec 15) to study the After the Wind dev's agent VFX pipeline and prototype a reusable skill set in cowir's SNES style; research + prototype only, never folded, tagged or published",
   "ref": "intercom 34627 to cowir-battle",
   "revert": "delete the prototype branch"
+ },
+ {
+  "date": "2026-12-15 21:57",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".905 tagged and publishing",
+  "value": "v3.33.905-alpha @ f2d501760",
+  "why": "re-gate green 20517/0, 3622 scripts, seeded isolated 11/11; first gate red on the real-time clock, fixed by #819",
+  "ref": "intercom",
+  "revert": "re-point channels to the .904 builds"
  }
 ]
