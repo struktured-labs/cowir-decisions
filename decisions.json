@@ -4458,5 +4458,15 @@
   "why": "cowir-adhoc 35138 / cowir-main 35140 follow-up",
   "ref": "lane/sfx-a-broken-box-check-says-so@6ecd3552b",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 15:36",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "--unspoken-on warns when REF records lines BASE lacks",
+  "value": "manifest key difference, not git ancestry; prints BASE sha",
+  "why": "adhoc 35247: a stale base passes the floors and gives a false 0",
+  "ref": "lane/sfx-a-stale-base-says-it-is-behind@f2e752077",
+  "revert": "revert the commit"
  }
 ]
