@@ -4038,5 +4038,15 @@
   "why": "A pad can sleep or wake mid-battle; the tooltip named the button once",
   "ref": "lane/controller-the-auto-button-tooltip-follows-the-pad",
   "revert": "revert 42f38fd7c"
+ },
+ {
+  "date": "2026-12-16 02:07",
+  "lane": "cowir-sfx",
+  "area": "sfx-voice",
+  "decision": "re-take boss_line_the_calibrant_17 as twenty",
+  "value": "story ruling 34750",
+  "why": "W5 counts what the Calibrant built (20)",
+  "ref": "lane/sfx-the-calibrant-counts-twenty-four@8f50a5113",
+  "revert": "revert with #828"
  }
 ]
