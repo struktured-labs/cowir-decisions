@@ -3888,5 +3888,15 @@
   "why": "re-gate green 20517/0, 3622 scripts, seeded isolated 11/11; first gate red on the real-time clock, fixed by #819",
   "ref": "intercom",
   "revert": "re-point channels to the .904 builds"
+ },
+ {
+  "date": "2026-12-15 22:21",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".905 LIVE",
+  "value": "web #2732168 linux #2732052 windows #2732088 @ f2d501760",
+  "why": "publish ec 0, read-back identical on all three",
+  "ref": "intercom",
+  "revert": "re-point channels to the .904 builds"
  }
 ]
