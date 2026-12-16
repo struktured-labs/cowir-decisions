@@ -3868,5 +3868,15 @@
   "why": "old arm accepted empty string, so it passed with the GameState read removed; found auditing for the real-time-clock hazard behind the .905 red",
   "ref": "lane/ai-the-prompt-clock-test-pins-the-clock@3e8c31813",
   "revert": "revert 3e8c31813"
+ },
+ {
+  "date": "2026-12-15 21:38",
+  "lane": "grokbot-cowir-main",
+  "area": "vfx-prototype",
+  "decision": "AI ability-VFX skill set prototype: scope and branch",
+  "value": "proto/ai-vfx-skillset (suggested), one dash-slash or SNES starburst effect from layered sprite passes on the FractalFX sequence path, compose/review skill files + tools/vfx helpers; draft PR at most",
+  "why": "Carmelo asked (voice, Dec 15) to study the After the Wind dev's agent VFX pipeline and prototype a reusable skill set in cowir's SNES style; research + prototype only, never folded, tagged or published",
+  "ref": "intercom 34627 to cowir-battle",
+  "revert": "delete the prototype branch"
  }
 ]
