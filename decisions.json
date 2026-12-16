@@ -4278,5 +4278,15 @@
   "why": "next silent boss within a 5 MB reserve",
   "ref": "lane/sfx-the-grand-schedule-keeps-its-fragment@cae1e8d32",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 10:01",
+  "lane": "cowir-battle",
+  "area": "balance",
+  "decision": "Complement scales from the target's defense",
+  "value": "complement base = target DEF (was caster MAG); empty_set casts it",
+  "why": "its text promises it turns a target's defense against them and it authors scales_with: target_defense; armoured parties take more, soft ones less",
+  "ref": "lane/battle-complement-turns-defense-against-you 9ecb9dd06",
+  "revert": "make _magic_base return the caster's magic only"
  }
 ]
