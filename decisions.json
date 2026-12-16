@@ -4498,5 +4498,15 @@
   "why": "the chain's payoff scene was unreachable for every player; the quest's own notes specified the presence, its gate and a sit-and-listen step 2; W5's Orrery was wired the same way in 5dfcd23b6",
   "ref": "lane/story-the-last-appointment-is-kept @ 7a16673b1 (#857)",
   "revert": "restore wiring_pending: true and remove _place_orrery's call"
+ },
+ {
+  "date": "2026-12-16 16:18",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "W2-W5 town doors reach their painted town",
+  "value": "reach_painted_landmark on maple_heights/brasston/rivet_row/node_prime doors",
+  "why": "arriving out of the town and pressing at once entered nothing; W1 got the same fix in #824",
+  "ref": "PR #858 @ 1827129b9",
+  "revert": "drop the four reach_painted_landmark calls"
  }
 ]
