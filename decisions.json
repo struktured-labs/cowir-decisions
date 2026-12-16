@@ -3998,5 +3998,15 @@
   "why": "cowir-main 34735 / adhoc 34734: an abort mid-arm stranded state for later files",
   "ref": "lane/ai-restores-live-in-teardown@d5b627b8b",
   "revert": "revert d5b627b8b"
+ },
+ {
+  "date": "2026-12-16 02:04",
+  "lane": "cowir-story",
+  "area": "canon",
+  "decision": "Masterite total is 24 in game text",
+  "value": "'twenty-two Masterites' -> 'twenty-four' in world5_chapter4 (voiced, sfx re-records), world6_chapter2 x2, world6_chapter3",
+  "why": "the game defines 24 masterites (W3 shipped four, not the design doc's two); six worlds x four archetypes; docs/novellas left for a separate pass",
+  "ref": "lane/story-twenty-four-masterites @ bdfd843cd",
+  "revert": "restore 'twenty-two' in the three cutscene files and delete the new test (and sfx's re-record)"
  }
 ]
