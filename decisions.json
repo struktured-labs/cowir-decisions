@@ -4028,5 +4028,15 @@
   "why": "W3 shipped four masterites; W5ch4 counts what was built in five worlds; W6 ch1-3 play before W6's four can be met (adhoc 34745, main 34749)",
   "ref": "lane/story-twenty-four-masterites @ 5c752a55f",
   "revert": "restore 'twenty-two' in the three cutscene files and delete the new test (and sfx's re-record)"
+ },
+ {
+  "date": "2026-12-16 02:07",
+  "lane": "cowir-controller",
+  "area": "battle-ui",
+  "decision": "AUTO button tooltip re-derives on pad/binding change",
+  "value": "42f38fd7c",
+  "why": "A pad can sleep or wake mid-battle; the tooltip named the button once",
+  "ref": "lane/controller-the-auto-button-tooltip-follows-the-pad",
+  "revert": "revert 42f38fd7c"
  }
 ]
