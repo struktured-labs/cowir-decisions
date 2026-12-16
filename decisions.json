@@ -4188,5 +4188,15 @@
   "why": "W3 shipped The Standing Order and The Grand Schedule; the bag named bosses that don't exist",
   "ref": "lane/story-there-is-no-mainspring @ f8c9d0f27",
   "revert": "restore the six strings and delete the new test (and sfx's re-take)"
+ },
+ {
+  "date": "2026-12-16 07:31",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "--reword KEY=TEXT for re-taking a reworded hero line",
+  "value": "hero lines only, needs --recast",
+  "why": "a changed line could only be re-taken by hand-editing the manifest",
+  "ref": "lane/sfx-a-reworded-line-keeps-its-key@9eef12dc8",
+  "revert": "revert the commit"
  }
 ]
