@@ -4088,5 +4088,15 @@
   "why": "boot drift ~0.0001 cycle crosses no band; no test pins it; a reset would emit signals from the hook",
   "ref": "msg 34789/34793",
   "revert": "add set_day_phase(DAY_PHASE_NEW_GAME) to test/hooks/pause_the_live_clocks.gd"
+ },
+ {
+  "date": "2026-12-16 03:25",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "W1 arrivals moved 2 tiles south under Mode 7 (Lightning cave, Whispering Cave)",
+  "value": "lightning_cave_entrance and cave_entrance = landmark + (0, 2 tiles)",
+  "why": "An immediate press on arrival entered Sandrift (from Lightning, under #831) and Castle Harmonia (from Whispering Cave, on main); every W1 arrival now re-enters its own door, test-enforced",
+  "ref": "PR #831 @ b46e26748",
+  "revert": "revert b46e26748"
  }
 ]
