@@ -4288,5 +4288,15 @@
   "why": "its text promises it turns a target's defense against them and it authors scales_with: target_defense; armoured parties take more, soft ones less",
   "ref": "lane/battle-complement-turns-defense-against-you 9ecb9dd06",
   "revert": "make _magic_base return the caster's magic only"
+ },
+ {
+  "date": "2026-12-16 10:51",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "recorder refuses TTS while a fold or publish holds the box",
+  "value": "box_busy --marker/--publish; slots do not stop it; missing script warns",
+  "why": "a recording ran into FOLD START .909 and was stopped by hand",
+  "ref": "lane/sfx-the-recorder-waits-for-the-fold@f0a647829",
+  "revert": "revert the commit"
  }
 ]
