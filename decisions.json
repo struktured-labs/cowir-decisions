@@ -4418,5 +4418,15 @@
   "why": "gated on W4 industrial bosses but declared W3, played steampunk still + W3 bed; own-world test keyed to file prefix",
   "ref": "#853 lane/cutscenes-the-industrial-fragments-play-in-world-four",
   "revert": "revert the 4 json + test"
+ },
+ {
+  "date": "2026-12-16 14:23",
+  "lane": "cowir-battle",
+  "area": "balance",
+  "decision": "Player Knowledge scales with the target's favourite ability",
+  "value": "+10% per use of the target's most-used ability this battle, capped at 2x (KNOWLEDGE_PER_USE 0.1, KNOWLEDGE_CAP_USES 10)",
+  "why": "Its data promised it (scales_with most_used_ability, 'knowledge of the player's strategies') and no path read it; a cap keeps a long fight from one-shotting a spammer",
+  "ref": "PR #854",
+  "revert": "Revert #854, or set KNOWLEDGE_PER_USE to 0"
  }
 ]
