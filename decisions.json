@@ -4398,5 +4398,15 @@
   "why": "silent fragment lines within a 5 MB reserve",
   "ref": "lane/sfx-the-tolerance-limit-keeps-its-fragment@5cea14149",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 13:22",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "--unspoken-on REF lists recorded lines a dialogue branch would leave unplayed",
+  "value": "git archive of REF's data/, diff vs this tree, exit 1 if any",
+  "why": "rewording a voiced line silently orphans its take until a post-fold audit",
+  "ref": "lane/sfx-a-story-branch-can-ask-what-it-silences@d4d8a83b6",
+  "revert": "revert the commit"
  }
 ]
