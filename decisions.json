@@ -4318,5 +4318,15 @@
   "why": "struktured via grokbot 35080/35084: playable today; basic Fire only; damage, element, MP unchanged",
   "ref": "proto/ai-vfx-skillset 1f42b83a3",
   "revert": "set fire vfx.sequence back to fire_battle"
+ },
+ {
+  "date": "2026-12-16 10:55",
+  "lane": "cowir-battle",
+  "area": "vfx",
+  "decision": "No caster lunge on Fire's dash-slash",
+  "value": "Fire's copy drops layer 2 (lunge, streak, caster puff); slash/burst/fade play on the target",
+  "why": "struktured via grokbot 35084: no caster lunge on a spell",
+  "ref": "proto/ai-vfx-skillset 1f42b83a3",
+  "revert": "restore layer 2 in data/vfx_sequences.json proto_dash_slash"
  }
 ]
