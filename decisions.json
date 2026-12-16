@@ -3968,5 +3968,15 @@
   "why": "the tag-vs-syn_chain diff was a hand step every release; a hand fix or stale tip reaching the tag without a READY audit is now a VERDICT FINDING",
   "ref": "tools/audit_tag.sh selftest 17/17; .903-.905 0 beyond; .905 vs .904 fold 11",
   "revert": "unset AUDIT_SYN (opt-in) or restore tmp/audit/audit_tag.pre_syn.sh"
+ },
+ {
+  "date": "2026-12-16 01:03",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".906 tagged and publishing",
+  "value": "v3.33.906-alpha @ f7684972b",
+  "why": "gate green 20531/0, 3625 scripts, seeded isolated 11/11",
+  "ref": "intercom",
+  "revert": "re-point channels to the .905 builds"
  }
 ]
