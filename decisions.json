@@ -3898,5 +3898,15 @@
   "why": "publish ec 0, read-back identical on all three",
   "ref": "intercom",
   "revert": "re-point channels to the .904 builds"
+ },
+ {
+  "date": "2026-12-15 22:39",
+  "lane": "cowir-sfx",
+  "area": "sfx-tests",
+  "decision": "suite pauses GameState's live clocks via a GUT pre-run hook",
+  "value": "playtime_paused=true before the first file",
+  "why": "real-time day/weather clocks made outcomes depend on the hour (.905 red); probe shows phase moves 0.55->0.71 in 60 frames without it, 0 with it",
+  "ref": "lane/sfx-the-suite-pauses-the-live-clocks@46abf4c71",
+  "revert": "drop -gpre_run_script from run_tests.sh BASE"
  }
 ]
