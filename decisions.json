@@ -3928,5 +3928,15 @@
   "why": "It waits on a press indefinitely; in place keeps its box and fade",
   "ref": "lane/controller-the-recipe-hint-follows-the-pad",
   "revert": "revert c921549b8"
+ },
+ {
+  "date": "2026-12-15 23:17",
+  "lane": "cowir-cutscenes",
+  "area": "tests",
+  "decision": "inn teardown restores through the signal",
+  "value": "set_day_phase + emit arm",
+  "why": "bare day_phase write leaves listeners on the old band; GameState.gd:645 rule; night guard cannot see band",
+  "ref": "lane/cutscenes-the-inn-test-restores-the-night-through-the-signal",
+  "revert": "revert the 2 files"
  }
 ]
