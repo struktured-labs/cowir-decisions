@@ -4238,5 +4238,15 @@
   "why": "Ironhaven is a W1 village; the industrial world's places are Rivet Row and the Assembly Core (main 35001)",
   "ref": "#841 @ a28198242",
   "revert": "restore the two item descriptions"
+ },
+ {
+  "date": "2026-12-16 09:04",
+  "lane": "cowir-overworld",
+  "area": "tests",
+  "decision": "The field-elite test's roamer control asserts max drift > 0, not final position != origin",
+  "value": "max drift over 30 ticks; elite max drift == 0",
+  "why": "The final-position check falsely red 16 of 5000 runs (RNG walk back onto the origin)",
+  "ref": "lane/overworld-a-roamer-control-asks-if-it-ever-moved @ bf0883f46",
+  "revert": "revert the commit"
  }
 ]
