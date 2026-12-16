@@ -4128,5 +4128,15 @@
   "why": "every other masterite drops a fragment; W3 steampunk's four post-date the set and dropped nothing; ids named for the boss since world3_fragment_<arch> is the industrial set",
   "ref": "#837 lane/story-the-dominion-leaves-fragments @ cb6d4cd39",
   "revert": "delete the 4 scene files, the 4 items, the 4 gate rows and 4 completion flags; put the three guard counts back to 20"
+ },
+ {
+  "date": "2026-12-16 04:52",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".907 tagged and publishing",
+  "value": "v3.33.907-alpha @ 54daac337",
+  "why": "gate green 20540/0, 3628 scripts, seeded isolated 11/11",
+  "ref": "intercom",
+  "revert": "re-point channels to the .906 builds"
  }
 ]
