@@ -4008,5 +4008,15 @@
   "why": "the game defines 24 masterites (W3 shipped four, not the design doc's two); six worlds x four archetypes; docs/novellas left for a separate pass",
   "ref": "lane/story-twenty-four-masterites @ bdfd843cd",
   "revert": "restore 'twenty-two' in the three cutscene files and delete the new test (and sfx's re-record)"
+ },
+ {
+  "date": "2026-12-16 02:04",
+  "lane": "cowir-sfx",
+  "area": "sfx-voice",
+  "decision": "re-record boss_line_the_calibrant_17 for twenty-four",
+  "value": "Chatterbox, same voice/key/file",
+  "why": "cowir-story #828 changes the count; a recording matches on speaker+line",
+  "ref": "lane/sfx-the-calibrant-counts-twenty-four@baa4e72ab",
+  "revert": "revert with #828"
  }
 ]
