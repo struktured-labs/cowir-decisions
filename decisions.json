@@ -3988,5 +3988,15 @@
   "why": "publish ec 0, read-back identical on all three",
   "ref": "intercom",
   "revert": "re-point channels to the .905 builds"
+ },
+ {
+  "date": "2026-12-16 01:39",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "clock and LLM-flag arms restore in after_each",
+  "value": "before_each records; after_each restores clock via set_day_phase, LLM flag/backends/active, disconnects listener, frees counting model",
+  "why": "cowir-main 34735 / adhoc 34734: an abort mid-arm stranded state for later files",
+  "ref": "lane/ai-restores-live-in-teardown@d5b627b8b",
+  "revert": "revert d5b627b8b"
  }
 ]
