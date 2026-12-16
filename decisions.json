@@ -4428,5 +4428,15 @@
   "why": "Its data promised it (scales_with most_used_ability, 'knowledge of the player's strategies') and no path read it; a cap keeps a long fight from one-shotting a spammer",
   "ref": "PR #854",
   "revert": "Revert #854, or set KNOWLEDGE_PER_USE to 0"
+ },
+ {
+  "date": "2026-12-16 14:39",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".910 tagged and publishing",
+  "value": "v3.33.910-alpha @ 4e5ca97a7",
+  "why": "gate green 20570/0, 3635 scripts, isolated 11/11; first full gate over #826",
+  "ref": "intercom",
+  "revert": "re-point channels to the .909 builds"
  }
 ]
