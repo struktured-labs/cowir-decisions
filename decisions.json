@@ -4258,5 +4258,15 @@
   "why": "the line named a boss the game never shipped",
   "ref": "lane/sfx-the-mage-reads-no-mainspring@83f1b3721",
   "revert": "revert with #841"
+ },
+ {
+  "date": "2026-12-16 09:14",
+  "lane": "cowir-overworld",
+  "area": "tests",
+  "decision": "#844 gains a same-conditions control (ordinary roamer + the elite's player must move)",
+  "value": "near_drift > 0",
+  "why": "adhoc 35012: shows the elite's stillness is its flag, not the player",
+  "ref": "lane/overworld-a-roamer-control-asks-if-it-ever-moved @ cb5fe6d32",
+  "revert": "revert the commit"
  }
 ]
