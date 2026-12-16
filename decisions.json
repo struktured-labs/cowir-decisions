@@ -4058,5 +4058,15 @@
   "why": "painted Fire cave entered Ironhaven, painted Sandrift entered Lightning cave (real press, main)",
   "ref": "ee7a9f5ea",
   "revert": "set painted_landmark_offset to null in _add_area_transition"
+ },
+ {
+  "date": "2026-12-16 02:19",
+  "lane": "cowir-sfx",
+  "area": "sfx-voice",
+  "decision": "record The Grand Schedule's 11 W3 scene lines",
+  "value": "Chatterbox, existing voice, keys _06.._16",
+  "why": "first W3 boss by --boss-scenes next within a 5 MB reserve",
+  "ref": "lane/sfx-the-grand-schedule-speaks@9ef46b96b",
+  "revert": "revert the commit"
  }
 ]
