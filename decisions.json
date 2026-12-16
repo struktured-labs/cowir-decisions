@@ -4048,5 +4048,15 @@
   "why": "W5 counts what the Calibrant built (20)",
   "ref": "lane/sfx-the-calibrant-counts-twenty-four@8f50a5113",
   "revert": "revert with #828"
+ },
+ {
+  "date": "2026-12-16 02:14",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "Stacked W1 doors rank by the drawn point to the gate-painting segment",
+  "value": "W1 only; W2-W6 keep node distance",
+  "why": "painted Fire cave entered Ironhaven, painted Sandrift entered Lightning cave (real press, main)",
+  "ref": "ee7a9f5ea",
+  "revert": "set painted_landmark_offset to null in _add_area_transition"
  }
 ]
