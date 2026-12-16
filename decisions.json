@@ -4518,5 +4518,15 @@
   "why": "last silent W3 boss, 0.98 MB within a 5 MB reserve",
   "ref": "lane/sfx-the-requisition-speaks-its-scenes@da9ac9c84",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 16:55",
+  "lane": "cowir-sfx",
+  "area": "sfx-voice",
+  "decision": "re-take arbiter_steampunk_13 with --say in normal case",
+  "value": "all-caps MEASURING garbled on every seed; normal case heard exactly, 1.000",
+  "why": "listening-list take misspoken, not misheard; 6 others HELD as Whisper limits",
+  "ref": "lane/sfx-the-tolerance-limit-says-measuring@a9e6bb253",
+  "revert": "revert the commit"
  }
 ]
