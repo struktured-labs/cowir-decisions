@@ -4168,5 +4168,15 @@
   "why": "third W3 boss within a 5 MB reserve",
   "ref": "lane/sfx-the-standing-order-speaks@3d74e6551",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 06:38",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "Removed the stray Whispering Cave pixel (6,40) on the W1 map; Merchant now says the cave is West",
+  "value": "overworld_w1.png (6,40) C -> path; merchant hint Northwest -> West",
+  "why": "A door-less painted cave on the north path; the merchant's direction was only right against the stray",
+  "ref": "lane/overworld-a-w1-place-is-painted-once @ 4b75ad553",
+  "revert": "revert 4b75ad553"
  }
 ]
