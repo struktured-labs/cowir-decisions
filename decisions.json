@@ -4488,5 +4488,15 @@
   "why": "struktured played .910: dash-slash Fire is less flashy than the old look. New bar: a VFX replaces an existing look only after beating it side by side",
   "ref": "lane/battle-fire-keeps-its-own-look",
   "revert": "Set fire's vfx.sequence back to proto_dash_slash"
+ },
+ {
+  "date": "2026-12-16 16:05",
+  "lane": "cowir-story",
+  "area": "content",
+  "decision": "The Orrery chain's finale is offered",
+  "value": "world6_last_appointment unheld; madame_orrery_w6 placed in Vertex behind the five-marks flag, a seat examine point emits step 2",
+  "why": "the chain's payoff scene was unreachable for every player; the quest's own notes specified the presence, its gate and a sit-and-listen step 2; W5's Orrery was wired the same way in 5dfcd23b6",
+  "ref": "lane/story-the-last-appointment-is-kept @ 7a16673b1 (#857)",
+  "revert": "restore wiring_pending: true and remove _place_orrery's call"
  }
 ]
