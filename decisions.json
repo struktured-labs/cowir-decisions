@@ -3918,5 +3918,15 @@
   "why": "next could hand back a boss that does not fit the web pck (adhoc 34654)",
   "ref": "lane/sfx-the-next-boss-records-itself@417dff1e0",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 23:04",
+  "lane": "cowir-controller",
+  "area": "ui",
+  "decision": "Recipe reveal hint re-derives in place on pad/binding change",
+  "value": "c921549b8",
+  "why": "It waits on a press indefinitely; in place keeps its box and fade",
+  "ref": "lane/controller-the-recipe-hint-follows-the-pad",
+  "revert": "revert c921549b8"
  }
 ]
