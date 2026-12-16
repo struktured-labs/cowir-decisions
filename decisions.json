@@ -4478,5 +4478,15 @@
   "why": "battle owns BattleScene's backdrop; sprites idle since 12-14; budget ~6 MB web after .911",
   "ref": "intercom 35256",
   "revert": "re-route to cowir-sprites"
+ },
+ {
+  "date": "2026-12-16 15:37",
+  "lane": "cowir-battle",
+  "area": "vfx",
+  "decision": "Fire returns to fire_battle; the dash-slash is unwired",
+  "value": "Fire (Ignis) vfx.sequence = fire_battle; proto_dash_slash kept in data, unwired",
+  "why": "struktured played .910: dash-slash Fire is less flashy than the old look. New bar: a VFX replaces an existing look only after beating it side by side",
+  "ref": "lane/battle-fire-keeps-its-own-look",
+  "revert": "Set fire's vfx.sequence back to proto_dash_slash"
  }
 ]
