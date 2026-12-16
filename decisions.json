@@ -3838,5 +3838,15 @@
   "why": "Failing 1 test_the_night_surface_is_clean_for_the_next_file, first ever; no .905 tip touches clock or ambience; a red gate never ships",
   "ref": "intercom; tmp/gate905_red",
   "revert": "n/a"
+ },
+ {
+  "date": "2026-12-15 20:31",
+  "lane": "cowir-sfx",
+  "area": "sfx-tests",
+  "decision": "night guard judges only while the clock is not at night",
+  "value": "test_the_night_surface_is_clean_for_the_next_file",
+  "why": "the suite runs the day clock on real time; an honest night reproduced the .905 red exactly, no fixture leak reproduced",
+  "ref": "lane/sfx-the-night-guard-asks-the-clock@c9e6a773e",
+  "revert": "revert the commit"
  }
 ]
