@@ -4438,5 +4438,15 @@
   "why": "gate green 20570/0, 3635 scripts, isolated 11/11; first full gate over #826",
   "ref": "intercom",
   "revert": "re-point channels to the .909 builds"
+ },
+ {
+  "date": "2026-12-16 15:13",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".910 LIVE",
+  "value": "web #2741282 linux #2741054 windows #2741136 @ 4e5ca97a7",
+  "why": "publish ec 0, read-back identical on all three",
+  "ref": "intercom",
+  "revert": "re-point channels to the .909 builds"
  }
 ]
