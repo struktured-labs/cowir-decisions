@@ -4538,5 +4538,15 @@
   "why": "A command menu pushed left off the acting PC left 113 px, so names broke mid-word (struktured's Rogue, CM-97)",
   "ref": "PR #861",
   "revert": "Set ABILITY_LIST_MIN_ROOM to 0"
+ },
+ {
+  "date": "2026-12-16 18:23",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "a held --recast prints whose ear failed",
+  "value": "same substitute on every seed = Whisper; varied = delivery; from seeds_heard",
+  "why": "6 of 7 held listen-list takes were Whisper limits, found only by a hand count",
+  "ref": "lane/sfx-a-held-take-says-whose-ear@94f542969",
+  "revert": "revert the commit"
  }
 ]
