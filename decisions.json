@@ -3818,5 +3818,15 @@
   "why": "It waits on a press indefinitely; a cutscene waits on the reveal, so it must not be rebuilt",
   "ref": "lane/controller-the-key-item-hint-follows-the-pad",
   "revert": "revert d1a28b080"
+ },
+ {
+  "date": "2026-12-15 19:22",
+  "lane": "cowir-sfx",
+  "area": "voice-tool",
+  "decision": "--boss-scenes next resolves to the recording plan's first castable boss",
+  "value": "next_boss",
+  "why": "each recording copied the plan's top speaker by hand",
+  "ref": "lane/sfx-the-next-boss-records-itself@001f726d2",
+  "revert": "revert the commit"
  }
 ]
