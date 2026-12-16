@@ -4528,5 +4528,15 @@
   "why": "listening-list take misspoken, not misheard; 6 others HELD as Whisper limits",
   "ref": "lane/sfx-the-tolerance-limit-says-measuring@a9e6bb253",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 17:26",
+  "lane": "cowir-battle",
+  "area": "ui",
+  "decision": "The Ability list covers the enemy panel when the gap beside it is too narrow",
+  "value": "ABILITY_LIST_MIN_ROOM = 260 px; below it the list rests over the enemy panel (as at 200% Text Size)",
+  "why": "A command menu pushed left off the acting PC left 113 px, so names broke mid-word (struktured's Rogue, CM-97)",
+  "ref": "PR #861",
+  "revert": "Set ABILITY_LIST_MIN_ROOM to 0"
  }
 ]
