@@ -3948,5 +3948,15 @@
   "why": "his .886 presses on the painted HARMONIA sign did nothing; render shows terrain drawn 140.6 px south of the gate",
   "ref": "8bf012749",
   "revert": "drop _reach_the_painted_landmark call"
+ },
+ {
+  "date": "2026-12-16 00:03",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "flag-off party line arm asserts behaviour",
+  "value": "counting model up, flag off: 0 asks, one scripted fighter victory line",
+  "why": "the arm ended in assert_true(true) and could never fail; its name described pre-tick-120 silence",
+  "ref": "lane/ai-a-flag-off-party-line-is-scripted@1772cb3c7",
+  "revert": "revert 1772cb3c7"
  }
 ]
