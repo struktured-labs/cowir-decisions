@@ -4388,5 +4388,15 @@
   "why": "silent fragment lines within a 5 MB reserve",
   "ref": "lane/sfx-the-standing-order-keeps-its-fragment@f5b0ca3dc",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 12:55",
+  "lane": "cowir-sfx",
+  "area": "sfx-voice",
+  "decision": "record The Tolerance Limit's 5 W3 fragment lines",
+  "value": "Chatterbox, existing voice, masterite_arbiter_steampunk_19.._23",
+  "why": "silent fragment lines within a 5 MB reserve",
+  "ref": "lane/sfx-the-tolerance-limit-keeps-its-fragment@5cea14149",
+  "revert": "revert the commit"
  }
 ]
