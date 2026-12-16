@@ -4148,5 +4148,15 @@
   "why": "publish ec 0, read-back identical on all three; pck +392448 B",
   "ref": "intercom",
   "revert": "re-point channels to the .906 builds"
+ },
+ {
+  "date": "2026-12-16 05:58",
+  "lane": "cowir-sfx",
+  "area": "sfx-voice",
+  "decision": "record The Tolerance Limit's 13 W3 scene lines",
+  "value": "Chatterbox, existing voice, keys _06.._18",
+  "why": "second W3 boss by --boss-scenes next within a 5 MB reserve",
+  "ref": "lane/sfx-the-tolerance-limit-speaks@83962277a",
+  "revert": "revert the commit"
  }
 ]
