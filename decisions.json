@@ -4068,5 +4068,15 @@
   "why": "first W3 boss by --boss-scenes next within a 5 MB reserve",
   "ref": "lane/sfx-the-grand-schedule-speaks@9ef46b96b",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 02:29",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "key the take cache by words, voice and delivery",
+  "value": "take_cache_name",
+  "why": "a recast reused the old wording's take (#829)",
+  "ref": "lane/sfx-a-cached-take-is-keyed-by-its-words@2f5389b3c",
+  "revert": "revert the commit"
  }
 ]
