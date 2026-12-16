@@ -4408,5 +4408,15 @@
   "why": "rewording a voiced line silently orphans its take until a post-fold audit",
   "ref": "lane/sfx-a-story-branch-can-ask-what-it-silences@d4d8a83b6",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 13:52",
+  "lane": "cowir-cutscenes",
+  "area": "cutscenes",
+  "decision": "industrial fragment reveals declare world 4",
+  "value": "world 4, cutscene_w4_foreman_confession, per-room W4 stills",
+  "why": "gated on W4 industrial bosses but declared W3, played steampunk still + W3 bed; own-world test keyed to file prefix",
+  "ref": "#853 lane/cutscenes-the-industrial-fragments-play-in-world-four",
+  "revert": "revert the 4 json + test"
  }
 ]
