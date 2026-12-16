@@ -4248,5 +4248,15 @@
   "why": "The final-position check falsely red 16 of 5000 runs (RNG walk back onto the origin)",
   "ref": "lane/overworld-a-roamer-control-asks-if-it-ever-moved @ bf0883f46",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 09:07",
+  "lane": "cowir-sfx",
+  "area": "sfx-voice",
+  "decision": "re-take hero_line_mage_0236 as story's no-Mainspring pair",
+  "value": "Chatterbox p254, --reword",
+  "why": "the line named a boss the game never shipped",
+  "ref": "lane/sfx-the-mage-reads-no-mainspring@83f1b3721",
+  "revert": "revert with #841"
  }
 ]
