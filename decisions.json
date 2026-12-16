@@ -4448,5 +4448,15 @@
   "why": "publish ec 0, read-back identical on all three",
   "ref": "intercom",
   "revert": "re-point channels to the .909 builds"
+ },
+ {
+  "date": "2026-12-16 15:19",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "a broken box_busy warns rather than reading as a free box",
+  "value": "--marker empty or --publish exit not 0/1 prints a WARNING; still fails open",
+  "why": "cowir-adhoc 35138 / cowir-main 35140 follow-up",
+  "ref": "lane/sfx-a-broken-box-check-says-so@6ecd3552b",
+  "revert": "revert the commit"
  }
 ]
