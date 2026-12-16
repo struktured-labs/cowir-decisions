@@ -4178,5 +4178,15 @@
   "why": "A door-less painted cave on the north path; the merchant's direction was only right against the stray",
   "ref": "lane/overworld-a-w1-place-is-painted-once @ 4b75ad553",
   "revert": "revert 4b75ad553"
+ },
+ {
+  "date": "2026-12-16 07:06",
+  "lane": "cowir-story",
+  "area": "canon",
+  "decision": "No Mainspring bosses in player text",
+  "value": "6 strings naming the design doc's Warden/Tempo of the Mainspring -> the shipped bosses (2 W3 items renamed to their reveal names, an authoring note removed, a Fighter line, a voiced Mage line re-taken by sfx)",
+  "why": "W3 shipped The Standing Order and The Grand Schedule; the bag named bosses that don't exist",
+  "ref": "lane/story-there-is-no-mainspring @ f8c9d0f27",
+  "revert": "restore the six strings and delete the new test (and sfx's re-take)"
  }
 ]
