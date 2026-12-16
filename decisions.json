@@ -4228,5 +4228,15 @@
   "why": "publish ec 0, read-back identical on all three; pck +1357888 B, 7899104 B to limit",
   "ref": "intercom",
   "revert": "re-point channels to the .907 builds"
+ },
+ {
+  "date": "2026-12-16 08:58",
+  "lane": "cowir-story",
+  "area": "canon",
+  "decision": "Ironhaven is W1 only",
+  "value": "the two W4 fragment items drop 'Ironhaven'; the 3 W4 industrial fragment scenes' top-level description/location ids still say it but are not shown to players (left)",
+  "why": "Ironhaven is a W1 village; the industrial world's places are Rivet Row and the Assembly Core (main 35001)",
+  "ref": "#841 @ a28198242",
+  "revert": "restore the two item descriptions"
  }
 ]
