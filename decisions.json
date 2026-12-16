@@ -4548,5 +4548,15 @@
   "why": "6 of 7 held listen-list takes were Whisper limits, found only by a hand count",
   "ref": "lane/sfx-a-held-take-says-whose-ear@94f542969",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 18:58",
+  "lane": "cowir-story",
+  "area": "content",
+  "decision": "The Research Pass makes no promise",
+  "value": "bag description and the Guild Scholar's line lose 'one free translation'; #849's guard gains a bag-description arm",
+  "why": "no translation service exists and nothing reads research_pass; the text tells the truth until someone builds one",
+  "ref": "lane/story-the-research-pass-promises-nothing",
+  "revert": "restore the two sentences and drop the new arm"
  }
 ]
