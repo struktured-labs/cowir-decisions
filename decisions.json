@@ -4198,5 +4198,15 @@
   "why": "a changed line could only be re-taken by hand-editing the manifest",
   "ref": "lane/sfx-a-reworded-line-keeps-its-key@9eef12dc8",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 08:06",
+  "lane": "cowir-battle",
+  "area": "balance",
+  "decision": "support effect_chance is its landing chance",
+  "value": "lullaby 0.6, bark 0.4, peace_sign 0.4, puppy_eyes 0.5 (were 1.0)",
+  "why": "the descriptions promise the authored odds and the tooltip shows them; no ability authors both keys",
+  "ref": "lane/battle-a-lullaby-lands-sixty-percent b8825999c",
+  "revert": "revert the fallback in _execute_support_ability and _support_chance"
  }
 ]
