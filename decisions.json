@@ -4208,5 +4208,15 @@
   "why": "the descriptions promise the authored odds and the tooltip shows them; no ability authors both keys",
   "ref": "lane/battle-a-lullaby-lands-sixty-percent b8825999c",
   "revert": "revert the fallback in _execute_support_ability and _support_chance"
+ },
+ {
+  "date": "2026-12-16 08:12",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".908 tagged and publishing",
+  "value": "v3.33.908-alpha @ f110a9ebe",
+  "why": "gate green 20547/0, 3630 scripts, seeded isolated 11/11",
+  "ref": "intercom",
+  "revert": "re-point channels to the .907 builds"
  }
 ]
