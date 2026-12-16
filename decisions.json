@@ -4298,5 +4298,15 @@
   "why": "a recording ran into FOLD START .909 and was stopped by hand",
   "ref": "lane/sfx-the-recorder-waits-for-the-fold@f0a647829",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 10:53",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "fold all ready work for his return (grokbot 35081)",
+  "value": ".909 gating; .910 takes every lane tip green after END .909; proto/ai-vfx-skillset held",
+  "why": "relayed ruling: everything testable when he gets home",
+  "ref": "intercom 35081/35082",
+  "revert": "n/a"
  }
 ]
