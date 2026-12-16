@@ -3938,5 +3938,15 @@
   "why": "bare day_phase write leaves listeners on the old band; GameState.gd:645 rule; night guard cannot see band",
   "ref": "lane/cutscenes-the-inn-test-restores-the-night-through-the-signal",
   "revert": "revert the 2 files"
+ },
+ {
+  "date": "2026-12-15 23:25",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "W1 door boxes stretch south over the painted landmark",
+  "value": "140.6+32 px, Mode 7 only",
+  "why": "his .886 presses on the painted HARMONIA sign did nothing; render shows terrain drawn 140.6 px south of the gate",
+  "ref": "8bf012749",
+  "revert": "drop _reach_the_painted_landmark call"
  }
 ]
