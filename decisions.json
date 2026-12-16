@@ -4378,5 +4378,15 @@
   "why": "Carmelo approved it (grokbot 35085); main tree == battle's tested tip 407c47e24; store still .909, nothing shipped ungated",
   "ref": "intercom 35150/35152",
   "revert": "git revert -m 1 eda83b510 on a fold branch"
+ },
+ {
+  "date": "2026-12-16 12:54",
+  "lane": "cowir-sfx",
+  "area": "sfx-voice",
+  "decision": "record The Standing Order's 5 W3 fragment lines",
+  "value": "Chatterbox, existing voice, masterite_warden_steampunk_20.._24",
+  "why": "silent fragment lines within a 5 MB reserve",
+  "ref": "lane/sfx-the-standing-order-keeps-its-fragment@f5b0ca3dc",
+  "revert": "revert the commit"
  }
 ]
