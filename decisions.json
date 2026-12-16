@@ -4108,5 +4108,15 @@
   "why": "text promises 'drains life'; every magic drain is wired; buffs shadow_knight/bone_warden/dark_knight/castle_warden",
   "ref": "lane/battle-dark-slash-drains-life",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 04:19",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "wordless takes listed apart from BELOW BAR",
+  "value": "wordless()/wordless_lines()",
+  "why": "a '...' line scores 0.00 forever and inflates the below-bar count",
+  "ref": "lane/sfx-a-wordless-take-is-not-below-the-bar@7c2ecc6e1",
+  "revert": "revert the commit"
  }
 ]
