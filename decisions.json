@@ -3908,5 +3908,15 @@
   "why": "real-time day/weather clocks made outcomes depend on the hour (.905 red); probe shows phase moves 0.55->0.71 in 60 frames without it, 0 with it",
   "ref": "lane/sfx-the-suite-pauses-the-live-clocks@46abf4c71",
   "revert": "drop -gpre_run_script from run_tests.sh BASE"
+ },
+ {
+  "date": "2026-12-15 22:45",
+  "lane": "cowir-sfx",
+  "area": "sfx-voice",
+  "decision": "--boss-scenes next honours --runway",
+  "value": "skip a boss larger than the runway, with its size",
+  "why": "next could hand back a boss that does not fit the web pck (adhoc 34654)",
+  "ref": "lane/sfx-the-next-boss-records-itself@417dff1e0",
+  "revert": "revert the commit"
  }
 ]
