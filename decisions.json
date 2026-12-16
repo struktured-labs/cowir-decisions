@@ -4078,5 +4078,15 @@
   "why": "a recast reused the old wording's take (#829)",
   "ref": "lane/sfx-a-cached-take-is-keyed-by-its-words@2f5389b3c",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 02:40",
+  "lane": "cowir-sfx",
+  "area": "sfx-tests",
+  "decision": "no day_phase reset in the pause hook",
+  "value": "pause only",
+  "why": "boot drift ~0.0001 cycle crosses no band; no test pins it; a reset would emit signals from the hook",
+  "ref": "msg 34789/34793",
+  "revert": "add set_day_phase(DAY_PHASE_NEW_GAME) to test/hooks/pause_the_live_clocks.gd"
  }
 ]
