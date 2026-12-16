@@ -3828,5 +3828,15 @@
   "why": "each recording copied the plan's top speaker by hand",
   "ref": "lane/sfx-the-next-boss-records-itself@001f726d2",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 20:06",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".905 gate RED, not shipped",
+  "value": "hold .905; sfx bisects the night-ambience leak; re-gate with the fix",
+  "why": "Failing 1 test_the_night_surface_is_clean_for_the_next_file, first ever; no .905 tip touches clock or ambience; a red gate never ships",
+  "ref": "intercom; tmp/gate905_red",
+  "revert": "n/a"
  }
 ]
