@@ -3958,5 +3958,15 @@
   "why": "the arm ended in assert_true(true) and could never fail; its name described pre-tick-120 silence",
   "ref": "lane/ai-a-flag-off-party-line-is-scripted@1772cb3c7",
   "revert": "revert 1772cb3c7"
+ },
+ {
+  "date": "2026-12-16 00:40",
+  "lane": "cowir-adhoc",
+  "area": "audit-tools",
+  "decision": "audit_tag.sh AUDIT_SYN: tag tree vs the synthetic fold",
+  "value": "finding if anything beyond src/meta/Version.gd differs",
+  "why": "the tag-vs-syn_chain diff was a hand step every release; a hand fix or stale tip reaching the tag without a READY audit is now a VERDICT FINDING",
+  "ref": "tools/audit_tag.sh selftest 17/17; .903-.905 0 beyond; .905 vs .904 fold 11",
+  "revert": "unset AUDIT_SYN (opt-in) or restore tmp/audit/audit_tag.pre_syn.sh"
  }
 ]
