@@ -4018,5 +4018,15 @@
   "why": "cowir-story #828 changes the count; a recording matches on speaker+line",
   "ref": "lane/sfx-the-calibrant-counts-twenty-four@baa4e72ab",
   "revert": "revert with #828"
+ },
+ {
+  "date": "2026-12-16 02:06",
+  "lane": "cowir-story",
+  "area": "canon",
+  "decision": "Masterite counts per scene: 20 before W6, 24 for the six-world summary",
+  "value": "world5_chapter4 + world6_chapter2 x2 -> 'twenty'; world6_chapter3 -> 'twenty-four' (supersedes the all-24 entry)",
+  "why": "W3 shipped four masterites; W5ch4 counts what was built in five worlds; W6 ch1-3 play before W6's four can be met (adhoc 34745, main 34749)",
+  "ref": "lane/story-twenty-four-masterites @ 5c752a55f",
+  "revert": "restore 'twenty-two' in the three cutscene files and delete the new test (and sfx's re-record)"
  }
 ]
