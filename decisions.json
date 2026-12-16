@@ -4468,5 +4468,15 @@
   "why": "adhoc 35247: a stale base passes the floors and gives a false 0",
   "ref": "lane/sfx-a-stale-base-says-it-is-behind@f2e752077",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 15:37",
+  "lane": "cowir-main",
+  "area": "routing",
+  "decision": "battle backgrounds redo + subtle animation (grokbot 35256)",
+  "value": "owner cowir-battle; W1 field/forest/cave first, each batch through the fold gate",
+  "why": "battle owns BattleScene's backdrop; sprites idle since 12-14; budget ~6 MB web after .911",
+  "ref": "intercom 35256",
+  "revert": "re-route to cowir-sprites"
  }
 ]
