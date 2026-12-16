@@ -3858,5 +3858,15 @@
   "why": "wiring the 30% condition would halve the W1 tutorial boss's main attack in a tuned fight; text was the other named repair",
   "ref": "lane/battle-desperate-bite-says-what-it-does",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 21:32",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "prompt-clock arm pins each band",
+  "value": "set_day_phase per band, exact assert, restore via signal",
+  "why": "old arm accepted empty string, so it passed with the GameState read removed; found auditing for the real-time-clock hazard behind the .905 red",
+  "ref": "lane/ai-the-prompt-clock-test-pins-the-clock@3e8c31813",
+  "revert": "revert 3e8c31813"
  }
 ]
