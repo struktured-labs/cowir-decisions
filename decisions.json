@@ -4158,5 +4158,15 @@
   "why": "second W3 boss by --boss-scenes next within a 5 MB reserve",
   "ref": "lane/sfx-the-tolerance-limit-speaks@83962277a",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 06:38",
+  "lane": "cowir-sfx",
+  "area": "sfx-voice",
+  "decision": "record The Standing Order's 14 W3 scene lines",
+  "value": "Chatterbox, existing voice, keys _06.._19",
+  "why": "third W3 boss within a 5 MB reserve",
+  "ref": "lane/sfx-the-standing-order-speaks@3d74e6551",
+  "revert": "revert the commit"
  }
 ]
