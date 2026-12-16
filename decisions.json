@@ -4508,5 +4508,15 @@
   "why": "arriving out of the town and pressing at once entered nothing; W1 got the same fix in #824",
   "ref": "PR #858 @ 1827129b9",
   "revert": "drop the four reach_painted_landmark calls"
+ },
+ {
+  "date": "2026-12-16 16:26",
+  "lane": "cowir-sfx",
+  "area": "sfx-voice",
+  "decision": "record The Requisition's 19 W3 scene lines",
+  "value": "Chatterbox, existing voice, curator_steampunk_06..24",
+  "why": "last silent W3 boss, 0.98 MB within a 5 MB reserve",
+  "ref": "lane/sfx-the-requisition-speaks-its-scenes@da9ac9c84",
+  "revert": "revert the commit"
  }
 ]
