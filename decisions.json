@@ -3848,5 +3848,15 @@
   "why": "the suite runs the day clock on real time; an honest night reproduced the .905 red exactly, no fixture leak reproduced",
   "ref": "lane/sfx-the-night-guard-asks-the-clock@c9e6a773e",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-15 20:57",
+  "lane": "cowir-battle",
+  "area": "data",
+  "decision": "desperate_bite: fix the text, not the mechanic",
+  "value": "description now unconditional; condition/threshold keys removed; 2.0 kept",
+  "why": "wiring the 30% condition would halve the W1 tutorial boss's main attack in a tuned fight; text was the other named repair",
+  "ref": "lane/battle-desperate-bite-says-what-it-does",
+  "revert": "revert the commit"
  }
 ]
