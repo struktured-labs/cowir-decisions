@@ -4098,5 +4098,15 @@
   "why": "An immediate press on arrival entered Sandrift (from Lightning, under #831) and Castle Harmonia (from Whispering Cave, on main); every W1 arrival now re-enters its own door, test-enforced",
   "ref": "PR #831 @ b46e26748",
   "revert": "revert b46e26748"
+ },
+ {
+  "date": "2026-12-16 03:49",
+  "lane": "cowir-battle",
+  "area": "balance",
+  "decision": "dark_slash: wire the physical drain",
+  "value": "drain_percentage 30 read on the physical path in both engines",
+  "why": "text promises 'drains life'; every magic drain is wired; buffs shadow_knight/bone_warden/dark_knight/castle_warden",
+  "ref": "lane/battle-dark-slash-drains-life",
+  "revert": "revert the commit"
  }
 ]
