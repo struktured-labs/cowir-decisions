@@ -4308,5 +4308,15 @@
   "why": "relayed ruling: everything testable when he gets home",
   "ref": "intercom 35081/35082",
   "revert": "n/a"
+ },
+ {
+  "date": "2026-12-16 10:55",
+  "lane": "cowir-battle",
+  "area": "vfx",
+  "decision": "Fire (Ignis) plays the layered dash-slash prototype",
+  "value": "fire vfx.sequence = proto_dash_slash; Fira and higher tiers unchanged",
+  "why": "struktured via grokbot 35080/35084: playable today; basic Fire only; damage, element, MP unchanged",
+  "ref": "proto/ai-vfx-skillset 1f42b83a3",
+  "revert": "set fire vfx.sequence back to fire_battle"
  }
 ]
