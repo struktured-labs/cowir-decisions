@@ -4718,5 +4718,15 @@
   "why": "no dungeon entrance was drawn; players found it only via a sign and the in-trigger prompt",
   "ref": "PR #872 @ bd60fbdf2",
   "revert": "remove the 4 VillageMarker.dungeon/reach lines"
+ },
+ {
+  "date": "2026-12-17 00:38",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "audit: EXTRA_PRON for words CMU lacks (wyrm, wains)",
+  "value": "CMU always wins; only undoubted readings",
+  "why": "Pyrroth's wyrm->worm sat on the re-record list as unknown",
+  "ref": "lane/sfx-a-wyrm-is-a-worm@9879f3152",
+  "revert": "revert the commit"
  }
 ]
