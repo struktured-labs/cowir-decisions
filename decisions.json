@@ -5088,5 +5088,15 @@
   "why": "a wrong --repo or partial data/ would delete ~2,000 recordings (adhoc via main 35872)",
   "ref": "lane/sfx-the-list-names-who-it-does-not-voice@c620215f3",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-17 14:06",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "a run-on take never wins on spelling; Mage bark re-taken",
+  "value": "clean ending ranks before score in pick and keep",
+  "why": "shipped DAH take won 0.913 vs 14 clean seeds at 0.905",
+  "ref": "lane/sfx-three-barks-retaken@a659745c1",
+  "revert": "revert the commit"
  }
 ]
