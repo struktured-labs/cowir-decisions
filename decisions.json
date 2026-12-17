@@ -5018,5 +5018,15 @@
   "why": "the row said W1 bosses but the Cave Rat King is excluded on purpose",
   "ref": "lane/ai-boss-strategy-names-its-bosses@3562715f0",
   "revert": "revert 3562715f0"
+ },
+ {
+  "date": "2026-12-17 12:28",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "voice_pr_check: a removed manifest key is not a reorder",
+  "value": "compare survivors' order only",
+  "why": "the sfx chapter3 re-voice (ee1e16629) drops 7 keys; the old check compared B's survivors to ALL of A and reported 'keys changed their relative order' though survivor order is identical",
+  "ref": "selftest 10/10 with a new removal-only arm; restoring the old comparison reds it by name",
+  "revert": "compare [k for k in sb if k in a] to sa again"
  }
 ]
