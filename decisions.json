@@ -5078,5 +5078,15 @@
   "why": "the P tile sat inside the portal back to W2; one press bounced him back",
   "ref": "PR #894 @ 4d908f16e",
   "revert": "remove the 3 lines after W1's WorldPortal"
+ },
+ {
+  "date": "2026-12-17 13:31",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "--drop-unreached --apply refuses a mass delete",
+  "value": "empty authored set: refuse; >25 drops: refuse unless --drop-anyway",
+  "why": "a wrong --repo or partial data/ would delete ~2,000 recordings (adhoc via main 35872)",
+  "ref": "lane/sfx-the-list-names-who-it-does-not-voice@c620215f3",
+  "revert": "revert the commit"
  }
 ]
