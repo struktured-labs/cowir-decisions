@@ -4598,5 +4598,15 @@
   "why": "a 2-substitute split was misread as delivery",
   "ref": "lane/sfx-a-held-take-says-whose-ear@1f664bb69",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 21:10",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "held-take verdict needs >= 3 seeds; else 'too few seeds'",
+  "value": "a majority of 1 or 2 is meaningless",
+  "why": "adhoc 35436 / main 35437",
+  "ref": "lane/sfx-a-verdict-needs-three-seeds@be206f0bb",
+  "revert": "revert the commit"
  }
 ]
