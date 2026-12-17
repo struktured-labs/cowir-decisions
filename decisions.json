@@ -5008,5 +5008,15 @@
   "why": "publish ec 0, read-back identical on all three",
   "ref": "intercom",
   "revert": "re-point channels to the .915 builds"
+ },
+ {
+  "date": "2026-12-17 12:26",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "the Boss Strategy setting names the bosses it covers",
+  "value": "BOSS_STRATEGY_DESCRIPTION names Mordaine and the four W1 dragons; test reads BattleManager's allowlist",
+  "why": "the row said W1 bosses but the Cave Rat King is excluded on purpose",
+  "ref": "lane/ai-boss-strategy-names-its-bosses@3562715f0",
+  "revert": "revert 3562715f0"
  }
 ]
