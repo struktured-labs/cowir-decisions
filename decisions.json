@@ -4928,5 +4928,15 @@
   "why": "publish ec 0, read-back identical on all three",
   "ref": "intercom",
   "revert": "re-point channels to the .914 builds"
+ },
+ {
+  "date": "2026-12-17 09:36",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "the Auto-Rebalance setting names every trigger it runs on",
+  "value": "REBALANCE_DESCRIPTION const names wipes, boss wins, level-ups and new areas; test derives fired triggers from GameLoop",
+  "why": "the row said wipes / boss wins only, but level_up and area_entered also fire (his 12-12 log had only those)",
+  "ref": "lane/ai-rebalance-says-when-it-runs@118ffd6d2",
+  "revert": "revert 118ffd6d2"
  }
 ]
