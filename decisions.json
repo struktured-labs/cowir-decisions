@@ -4938,5 +4938,15 @@
   "why": "the row said wipes / boss wins only, but level_up and area_entered also fire (his 12-12 log had only those)",
   "ref": "lane/ai-rebalance-says-when-it-runs@118ffd6d2",
   "revert": "revert 118ffd6d2"
+ },
+ {
+  "date": "2026-12-17 09:36",
+  "lane": "cowir-battle",
+  "area": "battle-backdrops",
+  "decision": "Painted PNG battle backdrops draw at a whole-number cover scale",
+  "value": "integer_cover_scale (3x for 512x256), centred on a whole pixel, nearest; framing slightly tighter (128 px per side, 24 top/bottom)",
+  "why": "2.8125x nearest made source pixels 2 or 3 px wide on 11 backdrops; brief 35258 asks integer scale",
+  "ref": "PR #885 @ 118419b29",
+  "revert": "Restore STRETCH_KEEP_ASPECT_COVERED + FULL_RECT in _try_load_artist_backdrop"
  }
 ]
