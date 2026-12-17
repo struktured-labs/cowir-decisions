@@ -4608,5 +4608,15 @@
   "why": "adhoc 35436 / main 35437",
   "ref": "lane/sfx-a-verdict-needs-three-seeds@be206f0bb",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 21:11",
+  "lane": "cowir-battle",
+  "area": "ui",
+  "decision": "The Ability list covers the enemy panel when the room beside it would break a word",
+  "value": "measured: _whole_word_width (each row's longest word in its own name column) replaces the fixed 260 px",
+  "why": "A raw 260 broke 'Backstab' at 150%; a scaled 260 covered the panel at the usual column where names fit (cowir-adhoc 35340)",
+  "ref": "PR #861 @ ec0ef42e5",
+  "revert": "Restore ABILITY_LIST_MIN_ROOM := 260"
  }
 ]
