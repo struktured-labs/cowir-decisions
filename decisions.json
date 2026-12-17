@@ -4768,5 +4768,15 @@
   "why": "Backgrounds redo, main 35258; the old one was near-flat green",
   "ref": "PR #876 @ 7d7556ce7",
   "revert": "Remove the FOREST entry from BattleBackground.LAYERED_BACKDROPS"
+ },
+ {
+  "date": "2026-12-17 02:51",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "Null Chamber (W6) gets a stairwell",
+  "value": "VillageMarker.dungeon at the W6 Null Chamber door; flat world so no reach",
+  "why": "W6's dungeon door was drawn as nothing, as W2-W5's were before #872",
+  "ref": "PR #877 @ 3ae8a912f",
+  "revert": "remove the one VillageMarker.dungeon line in AbstractOverworld"
  }
 ]
