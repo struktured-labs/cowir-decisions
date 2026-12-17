@@ -5028,5 +5028,15 @@
   "why": "the sfx chapter3 re-voice (ee1e16629) drops 7 keys; the old check compared B's survivors to ALL of A and reported 'keys changed their relative order' though survivor order is identical",
   "ref": "selftest 10/10 with a new removal-only arm; restoring the old comparison reds it by name",
   "revert": "compare [k for k in sb if k in a] to sa again"
+ },
+ {
+  "date": "2026-12-17 12:54",
+  "lane": "cowir-battle",
+  "area": "battle-backdrops",
+  "decision": "Harmonia becomes a layered SNES backdrop, keyed on its five maps",
+  "value": "7 scripted layers (sky, drifting clouds, castle on hill, 3-frame smoke, timber houses, cobbled square at native y104, 3-frame banners); harmonia_village + 4 interiors only; castle_harmonia and fallbacks keep battle_village.png",
+  "why": "Backgrounds redo, main 35258; lanes decide (31714) with no steer yet on the next backdrop",
+  "ref": "PR #891 @ 9b7b3d0ae",
+  "revert": "Remove the VILLAGE row from BattleBackground.LAYERED_BY_SOURCE"
  }
 ]
