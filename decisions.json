@@ -4558,5 +4558,15 @@
   "why": "no translation service exists and nothing reads research_pass; the text tells the truth until someone builds one",
   "ref": "lane/story-the-research-pass-promises-nothing",
   "revert": "restore the two sentences and drop the new arm"
+ },
+ {
+  "date": "2026-12-16 19:01",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".911 tagged and publishing",
+  "value": "v3.33.911-alpha @ b1bf66133",
+  "why": "gate green 20581/0, 3638 scripts, isolated 11/11",
+  "ref": "intercom",
+  "revert": "re-point channels to the .910 builds"
  }
 ]
