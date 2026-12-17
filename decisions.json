@@ -4738,5 +4738,15 @@
   "why": "cleric_0050 'master rights' sat on the re-take list; 16/17 Masterites lines heard right",
   "ref": "lane/sfx-a-split-word-sounds-the-same@978393485",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-17 01:35",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".913 tagged and publishing",
+  "value": "v3.33.913-alpha @ 4d16492bd",
+  "why": "gate green 20601/0, 3644 scripts, isolated 11/11",
+  "ref": "intercom",
+  "revert": "re-point channels to the .912 builds"
  }
 ]
