@@ -4908,5 +4908,15 @@
   "why": "the keep-ElevenLabs rule was checked by hand twice today",
   "ref": "lane/sfx-an-orphan-list-names-the-elevenlabs-takes@14351946d",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-17 08:18",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".915 tagged and publishing",
+  "value": "v3.33.915-alpha @ f03ceb331",
+  "why": "gate green 20609/0, 3646 scripts, isolated 11/11",
+  "ref": "intercom",
+  "revert": "re-point channels to the .914 builds"
  }
 ]
