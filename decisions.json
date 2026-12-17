@@ -4588,5 +4588,15 @@
   "why": "arrows pointed away from the door they name; W2/W5 dungeon signs already stand 2 north",
   "ref": "PR #866 @ 3290d1b7f",
   "revert": "restore the three sign rows"
+ },
+ {
+  "date": "2026-12-16 21:09",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "held-take verdict: an ear is >= 3/4 of seeds, not unanimity",
+  "value": "respelling Voltharion's volts made it worse (15 seeds, vault); it is the accent",
+  "why": "a 2-substitute split was misread as delivery",
+  "ref": "lane/sfx-a-held-take-says-whose-ear@1f664bb69",
+  "revert": "revert the commit"
  }
 ]
