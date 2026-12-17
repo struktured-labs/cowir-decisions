@@ -5138,5 +5138,15 @@
   "why": "only a HELD recast said it; a plain render left it to my guess, which was wrong for the Cleric",
   "ref": "lane/sfx-a-held-ear-leaves-the-bar-list@d20519561",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-17 18:31",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "audit_tag accepts the fold's declared deletions",
+  "value": "AUDIT_ALLOW_DELETE lists, UNDECLARED DELETE flags the rest",
+  "why": ".917 carried 14 agreed deletions (#893) and the audit said VERDICT FINDING for an expected state; a finding that is always expected trains readers to skip it",
+  "ref": "selftest 19/19 with undeclared + declared arms; ignoring the list reds the declared arm; .917 CLEAN with the list taken from #893's own diff",
+  "revert": "drop the env var: every deletion is a finding again"
  }
 ]
