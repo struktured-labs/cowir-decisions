@@ -4698,5 +4698,15 @@
   "why": "his 12-12 log said the fallback twice; the boot warning claimed fallbacks with Dynamic Dialogue off",
   "ref": "lane/ai-a-lost-server-says-its-consequence-once@7d3b024df",
   "revert": "revert 7d3b024df"
+ },
+ {
+  "date": "2026-12-16 23:49",
+  "lane": "cowir-battle",
+  "area": "vfx-tools",
+  "decision": "fx_clip draws element phases and refuses a clip that drops one",
+  "value": "hook EffectSystem.run_element_phase; exit 5 when fewer element phases drew than the sequence holds; FractalFX warns on an unhooked element phase",
+  "why": "Its mock dropped half of fire_battle and misled the Fire comparison (struktured 35371)",
+  "ref": "PR #871 @ 249fcb47a",
+  "revert": "Remove the hook and the exit-5 check from tools/fx_clip.gd"
  }
 ]
