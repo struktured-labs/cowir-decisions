@@ -5058,5 +5058,15 @@
   "why": "story's Warden-aftermath rewrite (#892)",
   "ref": "lane/sfx-the-warden-aftermath-is-voiced@37436cee3",
   "revert": "revert both commits"
+ },
+ {
+  "date": "2026-12-17 13:26",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "voice_pr_check nets dropped clips out of the runway, and stops git pairing a drop with an add",
+  "value": "net packed = added - removed; --no-renames on the A/D diffs",
+  "why": "a re-voice (sfx #893) drops 7 clips; the tool reported gross +333,654 B and I relayed a wrong +103 KB; LFS pointers look alike, so rename detection can turn a drop+add into an R and hide both",
+  "ref": "selftest 11/11 incl a dropped-clip arm; #893 now reads net +57,271 B (deploy 56-60 KB); each mutation reds the arm",
+  "revert": "restore gross runway and plain --diff-filter"
  }
 ]
