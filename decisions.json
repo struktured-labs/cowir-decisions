@@ -5118,5 +5118,15 @@
   "why": ".917 gate launched on a 6-of-7 fold after fold.sh exit 1",
   "ref": "#897",
   "revert": "git revert 3c4217847"
+ },
+ {
+  "date": "2026-12-17 16:53",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".917 gate red on spinwatch timing selftest; re-gate same tree",
+  "value": "re-gate 9c071beaf",
+  "why": "known load flake (.860/.873/.876), outside the diff, 5/5 alone; a red gate never ships",
+  "ref": "tmp/run1_gate917.raw",
+  "revert": "n/a"
  }
 ]
