@@ -4628,5 +4628,15 @@
   "why": "cowir-main 35258: redo the battle backgrounds, W1 field first; scripted art costs nothing and can be regenerated",
   "ref": "lane/battle-backdrops-layered-w1 @ 65928826e",
   "revert": "Remove TerrainType.PLAINS from LAYERED_BACKDROPS"
+ },
+ {
+  "date": "2026-12-16 21:38",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "refused NPC memory arm is judged and an abort in it is loud",
+  "value": "refused calls before any assert; recall empty for null and a bare node; CONTROL real store keeps the line",
+  "why": "the arm ended in assert_true(true) after a passing assert, so an abort inside remember(null) scored Passing",
+  "ref": "lane/ai-a-refused-memory-is-loud@b05431f2d",
+  "revert": "revert b05431f2d"
  }
 ]
