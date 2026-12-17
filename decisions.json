@@ -4688,5 +4688,15 @@
   "why": "measured: an error inside ConversationMemory.remember aborts only remember (callee frame), so the arm continues and passes 25/25 under both guard-removal mutations, on the fix and on main alike; GUT 9.4.0 has no engine-error assert, so no reorder makes it loud",
   "ref": "lane/ai-a-refused-memory-is-loud@b05431f2d",
   "revert": "n/a"
+ },
+ {
+  "date": "2026-12-16 23:49",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "a lost LLM server says what dialogue does once and knows the toggle",
+  "value": "unavailable_reason describes the server only; boot and lost-server warnings append dialogue_consequence",
+  "why": "his 12-12 log said the fallback twice; the boot warning claimed fallbacks with Dynamic Dialogue off",
+  "ref": "lane/ai-a-lost-server-says-its-consequence-once@7d3b024df",
+  "revert": "revert 7d3b024df"
  }
 ]
