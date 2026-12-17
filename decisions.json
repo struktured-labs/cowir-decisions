@@ -4808,5 +4808,15 @@
   "why": "is_available() is false for the toggle too, so rebalance-on + dialogue-off logged no LLM backend reachable",
   "ref": "lane/ai-a-rebalance-off-blames-the-toggle@a9d781dde",
   "revert": "revert a9d781dde"
+ },
+ {
+  "date": "2026-12-17 04:33",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".914 tagged and publishing",
+  "value": "v3.33.914-alpha @ 3f99f50f5",
+  "why": "gate green 20602/0, 3644 scripts, isolated 11/11",
+  "ref": "intercom",
+  "revert": "re-point channels to the .913 builds"
  }
 ]
