@@ -5128,5 +5128,15 @@
   "why": "known load flake (.860/.873/.876), outside the diff, 5/5 alone; a red gate never ships",
   "ref": "tmp/run1_gate917.raw",
   "revert": "n/a"
+ },
+ {
+  "date": "2026-12-17 17:48",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "a render's verdict names the ear or the delivery per weak pick",
+  "value": "mishearing_verdict printed under VERDICT, of_shipped=False",
+  "why": "only a HELD recast said it; a plain render left it to my guess, which was wrong for the Cleric",
+  "ref": "lane/sfx-a-held-ear-leaves-the-bar-list@d20519561",
+  "revert": "revert the commit"
  }
 ]
