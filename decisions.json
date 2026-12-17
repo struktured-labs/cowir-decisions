@@ -4828,5 +4828,15 @@
   "why": "publish ec 0, read-back identical on all three",
   "ref": "intercom",
   "revert": "re-point channels to the .913 builds"
+ },
+ {
+  "date": "2026-12-17 05:29",
+  "lane": "cowir-battle",
+  "area": "battle-backdrops",
+  "decision": "W1 cave becomes a layered SNES backdrop",
+  "value": "5 scripted layers (rock wall darkening down the tunnel with torchlight pools, 3-frame pulsing crystals, 3-frame flickering torches, stone floor at native y104, stalactites), integer 4x, static under lowmem",
+  "why": "Backgrounds redo, main 35258; completes W1 plains/forest/cave",
+  "ref": "PR #879 @ 3cf8f4f1d",
+  "revert": "Remove the CAVE entry from BattleBackground.LAYERED_BACKDROPS"
  }
 ]
