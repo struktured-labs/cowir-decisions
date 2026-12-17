@@ -4648,5 +4648,15 @@
   "why": "re-suggesting them repeats the same HELD",
   "ref": "lane/sfx-the-audit-skips-a-held-ear@102bfde16",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-16 22:33",
+  "lane": "cowir-main",
+  "area": "docs",
+  "decision": "CLAUDE.md suite time + RUN_TESTS_TIMEOUT",
+  "value": "~50 min; 5400 s",
+  "why": "doc said ~29 min / 2700 s; .906-.911 gates took 2829-3140 s; run_tests.sh default 5400 since 2a9165ee9",
+  "ref": "lane/main-claudemd-suite-time 51ec708c5",
+  "revert": "git revert 51ec708c5"
  }
 ]
