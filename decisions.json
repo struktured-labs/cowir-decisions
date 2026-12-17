@@ -4948,5 +4948,15 @@
   "why": "2.8125x nearest made source pixels 2 or 3 px wide on 11 backdrops; brief 35258 asks integer scale",
   "ref": "PR #885 @ 118419b29",
   "revert": "Restore STRETCH_KEEP_ASPECT_COVERED + FULL_RECT in _try_load_artist_backdrop"
+ },
+ {
+  "date": "2026-12-17 10:08",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "Mode 7 world portals reach their own gate",
+  "value": "reach_painted_landmark on 8 portals; arrivals via arrival_clear_of_area; W4->W3 gets from_industrial",
+  "why": "a press drawn in a portal's gate fell 45px south of its box and entered nothing",
+  "ref": "PR #886 @ fd8cf6b12",
+  "revert": "revert the two commits"
  }
 ]
