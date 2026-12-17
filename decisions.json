@@ -4888,5 +4888,15 @@
   "why": "the page skipped 746 barks",
   "ref": "lane/sfx-the-barks-get-a-page@498224fa9",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-17 06:57",
+  "lane": "cowir-story",
+  "area": "theater-titles",
+  "decision": "Retitle 5 cutscenes so no Theater tab lists two scenes under one name",
+  "value": "Into the Forest / Tempo's Chase / Maple Heights Village / The Garage Sale / The Final Question",
+  "why": "4 title pairs collided per world; each new name is one the game already uses (Party Chat, save slot, intro pattern, own card); titles only, nothing voiced",
+  "ref": "lane/story-a-theater-names-each-scene-once@d72dc7624",
+  "revert": "revert the 5 title fields"
  }
 ]
