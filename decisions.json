@@ -4838,5 +4838,15 @@
   "why": "Backgrounds redo, main 35258; completes W1 plains/forest/cave",
   "ref": "PR #879 @ 3cf8f4f1d",
   "revert": "Remove the CAVE entry from BattleBackground.LAYERED_BACKDROPS"
+ },
+ {
+  "date": "2026-12-17 05:30",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "#879 W1 cave backdrop scope",
+  "value": "scope to W1 caves (whispering_cave, backwards_warren, Rat King); dragon caves, Suburban Underground and the lightning/shadow dragon boss fights keep their current backdrop",
+  "why": "CAVE terrain folds in all 4 dragon caves and W2's dungeon; the brief was W1 cave; no side-by-side exists for the others",
+  "ref": "adhoc 35640",
+  "revert": "widen LAYERED_BACKDROPS back to TerrainType.CAVE"
  }
 ]
