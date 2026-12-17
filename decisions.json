@@ -4578,5 +4578,15 @@
   "why": "publish ec 0, read-back identical on all three",
   "ref": "intercom",
   "revert": "re-point channels to the .910 builds"
+ },
+ {
+  "date": "2026-12-16 20:11",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "Later dungeon signs point at their doors",
+  "value": "Grand Mechanism + Assembly Core signs moved 2 cells north of their doors; Null Chamber arrow flipped to up",
+  "why": "arrows pointed away from the door they name; W2/W5 dungeon signs already stand 2 north",
+  "ref": "PR #866 @ 3290d1b7f",
+  "revert": "restore the three sign rows"
  }
 ]
