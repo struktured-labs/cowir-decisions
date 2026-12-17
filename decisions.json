@@ -4968,5 +4968,15 @@
   "why": "chapter3 rewrite orphans 7; hand deletion risks the keep rule",
   "ref": "lane/sfx-drop-what-no-dialogue-reaches@7358c168d",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-17 11:41",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "Mail Carrier (world2_chapter3) stays unvoiced",
+  "value": "NPC lines stay text; only party + bosses voiced",
+  "why": "no ordinary NPC is voiced yet; voicing one opens every NPC line to the web budget",
+  "ref": "cowir-sfx 35801 correction",
+  "revert": "cast a CC BY voice and record his 3 lines"
  }
 ]
