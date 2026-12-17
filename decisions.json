@@ -4848,5 +4848,15 @@
   "why": "CAVE terrain folds in all 4 dragon caves and W2's dungeon; the brief was W1 cave; no side-by-side exists for the others",
   "ref": "adhoc 35640",
   "revert": "widen LAYERED_BACKDROPS back to TerrainType.CAVE"
+ },
+ {
+  "date": "2026-12-17 05:32",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "forest backdrop scope",
+  "value": "W1 forest layers only for W1 forest zone + Eldertree; W2 park back to battle_forest.png",
+  "why": "live in .914, W2's park picked up the W1 forest via SuburbanOverworld zone terrain 'forest'; the brief was W1 only, with no side-by-side",
+  "ref": "cowir-battle 35643",
+  "revert": "drop the source filter for FOREST"
  }
 ]
