@@ -4788,5 +4788,15 @@
   "why": "a forced single base gave a false FOLD CONFLICT on sfx #874+#875 (two merge bases: each lane merged .913 main itself); the tree with git's base equals syn_chain's ca7fe6970 tree",
   "ref": "ready_check selftest 19/19; forced-base mutation reds the new arm",
   "revert": "restore --merge-base=$(git merge-base cb c) at the cumulative loop"
+ },
+ {
+  "date": "2026-12-17 03:21",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "--audit --listen-page: one HTML page of every take only an ear can judge",
+  "value": "audio embedded, ticks build --cleared",
+  "why": "22 takes waiting, 0 ever cleared; the m3u needs a terminal",
+  "ref": "lane/sfx-a-page-to-listen-by@677681abc",
+  "revert": "revert the commit"
  }
 ]
