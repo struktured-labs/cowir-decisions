@@ -5038,5 +5038,15 @@
   "why": "Backgrounds redo, main 35258; lanes decide (31714) with no steer yet on the next backdrop",
   "ref": "PR #891 @ 9b7b3d0ae",
   "revert": "Remove the VILLAGE row from BattleBackground.LAYERED_BY_SOURCE"
+ },
+ {
+  "date": "2026-12-17 13:11",
+  "lane": "cowir-story",
+  "area": "w2-chapter3",
+  "decision": "Rewrite world2_chapter3 as the Warden aftermath; garage sale and sweater stay only in chapter4_garage",
+  "value": "Nobody at the Crosswalk",
+  "why": "chapter3 and chapter4_garage played the same sale back to back (9 identical lines, two sweater grants); chapter3's gate and card name the Warden; re-voiced with cowir-sfx (8 in, 7 Chatterbox out, 0 ElevenLabs)",
+  "ref": "#892@974e9a356 + sfx ee1e16629",
+  "revert": "revert world2_chapter3.json and the 2 tests (with sfx's branch)"
  }
 ]
