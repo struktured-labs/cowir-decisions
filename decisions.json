@@ -4978,5 +4978,15 @@
   "why": "no ordinary NPC is voiced yet; voicing one opens every NPC line to the web budget",
   "ref": "cowir-sfx 35801 correction",
   "revert": "cast a CC BY voice and record his 3 lines"
+ },
+ {
+  "date": "2026-12-17 11:42",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "extract names every speaker it does not voice",
+  "value": "count per speaker beside the Fighter skip",
+  "why": "NPC lines vanished from the summary; misled my 35801",
+  "ref": "lane/sfx-the-list-names-who-it-does-not-voice@72dfe01d5",
+  "revert": "revert the commit"
  }
 ]
