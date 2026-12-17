@@ -4958,5 +4958,15 @@
   "why": "a press drawn in a portal's gate fell 45px south of its box and entered nothing",
   "ref": "PR #886 @ fd8cf6b12",
   "revert": "revert the two commits"
+ },
+ {
+  "date": "2026-12-17 11:11",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "--drop-unreached: delete orphaned takes, never ElevenLabs",
+  "value": "dry run by default, --apply deletes",
+  "why": "chapter3 rewrite orphans 7; hand deletion risks the keep rule",
+  "ref": "lane/sfx-drop-what-no-dialogue-reaches@7358c168d",
+  "revert": "revert the commit"
  }
 ]
