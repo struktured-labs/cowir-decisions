@@ -5098,5 +5098,15 @@
   "why": "shipped DAH take won 0.913 vs 14 clean seeds at 0.905",
   "ref": "lane/sfx-three-barks-retaken@a659745c1",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-17 15:42",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "Dynamic Dialogue says it is the master switch for every LLM feature",
+  "value": "DYNAMIC_DIALOGUE_DESCRIPTION; test that every row needing it is built below it",
+  "why": "the row said NPC conversation lines only, but complete/complete_json/choose all fall back while it is off",
+  "ref": "lane/ai-dynamic-dialogue-says-it-is-the-master-switch@a2017b8d4",
+  "revert": "revert a2017b8d4"
  }
 ]
