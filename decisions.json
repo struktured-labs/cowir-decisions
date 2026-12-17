@@ -5108,5 +5108,15 @@
   "why": "the row said NPC conversation lines only, but complete/complete_json/choose all fall back while it is off",
   "ref": "lane/ai-dynamic-dialogue-says-it-is-the-master-switch@a2017b8d4",
   "revert": "revert a2017b8d4"
+ },
+ {
+  "date": "2026-12-17 16:39",
+  "lane": "cowir-main",
+  "area": "tools",
+  "decision": "fold.sh refuses to write gate scripts when a tip is skipped",
+  "value": "PR #897 @ 3c4217847",
+  "why": ".917 gate launched on a 6-of-7 fold after fold.sh exit 1",
+  "ref": "#897",
+  "revert": "git revert 3c4217847"
  }
 ]
