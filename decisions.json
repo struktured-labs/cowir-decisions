@@ -4868,5 +4868,15 @@
   "why": "the fixed (2608,304) sat inside the portal back to W6; one press bounced him back",
   "ref": "PR #881 @ d13eea787",
   "revert": "restore the fixed from_abstract line"
+ },
+ {
+  "date": "2026-12-17 06:29",
+  "lane": "cowir-battle",
+  "area": "battle-backdrops",
+  "decision": "Layered cave/forest are keyed on the battle's source, not its terrain",
+  "value": "cave: whispering_cave/backwards_warren/cave_rat_king; forest: W1 overworld + eldertree x3; every other CAVE/FOREST source keeps its old PNG",
+  "why": "CAVE and FOREST reach places not redrawn (dragon caves, W2 park; main 35641/35644); a new terrain would move element boosts and music",
+  "ref": "PR #879 @ 83ca086bc",
+  "revert": "Move CAVE/FOREST back into LAYERED_BACKDROPS and drop LAYERED_BY_SOURCE"
  }
 ]
