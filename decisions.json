@@ -4658,5 +4658,15 @@
   "why": "doc said ~29 min / 2700 s; .906-.911 gates took 2829-3140 s; run_tests.sh default 5400 since 2a9165ee9",
   "ref": "lane/main-claudemd-suite-time 51ec708c5",
   "revert": "git revert 51ec708c5"
+ },
+ {
+  "date": "2026-12-16 22:47",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".912 tagged and publishing",
+  "value": "v3.33.912-alpha @ 87e227d12",
+  "why": "gate green 20593/0, 3641 scripts, isolated 11/11",
+  "ref": "intercom",
+  "revert": "re-point channels to the .911 builds"
  }
 ]
