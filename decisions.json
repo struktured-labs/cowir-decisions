@@ -5068,5 +5068,15 @@
   "why": "a re-voice (sfx #893) drops 7 clips; the tool reported gross +333,654 B and I relayed a wrong +103 KB; LFS pointers look alike, so rename detection can turn a drop+add into an R and hide both",
   "ref": "selftest 11/11 incl a dropped-clip arm; #893 now reads net +57,271 B (deploy 56-60 KB); each mutation reds the arm",
   "revert": "restore gross runway and plain --diff-filter"
+ },
+ {
+  "date": "2026-12-17 13:28",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "W2->W1 return arrival derived from W1's WorldPortal box",
+  "value": "suburban_portal = arrival_clear_of_area(WorldPortal) (2512,3440)",
+  "why": "the P tile sat inside the portal back to W2; one press bounced him back",
+  "ref": "PR #894 @ 4d908f16e",
+  "revert": "remove the 3 lines after W1's WorldPortal"
  }
 ]
