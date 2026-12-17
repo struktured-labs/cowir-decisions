@@ -4678,5 +4678,15 @@
   "why": "publish ec 0, read-back identical on all three",
   "ref": "intercom",
   "revert": "re-point channels to the .911 builds"
+ },
+ {
+  "date": "2026-12-16 23:18",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "DROP refused NPC memory arm rewrite",
+  "value": "not shipped; branch lane/ai-a-refused-memory-is-loud left unopened",
+  "why": "measured: an error inside ConversationMemory.remember aborts only remember (callee frame), so the arm continues and passes 25/25 under both guard-removal mutations, on the fix and on main alike; GUT 9.4.0 has no engine-error assert, so no reorder makes it loud",
+  "ref": "lane/ai-a-refused-memory-is-loud@b05431f2d",
+  "revert": "n/a"
  }
 ]
