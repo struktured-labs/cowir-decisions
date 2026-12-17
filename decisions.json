@@ -4858,5 +4858,15 @@
   "why": "live in .914, W2's park picked up the W1 forest via SuburbanOverworld zone terrain 'forest'; the brief was W1 only, with no side-by-side",
   "ref": "cowir-battle 35643",
   "revert": "drop the source filter for FOREST"
+ },
+ {
+  "date": "2026-12-17 05:59",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "W6->W5 return arrival derived from W5's forward portal box",
+  "value": "from_abstract = arrival_clear_of(forward_portal) (2608,387)",
+  "why": "the fixed (2608,304) sat inside the portal back to W6; one press bounced him back",
+  "ref": "PR #881 @ d13eea787",
+  "revert": "restore the fixed from_abstract line"
  }
 ]
