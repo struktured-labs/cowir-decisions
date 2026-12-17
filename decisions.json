@@ -4878,5 +4878,15 @@
   "why": "CAVE and FOREST reach places not redrawn (dragon caves, W2 park; main 35641/35644); a new terrain would move element boosts and music",
   "ref": "PR #879 @ 83ca086bc",
   "revert": "Move CAVE/FOREST back into LAYERED_BACKDROPS and drop LAYERED_BY_SOURCE"
+ },
+ {
+  "date": "2026-12-17 06:30",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "--listen-page also covers --audit-barks",
+  "value": "barks under the bar join the same page",
+  "why": "the page skipped 746 barks",
+  "ref": "lane/sfx-the-barks-get-a-page@498224fa9",
+  "revert": "revert the commit"
  }
 ]
