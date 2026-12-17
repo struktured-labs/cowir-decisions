@@ -4898,5 +4898,15 @@
   "why": "4 title pairs collided per world; each new name is one the game already uses (Party Chat, save slot, intro pattern, own card); titles only, nothing voiced",
   "ref": "lane/story-a-theater-names-each-scene-once@d72dc7624",
   "revert": "revert the 5 title fields"
+ },
+ {
+  "date": "2026-12-17 08:16",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "UNREACHED/UNSPOKEN-ON mark ElevenLabs takes to keep",
+  "value": "by model/voice/source",
+  "why": "the keep-ElevenLabs rule was checked by hand twice today",
+  "ref": "lane/sfx-an-orphan-list-names-the-elevenlabs-takes@14351946d",
+  "revert": "revert the commit"
  }
 ]
