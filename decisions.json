@@ -5048,5 +5048,15 @@
   "why": "chapter3 and chapter4_garage played the same sale back to back (9 identical lines, two sweater grants); chapter3's gate and card name the Warden; re-voiced with cowir-sfx (8 in, 7 Chatterbox out, 0 ElevenLabs)",
   "ref": "#892@974e9a356 + sfx ee1e16629",
   "revert": "revert world2_chapter3.json and the 2 tests (with sfx's branch)"
+ },
+ {
+  "date": "2026-12-17 13:24",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "world2_chapter3 re-voiced; 7 garage-sale takes dropped",
+  "value": "8 Chatterbox lines in, 7 out",
+  "why": "story's Warden-aftermath rewrite (#892)",
+  "ref": "lane/sfx-the-warden-aftermath-is-voiced@37436cee3",
+  "revert": "revert both commits"
  }
 ]
