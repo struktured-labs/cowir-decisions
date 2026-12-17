@@ -4798,5 +4798,15 @@
   "why": "22 takes waiting, 0 ever cleared; the m3u needs a terminal",
   "ref": "lane/sfx-a-page-to-listen-by@677681abc",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-17 04:14",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "a rebalance with Dynamic Dialogue off names the toggle",
+  "value": "new failed_dialogue_off outcome checked before reachability; names the Settings toggle",
+  "why": "is_available() is false for the toggle too, so rebalance-on + dialogue-off logged no LLM backend reachable",
+  "ref": "lane/ai-a-rebalance-off-blames-the-toggle@a9d781dde",
+  "revert": "revert a9d781dde"
  }
 ]
