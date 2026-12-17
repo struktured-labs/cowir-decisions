@@ -4618,5 +4618,15 @@
   "why": "A raw 260 broke 'Backstab' at 150%; a scaled 260 covered the panel at the usual column where names fit (cowir-adhoc 35340)",
   "ref": "PR #861 @ ec0ef42e5",
   "revert": "Restore ABILITY_LIST_MIN_ROOM := 260"
+ },
+ {
+  "date": "2026-12-16 21:11",
+  "lane": "cowir-battle",
+  "area": "battle-bg",
+  "decision": "W1 plains battles draw a layered SNES backdrop",
+  "value": "5 scripted 320x180 layers, whole-number scale, nearest, drifting clouds and swaying grass; ?lowmem=1 static",
+  "why": "cowir-main 35258: redo the battle backgrounds, W1 field first; scripted art costs nothing and can be regenerated",
+  "ref": "lane/battle-backdrops-layered-w1 @ 65928826e",
+  "revert": "Remove TerrainType.PLAINS from LAYERED_BACKDROPS"
  }
 ]
