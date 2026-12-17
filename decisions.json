@@ -4728,5 +4728,15 @@
   "why": "Pyrroth's wyrm->worm sat on the re-record list as unknown",
   "ref": "lane/sfx-a-wyrm-is-a-worm@9879f3152",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-17 01:29",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "audit: a split heard as two words is a homophone when the phones match",
+  "value": "stress ignored, linking r folded; masterite(s) in EXTRA_PRON",
+  "why": "cleric_0050 'master rights' sat on the re-take list; 16/17 Masterites lines heard right",
+  "ref": "lane/sfx-a-split-word-sounds-the-same@978393485",
+  "revert": "revert the commit"
  }
 ]
