@@ -4708,5 +4708,15 @@
   "why": "Its mock dropped half of fire_battle and misled the Fire comparison (struktured 35371)",
   "ref": "PR #871 @ 249fcb47a",
   "revert": "Remove the hook and the exit-5 check from tools/fx_clip.gd"
+ },
+ {
+  "date": "2026-12-17 00:07",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "W2-W5 dungeon doors get a stairwell marker",
+  "value": "VillageMarker.dungeon at each of the 4 dungeon doors; door box reaches it",
+  "why": "no dungeon entrance was drawn; players found it only via a sign and the in-trigger prompt",
+  "ref": "PR #872 @ bd60fbdf2",
+  "revert": "remove the 4 VillageMarker.dungeon/reach lines"
  }
 ]
