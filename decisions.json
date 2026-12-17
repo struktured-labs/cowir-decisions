@@ -4638,5 +4638,15 @@
   "why": "the arm ended in assert_true(true) after a passing assert, so an abort inside remember(null) scored Passing",
   "ref": "lane/ai-a-refused-memory-is-loud@b05431f2d",
   "revert": "revert b05431f2d"
+ },
+ {
+  "date": "2026-12-16 22:04",
+  "lane": "cowir-sfx",
+  "area": "sfx-tools",
+  "decision": "audit skips re-takes a --recast held on an ear",
+  "value": "held verdict + take kept in tmp/recast_held.json; ear lines go to a listen line",
+  "why": "re-suggesting them repeats the same HELD",
+  "ref": "lane/sfx-the-audit-skips-a-held-ear@102bfde16",
+  "revert": "revert the commit"
  }
 ]
