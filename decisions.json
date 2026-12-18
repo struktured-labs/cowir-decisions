@@ -5308,5 +5308,15 @@
   "why": "world3_orrery grants the key for 'a door with no apparent function'; the blueprint is the quests' other route, not yet an item",
   "ref": "#908",
   "revert": "change KEY_ITEMS in RivetRowTunnels.gd"
+ },
+ {
+  "date": "2026-12-17 22:26",
+  "lane": "overworld",
+  "area": "w4-tunnels",
+  "decision": "keep tunnels off TeleportMenu",
+  "value": "not listed",
+  "why": "a teleport would bypass the key-gated hatch",
+  "ref": "#908",
+  "revert": "add a TeleportMenu row"
  }
 ]
