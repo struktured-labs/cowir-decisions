@@ -5648,5 +5648,15 @@
   "why": "hand lists named 'every dungeon' missed the tunnels and both Vertex rooms",
   "ref": "lane/overworld-every-dungeon-means-every-dungeon f83d56713",
   "revert": "revert the 6 test files"
+ },
+ {
+  "date": "2026-12-18 12:13",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "record Arbiter of Function (30 takes) on Chatterbox",
+  "value": "every line voiced; Purpose. respelled Purpose!",
+  "why": "ruling 1; 11th of 12 W4-W6 bosses",
+  "ref": "ab633c5b5",
+  "revert": "drop the 30 .ogg + keys"
  }
 ]
