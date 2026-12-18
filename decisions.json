@@ -5698,5 +5698,15 @@
   "why": "its text says it drains magical energy, the mechanic exists (data_drain/memory_drain), all six Curators cast it; equal to cost means it sustains itself but funds none of their other spells",
   "ref": "lane/battle-curators-drain-what-they-say",
   "revert": "remove drain_mp from masterite_mana_drain and restore its DECLARED entry"
+ },
+ {
+  "date": "2026-12-18 15:20",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "v3.33.920-alpha published",
+  "value": "73b0ab201",
+  "why": "gate green 20684/0, isolated 11/11; builds web 2768084 linux 2767587 windows 2767661 read back identical; pck 155843456",
+  "ref": "#933 #925 #934 #927 #919 #930 #931 #928 #932",
+  "revert": "revert main to 35d5f9959 and re-tag"
  }
 ]
