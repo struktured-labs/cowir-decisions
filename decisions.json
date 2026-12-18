@@ -5258,5 +5258,15 @@
   "why": "a pad change freed the open map with the list's children, and the atlas footer named stale buttons",
   "ref": "#903",
   "revert": "revert 7f7911aa9"
+ },
+ {
+  "date": "2026-12-17 21:22",
+  "lane": "cowir-story",
+  "area": "quest-choices",
+  "decision": "Choice steps reach non-giver NPCs; per-choice at_npc/requires_flag/unless_flag; ? marker",
+  "value": "QuestSystem.run_open_choice",
+  "why": "W4 tunnel quests need a countersign and a rumor at NPCs who are not the quest's giver; giver-only path would stall them",
+  "ref": "lane/story-a-choice-is-asked-where-it-is-addressed@cd69aea10",
+  "revert": "revert the 2 src files"
  }
 ]
