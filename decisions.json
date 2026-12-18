@@ -5418,5 +5418,15 @@
   "why": "the quest's wiring notes ask for the late variant; the offer path otherwise never asks it",
   "ref": "0da793aa5",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-18 03:22",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "record the 26 W4/W5 party lines #909's relabels expose",
+  "value": "26 Chatterbox takes stacked on #909",
+  "why": "PHASE4/5 judged the relabelled lines; no exemption",
+  "ref": "lane/sfx-the-party-speaks-in-w4-w5@23ddc2200",
+  "revert": "revert with #909"
  }
 ]
