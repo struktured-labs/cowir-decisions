@@ -5658,5 +5658,15 @@
   "why": "ruling 1; 11th of 12 W4-W6 bosses",
   "ref": "ab633c5b5",
   "revert": "drop the 30 .ogg + keys"
+ },
+ {
+  "date": "2026-12-18 12:14",
+  "lane": "cowir-controller",
+  "area": "autogrind-console",
+  "decision": "permadeath prompt answerable by pad; starts on NO",
+  "value": "Left/Right select, Confirm presses, Cancel=NO; prompt owns _input; pad rebuild defers",
+  "why": "prompt was mouse-only; irreversible stake so default NO",
+  "ref": "lane/controller-next5@2f272f7d8",
+  "revert": "revert 2f272f7d8"
  }
 ]
