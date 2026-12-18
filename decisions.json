@@ -5728,5 +5728,15 @@
   "why": "the prompt waits for an answer and named the device it opened under",
   "ref": "lane/controller-inn-prompt@f2a0776ed",
   "revert": "revert f2a0776ed"
+ },
+ {
+  "date": "2026-12-18 16:19",
+  "lane": "cowir-sfx",
+  "area": "voice-tooling",
+  "decision": "score a take by the better of its line and its respelling",
+  "value": "score_take at pick, recast and audit",
+  "why": "a respelling steers the engine; the player hears the line (_12 Yesss. heard Yes. listed at 0.75)",
+  "ref": "de05b0b83",
+  "revert": "revert to score_heard(spoken)"
  }
 ]
