@@ -5678,5 +5678,15 @@
   "why": "ruling 1; last of 12 W4-W6 bosses; 3 lines left silent fleet-wide",
   "ref": "21703d782",
   "revert": "drop the 39 .ogg + keys"
+ },
+ {
+  "date": "2026-12-18 12:31",
+  "lane": "cowir-story",
+  "area": "quests",
+  "decision": "Below Specification's junction speaks idle_after_complete after the turn-in",
+  "value": "3 narration lines on rat_patrol_junction",
+  "why": "its examine line still described overwound springs after the beacon solved it; pays off Sprocket's check-on-them line",
+  "ref": "lane/story-the-junction-ticks-slower @ de324e94b",
+  "revert": "remove idle_after_complete from world4_below_specification.json"
  }
 ]
