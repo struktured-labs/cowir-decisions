@@ -5238,5 +5238,15 @@
   "why": "struktured 2026-12-18 via main 36008: taunt must last into the taunted hero's next turn at least, as its text says",
   "ref": "lane/battle-taunt-lasts-into-the-next-turn @ fd0416bc0",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-17 19:49",
+  "lane": "cowir-sfx",
+  "area": "web-voice",
+  "decision": "web voice = desktop voice; W4+ boss-voice hold lifted",
+  "value": "turn on the web voice tier at the lowest measured-intelligible bitrate; record all remaining boss lines, no batches",
+  "why": "Carmelo ruling 1 via main 36008; corpus 107.4 MB at master, tier frees 49-73 MB",
+  "ref": "main 36008 / sfx 36014",
+  "revert": "restore WEB_VOICE_KBPS=0"
  }
 ]
