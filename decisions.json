@@ -5588,5 +5588,15 @@
   "why": "ruling 1; 7th of 12 W4-W6 bosses",
   "ref": "98fa3f6cb",
   "revert": "drop the 30 .ogg + keys"
+ },
+ {
+  "date": "2026-12-18 11:49",
+  "lane": "cowir-controller",
+  "area": "autogrind-editor",
+  "decision": "pad rebuild defers while rename keyboard or restore prompt is open",
+  "value": "_modal_open over composer/keyboard/reset prompt; rebuild applied on close",
+  "why": "a pad change freed the keyboard (and typed name) and the prompt; same rule as AutobattleGridEditor",
+  "ref": "lane/controller-next4@c6574478e",
+  "revert": "revert c6574478e"
  }
 ]
