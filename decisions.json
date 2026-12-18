@@ -5488,5 +5488,15 @@
   "why": "a passing-but-quiet pick left the verdict saying all pass",
   "ref": "lane/sfx-a-quiet-take-is-a-weak-pick@f566ab2d4",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-18 10:33",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "v3.33.919-alpha published",
+  "value": "35d5f9959",
+  "why": "gate green 20668/0, isolated 11/11; builds web 2764968 linux 2764530 windows 2764621 read back identical",
+  "ref": "#908 #910 #911 #912 #913 #914 #915 #909 #916 #917",
+  "revert": "revert main to a2f983f6f and re-tag"
  }
 ]
