@@ -5528,5 +5528,15 @@
   "why": "ruling 1; a wrong word is worse than a blip",
   "ref": "e8e839a26",
   "revert": "drop the 25 .ogg + keys"
+ },
+ {
+  "date": "2026-12-18 11:04",
+  "lane": "cowir-battle",
+  "area": "toast",
+  "decision": "a toast keeps off an open Win98Menu",
+  "value": "soft rect: moves only to a row free of menus+HUD; else old placement, never evicts",
+  "why": "a toast covering the command/ability menu hides what the player is choosing; same mechanism as #917 nameplates",
+  "ref": "#925 ff50ff235",
+  "revert": "drop MENU_GROUP from Toast._soft_rects"
  }
 ]
