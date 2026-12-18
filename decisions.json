@@ -5358,5 +5358,15 @@
   "why": "the 4 Saboteur lines are recorded as hero_line_rogue_0159-0162 (adhoc 36147); the Mage call would silence or mis-voice them",
   "ref": "cowir-adhoc 36147",
   "revert": "restore the original speakers"
+ },
+ {
+  "date": "2026-12-18 01:17",
+  "lane": "cowir-cutscenes",
+  "area": "cutscenes",
+  "decision": "party speaker tags in W4-W6 scenes",
+  "value": "base job id; signal_tender Saboteur->Rogue (+4 sfx rows), Union Agitator->Mage",
+  "why": "speaker_label renames only job tags; struktured: class title only; story 36149, sfx 36151",
+  "ref": "lane/cutscenes-the-party-goes-by-its-job-in-every-world f45148aa9",
+  "revert": "git revert f45148aa9"
  }
 ]
