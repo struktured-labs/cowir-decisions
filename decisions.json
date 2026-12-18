@@ -5638,5 +5638,15 @@
   "why": "their source says gpt-image-1 drew them; pipeline rule: AI output is T1 until the artist redraws or approves; nothing in game reads tier",
   "ref": "PR #930 @ eb8145734",
   "revert": "revert the manifest tier fields and delete the test"
+ },
+ {
+  "date": "2026-12-18 12:12",
+  "lane": "cowir-overworld",
+  "area": "dungeons",
+  "decision": "every-dungeon guards derive from the folder",
+  "value": "sign+prop scan src/maps/dungeons for extends DragonCave (+WhisperingCave); tunnels join air/tileset/music/puzzle lists",
+  "why": "hand lists named 'every dungeon' missed the tunnels and both Vertex rooms",
+  "ref": "lane/overworld-every-dungeon-means-every-dungeon f83d56713",
+  "revert": "revert the 6 test files"
  }
 ]
