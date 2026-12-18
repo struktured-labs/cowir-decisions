@@ -5438,5 +5438,15 @@
   "why": "cowir-main nit 35994; a dropped toast is worse than a touching one",
   "ref": "lane/battle-toasts-clear-the-nameplates",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-18 04:21",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "#913 web voice 32k released for .919",
+  "value": "0f36b8514",
+  "why": "deploy real export: pck 141.6 MB (-51.5 MB), every clip decodes, web smoke pass",
+  "ref": "#913",
+  "revert": "revert WEB_VOICE_KBPS to 0"
  }
 ]
