@@ -5278,5 +5278,15 @@
   "why": "the rebuild freed the playing scene (soft lock) or left a freed director for the next replay",
   "ref": "#906?",
   "revert": "revert b64bb3845"
+ },
+ {
+  "date": "2026-12-17 22:09",
+  "lane": "cowir-battle",
+  "area": "battle-ui",
+  "decision": "Ability list width",
+  "value": "the Ability list may cover the command menu's text and reaches the party panel's edge so names stay on one line; wrap only as the last resort",
+  "why": "struktured ruling 8 2026-12-18 via main 36008, over option (d)",
+  "ref": "lane/battle-ability-window-fits-its-names @ 198992183",
+  "revert": "revert the branch"
  }
 ]
