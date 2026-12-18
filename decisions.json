@@ -5208,5 +5208,15 @@
   "why": "Carmelo direct",
   "ref": "intercom",
   "revert": "n/a"
+ },
+ {
+  "date": "2026-12-17 19:45",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "#405 Repeat fix kept",
+  "value": "keep",
+  "why": "Carmelo delegated; live since .866 with no complaint",
+  "ref": "intercom",
+  "revert": "revert #405"
  }
 ]
