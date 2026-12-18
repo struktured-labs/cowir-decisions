@@ -5498,5 +5498,15 @@
   "why": "gate green 20668/0, isolated 11/11; builds web 2764968 linux 2764530 windows 2764621 read back identical",
   "ref": "#908 #910 #911 #912 #913 #914 #915 #909 #916 #917",
   "revert": "revert main to a2f983f6f and re-tag"
+ },
+ {
+  "date": "2026-12-18 10:40",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "record Warden of the Assembly Line (27 lines) on Chatterbox",
+  "value": "27 takes, all pass Whisper/length/quiet",
+  "why": "ruling 1: web carries every boss line; 2nd of 12 W4-W6 bosses",
+  "ref": "#922 fbec426a7",
+  "revert": "drop the 27 .ogg + manifest keys"
  }
 ]
