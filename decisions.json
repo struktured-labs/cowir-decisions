@@ -5518,5 +5518,15 @@
   "why": "an unfixed lag should read late at the turn-in too; the old Foreman line spoiled step 2 and contradicted his accept",
   "ref": "PR #923 @ c1473194b",
   "revert": "drop the sets key and complete_late; restore the old in_progress line"
+ },
+ {
+  "date": "2026-12-18 10:52",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "record Arbiter of Efficiency 25/26; leave No. silent",
+  "value": "25 takes; _12 respelled Yesss. awaits an ear; _19 No. unrecorded after 45 seeds",
+  "why": "ruling 1; a wrong word is worse than a blip",
+  "ref": "e8e839a26",
+  "revert": "drop the 25 .ogg + keys"
  }
 ]
