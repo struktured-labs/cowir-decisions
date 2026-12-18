@@ -5718,5 +5718,15 @@
   "why": "her own lines kept describing the wait the finale ends",
   "ref": "lane/story-orrery-stops-waiting @ 53308ec83",
   "revert": "remove idle_after_complete from world6_last_appointment.json"
+ },
+ {
+  "date": "2026-12-18 15:49",
+  "lane": "cowir-controller",
+  "area": "inn",
+  "decision": "pending rest prompt re-derives its buttons on a pad change",
+  "value": "PadCaptionRefresh in place; only while _rest_pending",
+  "why": "the prompt waits for an answer and named the device it opened under",
+  "ref": "lane/controller-inn-prompt@f2a0776ed",
+  "revert": "revert f2a0776ed"
  }
 ]
