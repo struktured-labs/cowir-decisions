@@ -5268,5 +5268,15 @@
   "why": "W4 tunnel quests need a countersign and a rumor at NPCs who are not the quest's giver; giver-only path would stall them",
   "ref": "lane/story-a-choice-is-asked-where-it-is-addressed@cd69aea10",
   "revert": "revert the 2 src files"
+ },
+ {
+  "date": "2026-12-17 21:53",
+  "lane": "cowir-controller",
+  "area": "theater-pad-rebuild",
+  "decision": "keep the replay director across CutsceneGallery's pad rebuild",
+  "value": "b64bb3845",
+  "why": "the rebuild freed the playing scene (soft lock) or left a freed director for the next replay",
+  "ref": "#906?",
+  "revert": "revert b64bb3845"
  }
 ]
