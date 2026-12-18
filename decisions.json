@@ -5458,5 +5458,15 @@
   "why": "the row said the party speaks via LLM, which reads as silence when off; BattleManager plays scripted lines off",
   "ref": "lane/ai-party-dialogue-says-scripted-lines-play-without-it@fc68ed434",
   "revert": "revert fc68ed434"
+ },
+ {
+  "date": "2026-12-18 07:52",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "a title's domain before a colon is not a speaker label",
+  "value": "label must share a word with the name before 'of'",
+  "why": "3 W4-W6 boss openers were held with no way to record them",
+  "ref": "lane/sfx-a-status-readout-is-not-a-name@3a483ab66",
+  "revert": "revert the commit"
  }
 ]
