@@ -5148,5 +5148,15 @@
   "why": ".917 carried 14 agreed deletions (#893) and the audit said VERDICT FINDING for an expected state; a finding that is always expected trains readers to skip it",
   "ref": "selftest 19/19 with undeclared + declared arms; ignoring the list reds the declared arm; .917 CLEAN with the list taken from #893's own diff",
   "revert": "drop the env var: every deletion is a finding again"
+ },
+ {
+  "date": "2026-12-17 19:02",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "published v3.33.917-alpha",
+  "value": "9c071beaf",
+  "why": "green re-gate 20622/0; first gate red only on spinwatch load flake, fixed in #898",
+  "ref": "v3.33.917-alpha",
+  "revert": "republish v3.33.916-alpha"
  }
 ]
