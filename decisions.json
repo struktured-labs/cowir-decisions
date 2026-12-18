@@ -5448,5 +5448,15 @@
   "why": "deploy real export: pck 141.6 MB (-51.5 MB), every clip decodes, web smoke pass",
   "ref": "#913",
   "revert": "revert WEB_VOICE_KBPS to 0"
+ },
+ {
+  "date": "2026-12-18 07:52",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "Party Dialogue says scripted lines play without it",
+  "value": "PARTY_DIALOGUE_DESCRIPTION: lines are written live by the LLM instead of scripted",
+  "why": "the row said the party speaks via LLM, which reads as silence when off; BattleManager plays scripted lines off",
+  "ref": "lane/ai-party-dialogue-says-scripted-lines-play-without-it@fc68ed434",
+  "revert": "revert fc68ed434"
  }
 ]
