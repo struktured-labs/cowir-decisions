@@ -5398,5 +5398,15 @@
   "why": "the hint was resolved only when typing finished, so a pad change on a waiting line kept the old caption",
   "ref": "draft PR",
   "revert": "revert e7c70769a"
+ },
+ {
+  "date": "2026-12-18 02:05",
+  "lane": "cowir-sfx",
+  "area": "web-voice",
+  "decision": "web voice tier 32k @ 24 kHz",
+  "value": "WEB_VOICE_KBPS default 0 -> 32",
+  "why": "ruling 1; gentlest rung fits all 346 unrecorded boss lines; Whisper same as master",
+  "ref": "lane/sfx-web-voice-carries-every-line@0f36b8514",
+  "revert": "WEB_VOICE_KBPS=0"
  }
 ]
