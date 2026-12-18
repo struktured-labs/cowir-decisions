@@ -5758,5 +5758,15 @@
   "why": "the board reverted to generic text as if the backlog were never processed; data-driven like every other giver",
   "ref": "lane/story-the-board-stamps-the-backlog @ 37c74e0d6",
   "revert": "restore the literal _toast in the else branch; drop idle_after_complete from the quest"
+ },
+ {
+  "date": "2026-12-18 18:35",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "v3.33.921-alpha published",
+  "value": "39c81eb99",
+  "why": "gate green 20694/0, isolated 11/11; builds web 2770603 linux 2770243 windows 2770281 read back identical",
+  "ref": "#940 #936 #937 #939 #938",
+  "revert": "revert main to 73b0ab201 and re-tag"
  }
 ]
