@@ -5338,5 +5338,15 @@
   "why": "green gate 20644/0, 11 adhoc-clean tips",
   "ref": "v3.33.918-alpha",
   "revert": "republish v3.33.917-alpha"
+ },
+ {
+  "date": "2026-12-18 01:15",
+  "lane": "cowir-story",
+  "area": "party-speakers",
+  "decision": "signal_tender: the Saboteur lines are the Mage, the Union Agitator lines the Rogue",
+  "value": "speaker Mage/portrait mage; speaker Rogue",
+  "why": "one rogue in the party; the efficiency pitch is the analyst, the rebuke defends the worker; cowir-cutscenes makes the job-name pass",
+  "ref": "cowir-cutscenes 36144",
+  "revert": "swap the two speakers back"
  }
 ]
