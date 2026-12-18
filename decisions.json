@@ -5318,5 +5318,15 @@
   "why": "a teleport would bypass the key-gated hatch",
   "ref": "#908",
   "revert": "add a TeleportMenu row"
+ },
+ {
+  "date": "2026-12-17 23:59",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "the BYOK setting says what it is in the player's words",
+  "value": "BYOK_DESCRIPTION names no code, only real presets, and points at Configure BYOK below",
+  "why": "the row said custom HTTPBackend (OpenAI / Ollama): a class name and two of six presets",
+  "ref": "lane/ai-byok-says-what-it-is@feaf09d3d",
+  "revert": "revert feaf09d3d"
  }
 ]
