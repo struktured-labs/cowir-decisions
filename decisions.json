@@ -5738,5 +5738,15 @@
   "why": "a respelling steers the engine; the player hears the line (_12 Yesss. heard Yes. listed at 0.75)",
   "ref": "de05b0b83",
   "revert": "revert to score_heard(spoken)"
+ },
+ {
+  "date": "2026-12-18 16:22",
+  "lane": "cowir-overworld",
+  "area": "dungeons",
+  "decision": "dungeon_skip needs a boss",
+  "value": "DragonCave skip consumer also requires boss_id != \"\"",
+  "why": "the bossless tunnels spent the 30 MP skip on floor 2 with no boss room",
+  "ref": "lane/overworld-a-bossless-dungeon-keeps-the-skip 8e87f346a",
+  "revert": "drop the boss_id clause"
  }
 ]
