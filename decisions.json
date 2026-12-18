@@ -5178,5 +5178,15 @@
   "why": "a bark respelling was silently dropped; the old text rendered",
   "ref": "lane/sfx-the-cleric-says-loot@d4e9c8ade",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-17 19:45",
+  "lane": "carmelo",
+  "area": "audio",
+  "decision": "web voice carries the same content as desktop; lower quality OK",
+  "value": "compress web voice to fit",
+  "why": "Carmelo direct 2026-12-18",
+  "ref": "intercom",
+  "revert": "n/a"
  }
 ]
