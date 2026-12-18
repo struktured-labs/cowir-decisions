@@ -5558,5 +5558,15 @@
   "why": "Off still plays scripted lines (BattleManager fallback); old text read as if off silences the party",
   "ref": "PR #927 f152bcbae",
   "revert": "restore the old row text and drop the const + test"
+ },
+ {
+  "date": "2026-12-18 11:31",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "record Warden of the Firewall (27 lines) on Chatterbox",
+  "value": "27 takes, all pass",
+  "why": "ruling 1; 5th of 12 W4-W6 bosses",
+  "ref": "159b23ebe",
+  "revert": "drop the 27 .ogg + keys"
  }
 ]
