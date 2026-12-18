@@ -5388,5 +5388,15 @@
   "why": "W4 tunnels pair needed its words; the two quests stalled at step 2; withheld-quest guards plant a fixture instead of losing their floors",
   "ref": "5f5618b95",
   "revert": "revert the story commits on the pair"
+ },
+ {
+  "date": "2026-12-18 01:59",
+  "lane": "cowir-controller",
+  "area": "dialogue-waiting-hint",
+  "decision": "re-derive both dialogue boxes' advance hint while a line waits",
+  "value": "e7c70769a",
+  "why": "the hint was resolved only when typing finished, so a pad change on a waiting line kept the old caption",
+  "ref": "draft PR",
+  "revert": "revert e7c70769a"
  }
 ]
