@@ -5748,5 +5748,15 @@
   "why": "the bossless tunnels spent the 30 MP skip on floor 2 with no boss room",
   "ref": "lane/overworld-a-bossless-dungeon-keeps-the-skip 8e87f346a",
   "revert": "drop the boss_id clause"
+ },
+ {
+  "date": "2026-12-18 16:26",
+  "lane": "cowir-story",
+  "area": "quests",
+  "decision": "BulletinBoard reads forms_in_triplicate's idle_after_complete after completion",
+  "value": "_idle_line(qs, IDLE_LINE) + 4 after-lines",
+  "why": "the board reverted to generic text as if the backlog were never processed; data-driven like every other giver",
+  "ref": "lane/story-the-board-stamps-the-backlog @ 37c74e0d6",
+  "revert": "restore the literal _toast in the else branch; drop idle_after_complete from the quest"
  }
 ]
