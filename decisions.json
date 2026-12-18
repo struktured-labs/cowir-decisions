@@ -5478,5 +5478,15 @@
   "why": "#913 ships web voice at 32 kbps, so the master-rate runway overstated a voice PR's web cost by ~45% (#916: 680 KB master vs 378 KB web)",
   "ref": "selftest 14/14 (3 new arms); dropping the ratio and tiering blips each red the measured arm; selftest_all 11/11",
   "revert": "delete TIER_RATIO entries: every clip falls back to the master price"
+ },
+ {
+  "date": "2026-12-18 08:21",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "a pick >3 dB under its level target is a weak pick",
+  "value": "QUIET_PICK_DB=3.0",
+  "why": "a passing-but-quiet pick left the verdict saying all pass",
+  "ref": "lane/sfx-a-quiet-take-is-a-weak-pick@f566ab2d4",
+  "revert": "revert the commit"
  }
 ]
