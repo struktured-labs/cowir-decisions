@@ -5578,5 +5578,15 @@
   "why": "ruling 1; a half-voiced pair or wrong word is worse than a blip",
   "ref": "1e04a195c",
   "revert": "drop the 27 .ogg + keys"
+ },
+ {
+  "date": "2026-12-18 11:45",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "record Curator of the Memory Pool (30 lines) on Chatterbox",
+  "value": "30 takes, all pass",
+  "why": "ruling 1; 7th of 12 W4-W6 bosses",
+  "ref": "98fa3f6cb",
+  "revert": "drop the 30 .ogg + keys"
  }
 ]
