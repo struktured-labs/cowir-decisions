@@ -5348,5 +5348,15 @@
   "why": "one rogue in the party; the efficiency pitch is the analyst, the rebuke defends the worker; cowir-cutscenes makes the job-name pass",
   "ref": "cowir-cutscenes 36144",
   "revert": "swap the two speakers back"
+ },
+ {
+  "date": "2026-12-18 01:16",
+  "lane": "cowir-story",
+  "area": "party-speakers",
+  "decision": "REVISED signal_tender: the Saboteur lines stay the Rogue, the Union Agitator lines become the Mage",
+  "value": "speaker Rogue (manifest rows rewritten with it); speaker Mage",
+  "why": "the 4 Saboteur lines are recorded as hero_line_rogue_0159-0162 (adhoc 36147); the Mage call would silence or mis-voice them",
+  "ref": "cowir-adhoc 36147",
+  "revert": "restore the original speakers"
  }
 ]
