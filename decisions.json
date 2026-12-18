@@ -5628,5 +5628,15 @@
   "why": "ruling 1; 10th of 12 W4-W6 bosses",
   "ref": "ad3918fa9",
   "revert": "drop the 25 .ogg + keys"
+ },
+ {
+  "date": "2026-12-18 12:02",
+  "lane": "sprites",
+  "area": "tiers",
+  "decision": "relabel 8 gpt-image-1 monster sheets T2->T1 + guard test_ai_art_is_labelled_ai",
+  "value": "T1",
+  "why": "their source says gpt-image-1 drew them; pipeline rule: AI output is T1 until the artist redraws or approves; nothing in game reads tier",
+  "ref": "PR #930 @ eb8145734",
+  "revert": "revert the manifest tier fields and delete the test"
  }
 ]
