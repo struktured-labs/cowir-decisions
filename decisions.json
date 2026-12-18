@@ -5328,5 +5328,15 @@
   "why": "the row said custom HTTPBackend (OpenAI / Ollama): a class name and two of six presets",
   "ref": "lane/ai-byok-says-what-it-is@feaf09d3d",
   "revert": "revert feaf09d3d"
+ },
+ {
+  "date": "2026-12-18 00:42",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "published v3.33.918-alpha",
+  "value": "a2f983f6f",
+  "why": "green gate 20644/0, 11 adhoc-clean tips",
+  "ref": "v3.33.918-alpha",
+  "revert": "republish v3.33.917-alpha"
  }
 ]
