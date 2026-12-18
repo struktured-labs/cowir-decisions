@@ -5228,5 +5228,15 @@
   "why": "Carmelo: wrap looks bad",
   "ref": "intercom",
   "revert": "n/a"
+ },
+ {
+  "date": "2026-12-17 19:47",
+  "lane": "cowir-battle",
+  "area": "battle-status",
+  "decision": "taunt/lure duration",
+  "value": "a taunt is spent by its victim's own turns: it holds until the victim has acted under it (duration N = N victim turns; Advance held for every swing; a stunned turn doesn't spend it)",
+  "why": "struktured 2026-12-18 via main 36008: taunt must last into the taunted hero's next turn at least, as its text says",
+  "ref": "lane/battle-taunt-lasts-into-the-next-turn @ fd0416bc0",
+  "revert": "revert the branch"
  }
 ]
