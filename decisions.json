@@ -5608,5 +5608,15 @@
   "why": "ruling 1; 8th of 12 W4-W6 bosses",
   "ref": "2d1879f31",
   "revert": "drop the 31 .ogg + keys"
+ },
+ {
+  "date": "2026-12-18 11:56",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "record Warden of Form (26 takes) on Chatterbox",
+  "value": "every line voiced, all pass",
+  "why": "ruling 1; 9th of 12 W4-W6 bosses",
+  "ref": "e63d599e0",
+  "revert": "drop the 26 .ogg + keys"
  }
 ]
