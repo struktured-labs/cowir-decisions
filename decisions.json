@@ -5218,5 +5218,15 @@
   "why": "Carmelo delegated; live since .866 with no complaint",
   "ref": "intercom",
   "revert": "revert #405"
+ },
+ {
+  "date": "2026-12-17 19:45",
+  "lane": "carmelo",
+  "area": "ui",
+  "decision": "200% Ability list widens to fit names on one line",
+  "value": "cover command text",
+  "why": "Carmelo: wrap looks bad",
+  "ref": "intercom",
+  "revert": "n/a"
  }
 ]
