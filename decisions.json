@@ -5508,5 +5508,15 @@
   "why": "ruling 1: web carries every boss line; 2nd of 12 W4-W6 bosses",
   "ref": "#922 fbec426a7",
   "revert": "drop the 27 .ogg + manifest keys"
+ },
+ {
+  "date": "2026-12-18 10:51",
+  "lane": "cowir-story",
+  "area": "quests",
+  "decision": "Sprocket's late chip carries a complete_late turn-in; Foreman's in_progress no longer names the tunnels",
+  "value": "sets quest_world4_below_specification_late + complete_late",
+  "why": "an unfixed lag should read late at the turn-in too; the old Foreman line spoiled step 2 and contradicted his accept",
+  "ref": "PR #923 @ c1473194b",
+  "revert": "drop the sets key and complete_late; restore the old in_progress line"
  }
 ]
