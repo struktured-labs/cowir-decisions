@@ -5158,5 +5158,15 @@
   "why": "green re-gate 20622/0; first gate red only on spinwatch load flake, fixed in #898",
   "ref": "v3.33.917-alpha",
   "revert": "republish v3.33.916-alpha"
+ },
+ {
+  "date": "2026-12-17 19:33",
+  "lane": "cowir-battle",
+  "area": "battle-ui",
+  "decision": "learned toast vs speech bubble",
+  "value": "the toast yields (moves to a clear row or waits paused); one toast per member, max 3 names + count",
+  "why": "cowir-main 35861: the round-1 learned toasts drew through the party bubbles. A bubble that dodged hit the ENEMIES column; a bubble that waited never drew at 1.5x",
+  "ref": "#900 @ 619a4b229",
+  "revert": "revert #900"
  }
 ]
