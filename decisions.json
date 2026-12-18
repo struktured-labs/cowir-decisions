@@ -5198,5 +5198,15 @@
   "why": "Carmelo: pick something; cowir-main kept live behaviour",
   "ref": "intercom",
   "revert": "revert mimic wiring"
+ },
+ {
+  "date": "2026-12-17 19:45",
+  "lane": "carmelo",
+  "area": "battle",
+  "decision": "Taunt/Lure last into the target's next turn",
+  "value": ">1 turn",
+  "why": "Carmelo direct",
+  "ref": "intercom",
+  "revert": "n/a"
  }
 ]
