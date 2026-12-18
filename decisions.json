@@ -5298,5 +5298,15 @@
   "why": "three W4 quests were authored against a map that did not exist; below_specification becomes finishable",
   "ref": "#908",
   "revert": "drop the PR; quests stay withheld"
+ },
+ {
+  "date": "2026-12-17 22:26",
+  "lane": "overworld",
+  "area": "w4-tunnels",
+  "decision": "hatch key",
+  "value": "cogsworth_calibration_key OR redundant_blueprint, any party member",
+  "why": "world3_orrery grants the key for 'a door with no apparent function'; the blueprint is the quests' other route, not yet an item",
+  "ref": "#908",
+  "revert": "change KEY_ITEMS in RivetRowTunnels.gd"
  }
 ]
