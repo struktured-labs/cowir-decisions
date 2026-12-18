@@ -5378,5 +5378,15 @@
   "why": "the mysterious archetype is Orrery's look and she is in the same W4 chain; overworld asked (36087)",
   "ref": "lane/sprites-the-rat-patrol-junction @ cbcac01e4",
   "revert": "drop the PR; #908 falls back to another archetype"
+ },
+ {
+  "date": "2026-12-18 01:28",
+  "lane": "cowir-story",
+  "area": "w4-tunnels",
+  "decision": "Tunnel examine text + countersign (Orrery or trusted union rep) + Dorrit's archive rumor; both quests unwithheld",
+  "value": "lane/story-the-rivet-row-tunnels-speak",
+  "why": "W4 tunnels pair needed its words; the two quests stalled at step 2; withheld-quest guards plant a fixture instead of losing their floors",
+  "ref": "5f5618b95",
+  "revert": "revert the story commits on the pair"
  }
 ]
