@@ -5598,5 +5598,15 @@
   "why": "a pad change freed the keyboard (and typed name) and the prompt; same rule as AutobattleGridEditor",
   "ref": "lane/controller-next4@c6574478e",
   "revert": "revert c6574478e"
+ },
+ {
+  "date": "2026-12-18 11:50",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "record Arbiter of the Benchmark (31 lines) on Chatterbox",
+  "value": "31 takes, all pass",
+  "why": "ruling 1; 8th of 12 W4-W6 bosses",
+  "ref": "2d1879f31",
+  "revert": "drop the 31 .ogg + keys"
  }
 ]
