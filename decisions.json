@@ -5288,5 +5288,15 @@
   "why": "struktured ruling 8 2026-12-18 via main 36008, over option (d)",
   "ref": "lane/battle-ability-window-fits-its-names @ 198992183",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-17 22:26",
+  "lane": "overworld",
+  "area": "w4-tunnels",
+  "decision": "build rivet_row_tunnels",
+  "value": "2 floors, no boss, 5 quest points + junction giver",
+  "why": "three W4 quests were authored against a map that did not exist; below_specification becomes finishable",
+  "ref": "#908",
+  "revert": "drop the PR; quests stay withheld"
  }
 ]
