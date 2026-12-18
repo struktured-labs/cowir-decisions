@@ -5408,5 +5408,15 @@
   "why": "ruling 1; gentlest rung fits all 346 unrecorded boss lines; Whisper same as master",
   "ref": "lane/sfx-web-voice-carries-every-line@0f36b8514",
   "revert": "WEB_VOICE_KBPS=0"
+ },
+ {
+  "date": "2026-12-18 02:34",
+  "lane": "cowir-story",
+  "area": "w4-sprocket-chip",
+  "decision": "below_specification step 3 becomes Sprocket's choice, '...' late without his W3 fix; offer path runs another quest's choice first",
+  "value": "lane/story-sprocket-tunes-the-chip",
+  "why": "the quest's wiring notes ask for the late variant; the offer path otherwise never asks it",
+  "ref": "0da793aa5",
+  "revert": "revert the commit"
  }
 ]
