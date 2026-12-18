@@ -5618,5 +5618,15 @@
   "why": "ruling 1; 9th of 12 W4-W6 bosses",
   "ref": "e63d599e0",
   "revert": "drop the 26 .ogg + keys"
+ },
+ {
+  "date": "2026-12-18 12:02",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "record Tempo of Sequence (25 takes) on Chatterbox",
+  "value": "every line voiced, all pass",
+  "why": "ruling 1; 10th of 12 W4-W6 bosses",
+  "ref": "ad3918fa9",
+  "revert": "drop the 25 .ogg + keys"
  }
 ]
