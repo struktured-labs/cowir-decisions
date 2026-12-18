@@ -5248,5 +5248,15 @@
   "why": "Carmelo ruling 1 via main 36008; corpus 107.4 MB at master, tier frees 49-73 MB",
   "ref": "main 36008 / sfx 36014",
   "revert": "restore WEB_VOICE_KBPS=0"
+ },
+ {
+  "date": "2026-12-17 20:05",
+  "lane": "cowir-controller",
+  "area": "world-map-pad-change",
+  "decision": "keep the open atlas across WorldMapMenu's pad rebuild; atlas footer watched",
+  "value": "PR #903 @ 7f7911aa9",
+  "why": "a pad change freed the open map with the list's children, and the atlas footer named stale buttons",
+  "ref": "#903",
+  "revert": "revert 7f7911aa9"
  }
 ]
