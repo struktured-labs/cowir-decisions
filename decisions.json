@@ -5188,5 +5188,15 @@
   "why": "Carmelo direct 2026-12-18",
   "ref": "intercom",
   "revert": "n/a"
+ },
+ {
+  "date": "2026-12-17 19:45",
+  "lane": "carmelo",
+  "area": "battle",
+  "decision": "Mimic stays working",
+  "value": "keep",
+  "why": "Carmelo: pick something; cowir-main kept live behaviour",
+  "ref": "intercom",
+  "revert": "revert mimic wiring"
  }
 ]
