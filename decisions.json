@@ -5368,5 +5368,15 @@
   "why": "speaker_label renames only job tags; struktured: class title only; story 36149, sfx 36151",
   "ref": "lane/cutscenes-the-party-goes-by-its-job-in-every-world f45148aa9",
   "revert": "git revert f45148aa9"
+ },
+ {
+  "date": "2026-12-18 01:17",
+  "lane": "cowir-sprites",
+  "area": "sprites",
+  "decision": "rat_patrol_junction gets its own T1 sheet + portrait",
+  "value": "brass relay box with three wind-up rats, drawn in code, $0",
+  "why": "the mysterious archetype is Orrery's look and she is in the same W4 chain; overworld asked (36087)",
+  "ref": "lane/sprites-the-rat-patrol-junction @ cbcac01e4",
+  "revert": "drop the PR; #908 falls back to another archetype"
  }
 ]
