@@ -5168,5 +5168,15 @@
   "why": "cowir-main 35861: the round-1 learned toasts drew through the party bubbles. A bubble that dodged hit the ENEMIES column; a bubble that waited never drew at 1.5x",
   "ref": "#900 @ 619a4b229",
   "revert": "revert #900"
+ },
+ {
+  "date": "2026-12-17 19:37",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "--say reaches a re-cast party bark",
+  "value": "bark_recast_jobs takes say; respelled marked",
+  "why": "a bark respelling was silently dropped; the old text rendered",
+  "ref": "lane/sfx-the-cleric-says-loot@d4e9c8ade",
+  "revert": "revert the commit"
  }
 ]
