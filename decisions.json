@@ -5668,5 +5668,15 @@
   "why": "prompt was mouse-only; irreversible stake so default NO",
   "ref": "lane/controller-next5@2f272f7d8",
   "revert": "revert 2f272f7d8"
+ },
+ {
+  "date": "2026-12-18 12:29",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "record Curator of Entropy (39 takes); keep the 19.28 s _16",
+  "value": "every line voiced; _16 over the 18 s runaway cap but word-perfect",
+  "why": "ruling 1; last of 12 W4-W6 bosses; 3 lines left silent fleet-wide",
+  "ref": "21703d782",
+  "revert": "drop the 39 .ogg + keys"
  }
 ]
