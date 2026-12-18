@@ -5428,5 +5428,15 @@
   "why": "PHASE4/5 judged the relabelled lines; no exemption",
   "ref": "lane/sfx-the-party-speaks-in-w4-w5@23ddc2200",
   "revert": "revert with #909"
+ },
+ {
+  "date": "2026-12-18 04:05",
+  "lane": "cowir-battle",
+  "area": "battle-ui",
+  "decision": "toast vs nameplate",
+  "value": "a toast prefers a row clear of enemy nameplates; plates never cost a toast (soft block)",
+  "why": "cowir-main nit 35994; a dropped toast is worse than a touching one",
+  "ref": "lane/battle-toasts-clear-the-nameplates",
+  "revert": "revert the branch"
  }
 ]
