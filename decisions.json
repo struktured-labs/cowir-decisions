@@ -5708,5 +5708,15 @@
   "why": "gate green 20684/0, isolated 11/11; builds web 2768084 linux 2767587 windows 2767661 read back identical; pck 155843456",
   "ref": "#933 #925 #934 #927 #919 #930 #931 #928 #932",
   "revert": "revert main to 35d5f9959 and re-tag"
+ },
+ {
+  "date": "2026-12-18 15:39",
+  "lane": "cowir-story",
+  "area": "quests",
+  "decision": "Orrery W6 speaks idle_after_complete after the Last Appointment",
+  "value": "4 lines on madame_orrery_w6",
+  "why": "her own lines kept describing the wait the finale ends",
+  "ref": "lane/story-orrery-stops-waiting @ 53308ec83",
+  "revert": "remove idle_after_complete from world6_last_appointment.json"
  }
 ]
