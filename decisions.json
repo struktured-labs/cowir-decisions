@@ -5688,5 +5688,15 @@
   "why": "its examine line still described overwound springs after the beacon solved it; pays off Sprocket's check-on-them line",
   "ref": "lane/story-the-junction-ticks-slower @ de324e94b",
   "revert": "remove idle_after_complete from world4_below_specification.json"
+ },
+ {
+  "date": "2026-12-18 13:39",
+  "lane": "cowir-battle",
+  "area": "balance",
+  "decision": "masterite_mana_drain authors drain_mp",
+  "value": "8 (= its mp_cost)",
+  "why": "its text says it drains magical energy, the mechanic exists (data_drain/memory_drain), all six Curators cast it; equal to cost means it sustains itself but funds none of their other spells",
+  "ref": "lane/battle-curators-drain-what-they-say",
+  "revert": "remove drain_mp from masterite_mana_drain and restore its DECLARED entry"
  }
 ]
