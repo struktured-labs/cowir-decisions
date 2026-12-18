@@ -5538,5 +5538,15 @@
   "why": "a toast covering the command/ability menu hides what the player is choosing; same mechanism as #917 nameplates",
   "ref": "#925 ff50ff235",
   "revert": "drop MENU_GROUP from Toast._soft_rects"
+ },
+ {
+  "date": "2026-12-18 11:23",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "record Curator of the Pipeline (26 lines) on Chatterbox",
+  "value": "26 takes, all pass",
+  "why": "ruling 1; 4th of 12 W4-W6 bosses",
+  "ref": "d5d444e9c",
+  "revert": "drop the 26 .ogg + keys"
  }
 ]
