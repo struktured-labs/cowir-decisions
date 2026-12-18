@@ -5548,5 +5548,15 @@
   "why": "ruling 1; 4th of 12 W4-W6 bosses",
   "ref": "d5d444e9c",
   "revert": "drop the 26 .ogg + keys"
+ },
+ {
+  "date": "2026-12-18 11:26",
+  "lane": "ai",
+  "area": "settings",
+  "decision": "Party Dialogue description",
+  "value": "Party battle lines are written live by the LLM instead of scripted (needs Dynamic Dialogue ON)",
+  "why": "Off still plays scripted lines (BattleManager fallback); old text read as if off silences the party",
+  "ref": "PR #927 f152bcbae",
+  "revert": "restore the old row text and drop the const + test"
  }
 ]
