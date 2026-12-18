@@ -5468,5 +5468,15 @@
   "why": "3 W4-W6 boss openers were held with no way to record them",
   "ref": "lane/sfx-a-status-readout-is-not-a-name@3a483ab66",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-18 07:53",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "voice_pr_check prices tiered voice at the measured web tier",
+  "value": "TIER_RATIO {32: 58.47/107.45}; tier read from TIP's deploy_web.sh default; untiered/unmeasured keep master price",
+  "why": "#913 ships web voice at 32 kbps, so the master-rate runway overstated a voice PR's web cost by ~45% (#916: 680 KB master vs 378 KB web)",
+  "ref": "selftest 14/14 (3 new arms); dropping the ratio and tiering blips each red the measured arm; selftest_all 11/11",
+  "revert": "delete TIER_RATIO entries: every clip falls back to the master price"
  }
 ]
