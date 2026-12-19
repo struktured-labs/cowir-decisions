@@ -5968,5 +5968,15 @@
   "why": "gate red: its spoken 'Squeak.' fields reverse the 2026-12-05 rat-squeak-as-SFX fix (test_a_rat_squeak_plays_as_sfx_not_voice)",
   "ref": "GATE .923 red 36764",
   "revert": "re-add sfx tip to the queue and refold"
+ },
+ {
+  "date": "2026-12-19 02:15",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "rat king squeak takes",
+  "value": "reverted; audit skips SFX-routed lines",
+  "why": "pure squeaks play rat_king_squeak (12-05 ruling), clips never play; re-take was wrong, audit was the defect",
+  "ref": "#950 d2c72c2f6",
+  "revert": "git revert d2c72c2f6"
  }
 ]
