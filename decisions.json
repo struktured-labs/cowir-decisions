@@ -6028,5 +6028,15 @@
   "why": "its antechamber spawn was registered beside apex and never checked",
   "ref": "0dc71e8ee",
   "revert": "drop the arm and the _door helper"
+ },
+ {
+  "date": "2026-12-19 06:30",
+  "lane": "cowir-controller",
+  "area": "input-captions",
+  "decision": "prop prompts follow the pad: verified, PR #957",
+  "value": "lane/controller-locked-door-prompt 94cef5725 DRAFT #957",
+  "why": "own 20/20, main reds 11 by name, mutation reds 9 by name, 176 nb 957/958, guards EC0",
+  "ref": "#957",
+  "revert": "revert #957"
  }
 ]
