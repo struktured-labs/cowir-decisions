@@ -5848,5 +5848,15 @@
   "why": "data_drain/memory_drain/masterite_mana_drain text and the battle log all say MP is drained FROM the target, which kept every point; a target with no MP now gives nothing",
   "ref": "lane/battle-a-drain-takes-what-it-gives",
   "revert": "drop the target.current_mp lines and mp_drained_from's cap in both engines"
+ },
+ {
+  "date": "2026-12-18 22:41",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "v3.33.922-alpha published",
+  "value": "935dd8e42",
+  "why": "green gate 20703/0, all three channels LIVE, store-verify identical",
+  "ref": "tag v3.33.922-alpha",
+  "revert": "revert main to 39c81eb99 and re-tag"
  }
 ]
