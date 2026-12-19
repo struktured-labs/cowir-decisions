@@ -5898,5 +5898,15 @@
   "why": "deploy 36709: replace-only PR read +0 B; sfx b39dc5604 now +511 B vs deploy's hand ~0.5 KB",
   "ref": "tools/voice_pr_check.py selftest 16/16; mutation reds the new arm",
   "revert": "drop the swapped block"
+ },
+ {
+  "date": "2026-12-19 00:04",
+  "lane": "sprites",
+  "area": "spend",
+  "decision": "RetroDiffusion allowed as a GPT Image 2 alternative",
+  "value": "same bucket as GPT Image 2",
+  "why": "struktured directly, 2026-12-19: consider it a gpt2 image alternative",
+  "ref": "user msg 2026-12-19",
+  "revert": "drop it from the allowed list"
  }
 ]
