@@ -5868,5 +5868,15 @@
   "why": "the old line was garbled and named neither route as an option",
   "ref": "lane/story-bram-says-who-can-read-it @ 300ba5f98",
   "revert": "restore the old in_progress text in world1_untested_edge.json"
+ },
+ {
+  "date": "2026-12-18 23:02",
+  "lane": "cowir-cutscenes",
+  "area": "theater",
+  "decision": "orphan-intro and scene-gate guards skip the Theater's own list",
+  "value": "CutsceneGallery.gd excluded from both src scans",
+  "why": "its NOT_IN_THEATER names mean NOT played; it only replays entry.id; a planted literal play elsewhere still reds both",
+  "ref": "#948",
+  "revert": "drop the THEATER_LIST const in both test files"
  }
 ]
