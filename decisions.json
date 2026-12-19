@@ -5768,5 +5768,15 @@
   "why": "gate green 20694/0, isolated 11/11; builds web 2770603 linux 2770243 windows 2770281 read back identical",
   "ref": "#940 #936 #937 #939 #938",
   "revert": "revert main to 73b0ab201 and re-tag"
+ },
+ {
+  "date": "2026-12-18 19:03",
+  "lane": "cowir-story",
+  "area": "quests",
+  "decision": "TallyWall's idle read says thirty-eight once the party has added its mark",
+  "value": "MARKED_LINE/COUNT_LINE + _has_our_mark()",
+  "why": "the wall kept saying thirty-seven after the player's chosen 38th mark",
+  "ref": "lane/story-the-wall-counts-thirty-eight @ c40163e24",
+  "revert": "restore the literal thirty-seven _toast in TallyWall._examine"
  }
 ]
