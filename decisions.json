@@ -5928,5 +5928,15 @@
   "why": "two guards skip that file because its scene names are exclusions; a literal play there would hide real wiring",
   "ref": "#953",
   "revert": "delete test_the_theater_plays_no_scene_by_name"
+ },
+ {
+  "date": "2026-12-19 01:31",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "ready_check: unpushed tip is a finding",
+  "value": "NO REMOTE BRANCH now sets exit 1 + FINDING (was informational, exit 0)",
+  "why": ".923 queue posts named battle a30323a3e / overworld 8af9f4e8e that were on no origin branch; the fold cannot fetch those",
+  "ref": "selftest 19/19; all tools 11/11; probe on local 0b51d7a92 EC 1",
+  "revert": "restore the informational else branch"
  }
 ]
