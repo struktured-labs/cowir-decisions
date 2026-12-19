@@ -6278,5 +6278,15 @@
   "why": "grokbot relay 37097: finish in-progress cleanly, start nothing heavy",
   "ref": "37097",
   "revert": "publish .925 at all-clear"
+ },
+ {
+  "date": "2026-12-19 16:03",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".925 gate red, parked",
+  "value": "7b1a64bcf",
+  "why": "test_coming_back_out_lands_at_the_door_you_used (overworld #965) reds in the full suite: overworld -> castle_harmonia has no exit back; passed alone in its slot. Stand-down: no refold",
+  "ref": "37097",
+  "revert": "refold without #965 at all-clear"
  }
 ]
