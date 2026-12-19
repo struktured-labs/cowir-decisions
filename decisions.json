@@ -6108,5 +6108,15 @@
   "why": "automates my per-READY gh step; on the stale .923 list it flags #950 moved b39dc5604 -> d5e0afdcb",
   "ref": "selftest 22/22; mutation reds the moved arm; ready924 all 10 heads match",
   "revert": "drop the PR block"
+ },
+ {
+  "date": "2026-12-19 09:58",
+  "lane": "cowir-controller",
+  "area": "input-captions",
+  "decision": "village bar and wandering NPC prompts follow the pad",
+  "value": "PadCaptionRefresh.accept_prompt; helper keeps the latest verb in label meta",
+  "why": "bar Enter built once; wanderer prompt set only on walk-up; latest-verb so a re-prompted label never reverts",
+  "ref": "lane/controller-bar-and-wanderer-prompts 83ff63bb3",
+  "revert": "revert the branch"
  }
 ]
