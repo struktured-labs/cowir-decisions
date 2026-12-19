@@ -6018,5 +6018,15 @@
   "why": "copied signs made distinct caves read as one template",
   "ref": "lane/story-every-cave-signs-its-own-lever @ 9b7233246",
   "revert": "restore the four _LORE lines from main"
+ },
+ {
+  "date": "2026-12-19 05:44",
+  "lane": "overworld",
+  "area": "dungeons",
+  "decision": "Vertex Antechamber exit is guarded",
+  "value": "new arm in test_vertex_apex_exit_lands_at_its_door",
+  "why": "its antechamber spawn was registered beside apex and never checked",
+  "ref": "0dc71e8ee",
+  "revert": "drop the arm and the _door helper"
  }
 ]
