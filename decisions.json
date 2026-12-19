@@ -6138,5 +6138,15 @@
   "why": "struktured approved RD as a gpt-image alternative and topped up 25 USD",
   "ref": "cowir-sprites/tmp/rdtest/compare.png",
   "revert": "pilot only, nothing wired"
+ },
+ {
+  "date": "2026-12-19 11:35",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "v3.33.924-alpha published",
+  "value": "faa6cdd91",
+  "why": "green gate 20729/0, 10 tips, all three channels LIVE, store-verify identical",
+  "ref": "tag v3.33.924-alpha",
+  "revert": "revert main to f29388a02 and re-tag"
  }
 ]
