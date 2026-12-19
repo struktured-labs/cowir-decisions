@@ -6088,5 +6088,15 @@
   "why": "a captured freed sprite logs an engine error per call (113 in his .922 log); behaviour unchanged",
   "ref": "lane/battle-a-hitstop-outlives-its-sprite 2397883b0",
   "revert": "restore the attacker_sprite capture"
+ },
+ {
+  "date": "2026-12-19 08:28",
+  "lane": "overworld",
+  "area": "dungeons",
+  "decision": "W1 cave exits guarded at runtime",
+  "value": "new test_a_w1_cave_exit_lands_at_its_own_door, 7 exits derived",
+  "why": "W1 exits had only source-text pins; Mode 7 doors overlap neighbours",
+  "ref": "e00ef3eeb",
+  "revert": "delete the test file"
  }
 ]
