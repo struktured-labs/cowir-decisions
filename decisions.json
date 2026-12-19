@@ -5878,5 +5878,15 @@
   "why": "its NOT_IN_THEATER names mean NOT played; it only replays entry.id; a planted literal play elsewhere still reds both",
   "ref": "#948",
   "revert": "drop the THEATER_LIST const in both test files"
+ },
+ {
+  "date": "2026-12-18 23:54",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "rat king squeak lines",
+  "value": "word cut from carrier take",
+  "why": "one-word Chatterbox takes heard as 'Sawaso Yaga!'/'Cake Eek'; carrier-sentence cut heard as Squeak./Squeak!",
+  "ref": "lane/sfx-tick-923 b39dc5604",
+  "revert": "git revert b39dc5604"
  }
 ]
