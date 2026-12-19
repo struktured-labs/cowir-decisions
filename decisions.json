@@ -5808,5 +5808,15 @@
   "why": "with the refit removed every real description still fits at 0.8 and 2.0 (fullest bite 312/316 px), so it is an unreached backstop; removal changes nothing visible",
   "ref": "#945 6084c5390",
   "revert": "delete the test file"
+ },
+ {
+  "date": "2026-12-18 19:37",
+  "lane": "cowir-overworld",
+  "area": "dungeons",
+  "decision": "a bossless last floor is not a boss room",
+  "value": "escape-item refusal and is_boss_floor both require a boss_id",
+  "why": "the tunnels' floor 2 refused Coward's Clause forever and never ran its authored encounters",
+  "ref": "lane/overworld-a-bossless-floor-is-not-a-boss-room ab3472168",
+  "revert": "drop the boss_id clauses"
  }
 ]
