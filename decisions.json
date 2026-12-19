@@ -5978,5 +5978,15 @@
   "why": "pure squeaks play rat_king_squeak (12-05 ruling), clips never play; re-take was wrong, audit was the defect",
   "ref": "#950 d2c72c2f6",
   "revert": "git revert d2c72c2f6"
+ },
+ {
+  "date": "2026-12-19 03:37",
+  "lane": "cowir-controller",
+  "area": "input-captions",
+  "decision": "exploration prop prompts re-derive per pad via one helper",
+  "value": "PadCaptionRefresh.accept_prompt(label, verb); stacked on lane/controller-locked-door-prompt",
+  "why": "9 props froze the confirm glyph in _ready; one helper instead of 9 copies; derived test covers every _indicator prop incl. the 2 classes on the same branch",
+  "ref": "lane/controller-locked-door-prompt 32b6fde89",
+  "revert": "revert the top commit; props go back to a once-built caption"
  }
 ]
