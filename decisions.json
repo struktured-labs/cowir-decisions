@@ -6118,5 +6118,15 @@
   "why": "bar Enter built once; wanderer prompt set only on walk-up; latest-verb so a re-prompted label never reverts",
   "ref": "lane/controller-bar-and-wanderer-prompts 83ff63bb3",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-19 10:25",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "recast refuses SFX-routed lines",
+  "value": "refuse_sfx_recast in --recast",
+  "why": "a squeak line plays rat_king_squeak, never its clip; re-taking one red .923",
+  "ref": "07b0bdaa5",
+  "revert": "revert 07b0bdaa5"
  }
 ]
