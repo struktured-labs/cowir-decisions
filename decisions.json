@@ -5828,5 +5828,15 @@
   "why": "their own lines stayed the silent pre-quest waiting after the word was given",
   "ref": "lane/story-the-shopkeeper-after-the-word @ 03a5cf293",
   "revert": "remove idle_after_complete from world6_the_last_thing.json"
+ },
+ {
+  "date": "2026-12-18 20:53",
+  "lane": "cowir-cutscenes",
+  "area": "theater",
+  "decision": "leave out unplayable boss intros",
+  "value": "8 KNOWN_PLANNED_INTROS in NOT_IN_THEATER",
+  "why": "they were forever-locked rows; the unlocked count could never reach its total",
+  "ref": "#948 34162f16c",
+  "revert": "drop the 8 entries from NOT_IN_THEATER"
  }
 ]
