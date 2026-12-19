@@ -5908,5 +5908,15 @@
   "why": "struktured directly, 2026-12-19: consider it a gpt2 image alternative",
   "ref": "user msg 2026-12-19",
   "revert": "drop it from the allowed list"
+ },
+ {
+  "date": "2026-12-19 00:29",
+  "lane": "overworld",
+  "area": "dungeons",
+  "decision": "exit-door guard covers all 5 W2-W6 masterite dungeons",
+  "value": "+Suburban Underground, +Null Chamber",
+  "why": "they returned to their doors but nothing checked it; a later spawn edit would go unseen",
+  "ref": "PR #952 @ 363b4301f",
+  "revert": "drop the two CASES entries and their two test functions"
  }
 ]
