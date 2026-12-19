@@ -6248,5 +6248,15 @@
   "why": "struktured ruled separate AI file; Leo's goblin.png untouched; hit re-done after adhoc review (no baked sparks)",
   "ref": "lane/sprites-goblin-flinches-and-falls",
   "revert": "drop the hit/dead path keys in the goblin manifest row"
+ },
+ {
+  "date": "2026-12-19 14:52",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "pyrroth seed/whisper_score stored as text -> numbers; --audit lists NOT A NUMBER",
+  "value": "26 entries, 52 fields; null seed legal (ElevenLabs)",
+  "why": "one-off writer 9997c9f56 left strings; nothing flagged it",
+  "ref": "#970 75cb325a7",
+  "revert": "git revert 75cb325a7"
  }
 ]
