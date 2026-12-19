@@ -6208,5 +6208,15 @@
   "why": "the panel printed raw trigger tokens and gave no reason a proposal was held",
   "ref": "PR @ 7e0a2393a",
   "revert": "revert RebalanceDaemon format_for_review and held_because"
+ },
+ {
+  "date": "2026-12-19 13:35",
+  "lane": "cowir-cutscenes",
+  "area": "theater",
+  "decision": "leave out a scene only the completion map names",
+  "value": "world3_tempo_defeat in NOT_IN_THEATER",
+  "why": "no gate returns it, so its row never unlocks; truth arm reds when src or data names it outside the map",
+  "ref": "lane/cutscenes-the-theater-leaves-out-a-dormant-aftermath",
+  "revert": "drop the entry and the arm"
  }
 ]
