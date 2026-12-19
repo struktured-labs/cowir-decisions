@@ -5938,5 +5938,15 @@
   "why": ".923 queue posts named battle a30323a3e / overworld 8af9f4e8e that were on no origin branch; the fold cannot fetch those",
   "ref": "selftest 19/19; all tools 11/11; probe on local 0b51d7a92 EC 1",
   "revert": "restore the informational else branch"
+ },
+ {
+  "date": "2026-12-19 01:37",
+  "lane": "cowir-controller",
+  "area": "input-captions",
+  "decision": "examine and locked-door prompts derive the button per pad",
+  "value": "QuestExaminePoint/LockedDoorFlavor.indicator_verb + PadCaptionRefresh",
+  "why": "5 call sites froze the ui_accept glyph at map load; a pad change left the old device's button",
+  "ref": "lane/controller-locked-door-prompt d16ffc7df",
+  "revert": "revert the branch; callers go back to indicator_text with a frozen hint"
  }
 ]
