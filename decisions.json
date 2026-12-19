@@ -5958,5 +5958,15 @@
   "why": "a drain's victim lost MP with nothing on screen while the caster's gain popped; a loss deserves the same visibility as the gain",
   "ref": "lane/battle-a-drained-target-shows-its-loss 7778e8d95",
   "revert": "drop the mp_drained emit in BattleManager"
+ },
+ {
+  "date": "2026-12-19 02:13",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "sfx #950 dropped from .923",
+  "value": "b39dc5604",
+  "why": "gate red: its spoken 'Squeak.' fields reverse the 2026-12-05 rat-squeak-as-SFX fix (test_a_rat_squeak_plays_as_sfx_not_voice)",
+  "ref": "GATE .923 red 36764",
+  "revert": "re-add sfx tip to the queue and refold"
  }
 ]
