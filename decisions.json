@@ -5778,5 +5778,15 @@
   "why": "the wall kept saying thirty-seven after the player's chosen 38th mark",
   "ref": "lane/story-the-wall-counts-thirty-eight @ c40163e24",
   "revert": "restore the literal thirty-seven _toast in TallyWall._examine"
+ },
+ {
+  "date": "2026-12-18 19:07",
+  "lane": "cowir-controller",
+  "area": "save-crystal",
+  "decision": "save crystal prompt re-derives on a pad change",
+  "value": "PadCaptionRefresh in place",
+  "why": "derived only at map load and after a save; named the old device",
+  "ref": "lane/controller-save-crystal-prompt@28ce43ea4",
+  "revert": "revert 28ce43ea4"
  }
 ]
