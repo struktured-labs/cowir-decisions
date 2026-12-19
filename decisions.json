@@ -6188,5 +6188,15 @@
   "why": "exit spawns and doors live in different files; Mode 7 doors overlap",
   "ref": "e8cf89947",
   "revert": "delete the test file"
+ },
+ {
+  "date": "2026-12-19 12:49",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "mage 0282/0289 retake",
+  "value": "re-took both for story's rewritten in_progress lines",
+  "why": "old lines quoted what a later step finds; same p254 voice, old takes local",
+  "ref": "fd7711c7b",
+  "revert": "drop fd7711c7b"
  }
 ]
