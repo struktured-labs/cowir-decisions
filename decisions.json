@@ -5948,5 +5948,15 @@
   "why": "5 call sites froze the ui_accept glyph at map load; a pad change left the old device's button",
   "ref": "lane/controller-locked-door-prompt d16ffc7df",
   "revert": "revert the branch; callers go back to indicator_text with a frozen hint"
+ },
+ {
+  "date": "2026-12-19 02:02",
+  "lane": "cowir-battle",
+  "area": "battle-ui",
+  "decision": "a drained target shows its MP loss",
+  "value": "-N MP popup, MP colour, no heal bounce, on the victim beside the caster's +N MP",
+  "why": "a drain's victim lost MP with nothing on screen while the caster's gain popped; a loss deserves the same visibility as the gain",
+  "ref": "lane/battle-a-drained-target-shows-its-loss 7778e8d95",
+  "revert": "drop the mp_drained emit in BattleManager"
  }
 ]
