@@ -5838,5 +5838,15 @@
   "why": "they were forever-locked rows; the unlocked count could never reach its total",
   "ref": "#948 34162f16c",
   "revert": "drop the 8 entries from NOT_IN_THEATER"
+ },
+ {
+  "date": "2026-12-18 21:15",
+  "lane": "cowir-battle",
+  "area": "balance",
+  "decision": "an MP drain is a transfer",
+  "value": "target loses min(drain_mp, its MP); caster gains exactly that",
+  "why": "data_drain/memory_drain/masterite_mana_drain text and the battle log all say MP is drained FROM the target, which kept every point; a target with no MP now gives nothing",
+  "ref": "lane/battle-a-drain-takes-what-it-gives",
+  "revert": "drop the target.current_mp lines and mp_drained_from's cap in both engines"
  }
 ]
