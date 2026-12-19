@@ -6268,5 +6268,15 @@
   "why": "Turbo was drawn on the west circle (index 2) while GameLoop toggles turbo on JOY_BUTTON_Y = index 3 north",
   "ref": "lane/controller-turbo-label-on-its-button 8c1544429",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-19 15:40",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "stand-down for his stream",
+  "value": ".925 gate finishes; publish held",
+  "why": "grokbot relay 37097: finish in-progress cleanly, start nothing heavy",
+  "ref": "37097",
+  "revert": "publish .925 at all-clear"
  }
 ]
