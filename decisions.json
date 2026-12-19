@@ -6228,5 +6228,15 @@
   "why": "own 23/23, main reds 3/3 by name, 45 nb 218/218, guards EC0",
   "ref": "draft PR",
   "revert": "revert the PR"
+ },
+ {
+  "date": "2026-12-19 14:17",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "voltharion big_hit_0 retake + recast writes whisper_score",
+  "value": "re-took Ow-ow-ow! (heard 3/3); whisper_score is a recast field",
+  "why": "heard Ow. Ow. at 0.77; recast left a stale 0.8 score on the new take",
+  "ref": "7c07b1d17",
+  "revert": "revert 7c07b1d17"
  }
 ]
