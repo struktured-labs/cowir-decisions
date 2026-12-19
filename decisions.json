@@ -6008,5 +6008,15 @@
   "why": "no completion flag, so GameLoop skips them and the rows never unlock; truth arm reds once one is wired",
   "ref": "lane/cutscenes-the-theater-leaves-out-unwired-epilogues",
   "revert": "drop the 4 entries and the arm"
+ },
+ {
+  "date": "2026-12-19 05:36",
+  "lane": "cowir-story",
+  "area": "text",
+  "decision": "Dragon-cave lore signs are unique per cave and floor",
+  "value": "4 signs rewritten (Lightning f3/f4, Shadow f4, Ice f2); Fire keeps the originals",
+  "why": "copied signs made distinct caves read as one template",
+  "ref": "lane/story-every-cave-signs-its-own-lever @ 9b7233246",
+  "revert": "restore the four _LORE lines from main"
  }
 ]
