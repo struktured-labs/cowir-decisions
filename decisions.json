@@ -5798,5 +5798,15 @@
   "why": "45+13 renders failed; a cut of an accepted take is the same voice and Whisper hears it right; TOCK not cleared by CMUdict",
   "ref": "997cd9230",
   "revert": "drop the _32 key and ogg"
+ },
+ {
+  "date": "2026-12-18 19:22",
+  "lane": "cowir-battle",
+  "area": "ui",
+  "decision": "AbilityZoomCard._refit_description kept; sweep guards the outcome",
+  "value": "keep the refit, add the every-description sweep",
+  "why": "with the refit removed every real description still fits at 0.8 and 2.0 (fullest bite 312/316 px), so it is an unreached backstop; removal changes nothing visible",
+  "ref": "#945 6084c5390",
+  "revert": "delete the test file"
  }
 ]
