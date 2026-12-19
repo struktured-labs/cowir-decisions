@@ -5988,5 +5988,15 @@
   "why": "9 props froze the confirm glyph in _ready; one helper instead of 9 copies; derived test covers every _indicator prop incl. the 2 classes on the same branch",
   "ref": "lane/controller-locked-door-prompt 32b6fde89",
   "revert": "revert the top commit; props go back to a once-built caption"
+ },
+ {
+  "date": "2026-12-19 04:47",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "v3.33.923-alpha published",
+  "value": "f29388a02",
+  "why": "green gate 20710/0 after dropping sfx #950; all three channels LIVE, store-verify identical",
+  "ref": "tag v3.33.923-alpha",
+  "revert": "revert main to 935dd8e42 and re-tag"
  }
 ]
