@@ -6238,5 +6238,15 @@
   "why": "heard Ow. Ow. at 0.77; recast left a stale 0.8 score on the new take",
   "ref": "7c07b1d17",
   "revert": "revert 7c07b1d17"
+ },
+ {
+  "date": "2026-12-19 14:20",
+  "lane": "cowir-sprites",
+  "area": "sprites",
+  "decision": "goblin hit/dead ship as separate T1 file goblin_reactions.png",
+  "value": "6b04234fd",
+  "why": "struktured ruled separate AI file; Leo's goblin.png untouched; hit re-done after adhoc review (no baked sparks)",
+  "ref": "lane/sprites-goblin-flinches-and-falls",
+  "revert": "drop the hit/dead path keys in the goblin manifest row"
  }
 ]
