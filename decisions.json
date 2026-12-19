@@ -6168,5 +6168,15 @@
   "why": "the wall plays in_progress at step 2, before the scholar names the overdue book",
   "ref": "lane/story-the-wall-hints-before-the-book @ b19679b0a",
   "revert": "restore main's in_progress line and hero_line_mage_0280 clip + manifest entry together"
+ },
+ {
+  "date": "2026-12-19 12:30",
+  "lane": "cowir-controller",
+  "area": "input-captions",
+  "decision": "NPC lines resolve control tokens when spoken",
+  "value": "OverworldNPC passes each static/quest line through TutorialHints.resolve_tokens; Temporal says {confirm}",
+  "why": "his portal line froze the confirm glyph at village load; one shared resolver rather than per-NPC hint_for_action",
+  "ref": "lane/controller-npc-lines-name-the-live-button badffceb0",
+  "revert": "revert the branch"
  }
 ]
