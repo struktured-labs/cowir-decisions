@@ -5918,5 +5918,15 @@
   "why": "they returned to their doors but nothing checked it; a later spawn edit would go unseen",
   "ref": "PR #952 @ 363b4301f",
   "revert": "drop the two CASES entries and their two test functions"
+ },
+ {
+  "date": "2026-12-19 01:00",
+  "lane": "cowir-cutscenes",
+  "area": "theater",
+  "decision": "pin the Theater's play calls",
+  "value": "only entry.id may be played from CutsceneGallery.gd",
+  "why": "two guards skip that file because its scene names are exclusions; a literal play there would hide real wiring",
+  "ref": "#953",
+  "revert": "delete test_the_theater_plays_no_scene_by_name"
  }
 ]
