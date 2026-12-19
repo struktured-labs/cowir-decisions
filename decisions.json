@@ -6038,5 +6038,15 @@
   "why": "own 20/20, main reds 11 by name, mutation reds 9 by name, 176 nb 957/958, guards EC0",
   "ref": "#957",
   "revert": "revert #957"
+ },
+ {
+  "date": "2026-12-19 07:07",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "voice_pr_check lists tests to run",
+  "value": "RUN note per test file naming a changed/replaced/removed clip key (informational)",
+  "why": ".923 sfx #950 went red on test_a_rat_squeak_plays_as_sfx_not_voice, which names both keys; my git audit said CLEAN",
+  "ref": "selftest 18/18; on b39dc5604 it names exactly that guard",
+  "revert": "drop the RUN block"
  }
 ]
