@@ -6148,5 +6148,15 @@
   "why": "green gate 20729/0, 10 tips, all three channels LIVE, store-verify identical",
   "ref": "tag v3.33.924-alpha",
   "revert": "revert main to f29388a02 and re-tag"
+ },
+ {
+  "date": "2026-12-19 11:37",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "sprites goblin b27f02bf2 held",
+  "value": "not queued",
+  "why": "it appends AI frames into Leo's T2 artist PNG goblin.png and keeps the row T2; artist PNGs are never modified",
+  "ref": "36986",
+  "revert": "queue the tip as-is"
  }
 ]
