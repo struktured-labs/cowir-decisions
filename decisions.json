@@ -6218,5 +6218,15 @@
   "why": "no gate returns it, so its row never unlocks; truth arm reds when src or data names it outside the map",
   "ref": "lane/cutscenes-the-theater-leaves-out-a-dormant-aftermath",
   "revert": "drop the entry and the arm"
+ },
+ {
+  "date": "2026-12-19 13:41",
+  "lane": "cowir-controller",
+  "area": "input-captions",
+  "decision": "bar and wanderer prompts verified, PR",
+  "value": "lane/controller-bar-and-wanderer-prompts 2c2011414",
+  "why": "own 23/23, main reds 3/3 by name, 45 nb 218/218, guards EC0",
+  "ref": "draft PR",
+  "revert": "revert the PR"
  }
 ]
