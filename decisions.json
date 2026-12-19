@@ -6098,5 +6098,15 @@
   "why": "W1 exits had only source-text pins; Mode 7 doors overlap neighbours",
   "ref": "e00ef3eeb",
   "revert": "delete the test file"
+ },
+ {
+  "date": "2026-12-19 09:29",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "ready_check checks the PR head",
+  "value": "a #NNN in the list note: gh pr view NNN head must equal the listed sha (finding if moved; UNCHECKED if gh fails; READY_GH=none skips)",
+  "why": "automates my per-READY gh step; on the stale .923 list it flags #950 moved b39dc5604 -> d5e0afdcb",
+  "ref": "selftest 22/22; mutation reds the moved arm; ready924 all 10 heads match",
+  "revert": "drop the PR block"
  }
 ]
