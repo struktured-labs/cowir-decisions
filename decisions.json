@@ -6128,5 +6128,15 @@
   "why": "a squeak line plays rat_king_squeak, never its clip; re-taking one red .923",
   "ref": "07b0bdaa5",
   "revert": "revert 07b0bdaa5"
+ },
+ {
+  "date": "2026-12-19 10:50",
+  "lane": "sprites",
+  "area": "retrodiffusion-pilot",
+  "decision": "RD Pro edit mode passes reaction poses that gpt-image failed",
+  "value": "goblin: 8 imgs, 1.28 USD; edit-mode hit 2/2 and dead 2/2 upright, on-model, artist palette",
+  "why": "struktured approved RD as a gpt-image alternative and topped up 25 USD",
+  "ref": "cowir-sprites/tmp/rdtest/compare.png",
+  "revert": "pilot only, nothing wired"
  }
 ]
