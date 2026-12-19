@@ -6258,5 +6258,15 @@
   "why": "one-off writer 9997c9f56 left strings; nothing flagged it",
   "ref": "#970 75cb325a7",
   "revert": "git revert 75cb325a7"
+ },
+ {
+  "date": "2026-12-19 15:16",
+  "lane": "cowir-controller",
+  "area": "input-captions",
+  "decision": "grind legend Turbo label moved to the north circle",
+  "value": "ControllerOverlay.FACE_BUTTON map; Turbo placed via face_id_for(JOY_BUTTON_Y)",
+  "why": "Turbo was drawn on the west circle (index 2) while GameLoop toggles turbo on JOY_BUTTON_Y = index 3 north",
+  "ref": "lane/controller-turbo-label-on-its-button 8c1544429",
+  "revert": "revert the branch"
  }
 ]
