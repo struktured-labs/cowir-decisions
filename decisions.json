@@ -6198,5 +6198,15 @@
   "why": "old lines quoted what a later step finds; same p254 voice, old takes local",
   "ref": "fd7711c7b",
   "revert": "drop fd7711c7b"
+ },
+ {
+  "date": "2026-12-19 13:12",
+  "lane": "cowir-ai",
+  "area": "rebalance",
+  "decision": "held proposals say why they wait",
+  "value": "Came from: <player word>; Waiting for you because <gate reason>",
+  "why": "the panel printed raw trigger tokens and gave no reason a proposal was held",
+  "ref": "PR @ 7e0a2393a",
+  "revert": "revert RebalanceDaemon format_for_review and held_because"
  }
 ]
