@@ -6048,5 +6048,15 @@
   "why": ".923 sfx #950 went red on test_a_rat_squeak_plays_as_sfx_not_voice, which names both keys; my git audit said CLEAN",
   "ref": "selftest 18/18; on b39dc5604 it names exactly that guard",
   "revert": "drop the RUN block"
+ },
+ {
+  "date": "2026-12-19 07:38",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "rat king victory bark",
+  "value": "trim stray 'Yo!' syllable",
+  "why": "clip played a loud second syllable after the word; ends in silence at 0.68s",
+  "ref": "lane/sfx-victory-without-yo 87bdd234d",
+  "revert": "git revert 87bdd234d"
  }
 ]
