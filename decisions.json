@@ -5888,5 +5888,15 @@
   "why": "one-word Chatterbox takes heard as 'Sawaso Yaga!'/'Cake Eek'; carrier-sentence cut heard as Squeak./Squeak!",
   "ref": "lane/sfx-tick-923 b39dc5604",
   "revert": "git revert b39dc5604"
+ },
+ {
+  "date": "2026-12-18 23:55",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "voice_pr_check prices replaced .ogg",
+  "value": "web net includes size change of M .ogg at the tier",
+  "why": "deploy 36709: replace-only PR read +0 B; sfx b39dc5604 now +511 B vs deploy's hand ~0.5 KB",
+  "ref": "tools/voice_pr_check.py selftest 16/16; mutation reds the new arm",
+  "revert": "drop the swapped block"
  }
 ]
