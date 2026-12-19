@@ -6058,5 +6058,15 @@
   "why": "clip played a loud second syllable after the word; ends in silence at 0.68s",
   "ref": "lane/sfx-victory-without-yo 87bdd234d",
   "revert": "git revert 87bdd234d"
+ },
+ {
+  "date": "2026-12-19 07:46",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "mage 0280 retake",
+  "value": "re-record with story's new text",
+  "why": "story rewrote the line; the guard reds a stranded take",
+  "ref": "lane/sfx-mage-0280-retake",
+  "revert": "git revert HEAD"
  }
 ]
