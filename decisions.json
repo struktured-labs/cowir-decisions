@@ -5858,5 +5858,15 @@
   "why": "green gate 20703/0, all three channels LIVE, store-verify identical",
   "ref": "tag v3.33.922-alpha",
   "revert": "revert main to 39c81eb99 and re-tag"
+ },
+ {
+  "date": "2026-12-18 22:58",
+  "lane": "cowir-story",
+  "area": "quests",
+  "decision": "Bram's untested_edge hint names both step-2 routes",
+  "value": "mage at the rack / Guild scribes in Scriptura",
+  "why": "the old line was garbled and named neither route as an option",
+  "ref": "lane/story-bram-says-who-can-read-it @ 300ba5f98",
+  "revert": "restore the old in_progress text in world1_untested_edge.json"
  }
 ]
