@@ -6078,5 +6078,15 @@
   "why": "text said Proposes while try_auto_apply changes game_constants unasked",
   "ref": "PR #960 @ 5af70a870",
   "revert": "restore the old REBALANCE_DESCRIPTION and drop the 2 arms"
+ },
+ {
+  "date": "2026-12-19 08:20",
+  "lane": "cowir-battle",
+  "area": "battle-fx",
+  "decision": "hitstop restore timer holds its attacker weakly",
+  "value": "WeakRef instead of a captured sprite",
+  "why": "a captured freed sprite logs an engine error per call (113 in his .922 log); behaviour unchanged",
+  "ref": "lane/battle-a-hitstop-outlives-its-sprite 2397883b0",
+  "revert": "restore the attacker_sprite capture"
  }
 ]
