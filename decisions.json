@@ -6178,5 +6178,15 @@
   "why": "his portal line froze the confirm glyph at village load; one shared resolver rather than per-NPC hint_for_action",
   "ref": "lane/controller-npc-lines-name-the-live-button badffceb0",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-19 12:44",
+  "lane": "overworld",
+  "area": "worlds",
+  "decision": "every world door's return is guarded at runtime",
+  "value": "new test_coming_back_out_lands_at_the_door_you_used, derived from GameLoop's map table",
+  "why": "exit spawns and doors live in different files; Mode 7 doors overlap",
+  "ref": "e8cf89947",
+  "revert": "delete the test file"
  }
 ]
