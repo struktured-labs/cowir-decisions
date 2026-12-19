@@ -5818,5 +5818,15 @@
   "why": "the tunnels' floor 2 refused Coward's Clause forever and never ran its authored encounters",
   "ref": "lane/overworld-a-bossless-floor-is-not-a-boss-room ab3472168",
   "revert": "drop the boss_id clauses"
+ },
+ {
+  "date": "2026-12-18 20:12",
+  "lane": "cowir-story",
+  "area": "quests",
+  "decision": "Vertex Shopkeeper speaks idle_after_complete after The Last Thing",
+  "value": "3 lines on last_shopkeeper_w6",
+  "why": "their own lines stayed the silent pre-quest waiting after the word was given",
+  "ref": "lane/story-the-shopkeeper-after-the-word @ 03a5cf293",
+  "revert": "remove idle_after_complete from world6_the_last_thing.json"
  }
 ]
