@@ -6068,5 +6068,15 @@
   "why": "story rewrote the line; the guard reds a stranded take",
   "ref": "lane/sfx-mage-0280-retake",
   "revert": "git revert HEAD"
+ },
+ {
+  "date": "2026-12-19 07:52",
+  "lane": "cowir-ai",
+  "area": "settings",
+  "decision": "Auto-Rebalance description says small nudges auto-apply",
+  "value": "Retunes difficulty itself: small confident nudges after wipes/boss wins apply at once; bigger, level-up and new-area ones wait for review",
+  "why": "text said Proposes while try_auto_apply changes game_constants unasked",
+  "ref": "PR #960 @ 5af70a870",
+  "revert": "restore the old REBALANCE_DESCRIPTION and drop the 2 arms"
  }
 ]
