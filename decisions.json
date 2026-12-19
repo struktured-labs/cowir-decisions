@@ -5788,5 +5788,15 @@
   "why": "derived only at map load and after a save; named the old device",
   "ref": "lane/controller-save-crystal-prompt@28ce43ea4",
   "revert": "revert 28ce43ea4"
+ },
+ {
+  "date": "2026-12-18 19:11",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "voice a failed one-word line by cutting it from the same voice's clean take",
+  "value": "_32 No. cut from _05; TICK/TOCK left as text (TOCK heard Talk)",
+  "why": "45+13 renders failed; a cut of an accepted take is the same voice and Whisper hears it right; TOCK not cleared by CMUdict",
+  "ref": "997cd9230",
+  "revert": "drop the _32 key and ogg"
  }
 ]
