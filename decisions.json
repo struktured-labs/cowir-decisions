@@ -6298,5 +6298,15 @@
   "why": "every clean re-take read VERDICT FINDINGS (deploy 36709); spoken kept as a finding because .923 went red on it",
   "ref": "selftest 20/20, mutation reds; known answers: #959 CLEAN, b39dc5604 + #969 FINDINGS on spoken, 08db952 FINDINGS on line",
   "revert": "restore all-changed-are-findings"
+ },
+ {
+  "date": "2026-12-19 21:42",
+  "lane": "cowir-controller",
+  "area": "input-captions",
+  "decision": "grind legend Exit/Pause follow the bound button",
+  "value": "ControllerOverlay.action_id + set_context_source; GameLoop passes the builder",
+  "why": "grind acts on rebindable ui_cancel/battle_toggle_auto; legend pinned physical south/Select",
+  "ref": "lane/controller-grind-legend-follows-a-rebind 0bc783961",
+  "revert": "revert the branch"
  }
 ]
