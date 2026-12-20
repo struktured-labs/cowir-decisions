@@ -6368,5 +6368,15 @@
   "why": "I did this by hand at every FOLD START .919-.925",
   "ref": "selftest 6/6; known answers: .924/.925 CLEAN; .923 refold vs the 5-tip syn names the 2 sfx files; all tools 12/12",
   "revert": "delete tools/fold_vs_syn.sh"
+ },
+ {
+  "date": "2026-12-20 14:10",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "ready_check notes added unscaled fonts",
+  "value": "UNSCALED FONT note per tip for each + line add_theme_font_size_override(\"font_size\", <int>) in src (candidate, exit unchanged)",
+  "why": "Text Size lane: catch a new literal font size at READY, not after it ships; 9 queued .926/.927 UI branches add none (unscaled_fonts diff vs main, control v3.33.880 differs by 2)",
+  "ref": "selftest 26/26; known answer 362baff8a names AutobattleGridEditor.gd x1; all tools 12/12",
+  "revert": "drop the uf block"
  }
 ]
