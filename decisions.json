@@ -6388,5 +6388,15 @@
   "why": "a key-name grep misses tests that pin what a clip says by quoting it",
   "ref": "selftest 21/21; mutation reds the new arm; real re-takes unchanged (no stale quotes)",
   "revert": "drop the quoted block"
+ },
+ {
+  "date": "2026-12-20 16:32",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "ready_check flags test state leaks",
+  "value": "STATE LEAK candidate note when a tip adds GameState.game_constants/story_flags[...] = in a test file with no after_each/after_all (informational)",
+  "why": "the .925 red class: catch a test that writes saved state and never restores it at READY time",
+  "ref": "selftest 28/28; names a990218fa (origin of the #972 leak); quiet on #965/#971/#972 and the 13 queued .926/.927 tips; tools 12/12",
+  "revert": "drop the STATE LEAK block"
  }
 ]
