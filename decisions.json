@@ -6308,5 +6308,15 @@
   "why": "grind acts on rebindable ui_cancel/battle_toggle_auto; legend pinned physical south/Select",
   "ref": "lane/controller-grind-legend-follows-a-rebind 0bc783961",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-19 22:07",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "ready_check finds a PR by branch",
+  "value": "no #NNN in the note -> gh pr list --head <branch>: 'PR #N found by branch' or 'NO PR open for <branch>' (informational)",
+  "why": ".925 sprites goblin was READY with no PR and my PR check silently had nothing to read",
+  "ref": "selftest 24/24; mutation reds 2 arms; ready925 names the sprites branch",
+  "revert": "drop the elif branch"
  }
 ]
