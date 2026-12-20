@@ -6408,5 +6408,15 @@
   "why": "set_story_flag is the other direct write; string pins were a false-positive path (3 of 5 sflag hits on main). Field writes left out: 45 files on main, many restore inline",
   "ref": "selftest 30/30; mutation reds both new arms; a990218fa still named; 13 queued tips + #965/#971/#972 quiet; tools 12/12",
   "revert": "revert the awk pattern"
+ },
+ {
+  "date": "2026-12-20 18:03",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "ready_check: PR lookup uses the note's branch",
+  "value": "when a sha heads several branches, look up the PR for the branch the note names, else check each head (was: the first head only)",
+  "why": "fd7711c7b heads both story-casper and sfx-mage-retake; ready_check reported the sfx branch's PR status for story's note",
+  "ref": "selftest 32/32; mutation (first head only) reds both new arms; real case now names the story branch; tools 12/12",
+  "revert": "restore the head -1 lookup"
  }
 ]
