@@ -6398,5 +6398,15 @@
   "why": "the .925 red class: catch a test that writes saved state and never restores it at READY time",
   "ref": "selftest 28/28; names a990218fa (origin of the #972 leak); quiet on #965/#971/#972 and the 13 queued .926/.927 tips; tools 12/12",
   "revert": "drop the STATE LEAK block"
+ },
+ {
+  "date": "2026-12-20 17:03",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "STATE LEAK sees set_story_flag, skips string pins",
+  "value": "ready_check STATE LEAK also matches GameState.set_story_flag( and ignores writes quoted inside a string (source-pin tests)",
+  "why": "set_story_flag is the other direct write; string pins were a false-positive path (3 of 5 sflag hits on main). Field writes left out: 45 files on main, many restore inline",
+  "ref": "selftest 30/30; mutation reds both new arms; a990218fa still named; 13 queued tips + #965/#971/#972 quiet; tools 12/12",
+  "revert": "revert the awk pattern"
  }
 ]
