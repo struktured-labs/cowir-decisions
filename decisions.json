@@ -6348,5 +6348,15 @@
   "why": "both captions were written once per highlight; a mid-battle pad plug left them naming the old button",
   "ref": "lane/controller-the-zoom-captions-follow-the-pad 10aa79f2b",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-20 02:03",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "watch_publish arm: stderr out of the tag test",
+  "value": "ls-remote stderr goes to a file; the tag counts only as a '<sha40> refs/tags/vX-alpha' line",
+  "why": "the arm loop did 2>&1 into $(...) and broke on any non-empty output, so a git warning would arm with no tag (deploy 37162 class)",
+  "ref": "selftest 15/15; old code reds the 2 warning arms; .925 watcher restarted (no snapshot had been taken)",
+  "revert": "restore 2>&1 and -n"
  }
 ]
