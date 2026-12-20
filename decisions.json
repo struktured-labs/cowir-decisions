@@ -6358,5 +6358,15 @@
   "why": "the arm loop did 2>&1 into $(...) and broke on any non-empty output, so a git warning would arm with no tag (deploy 37162 class)",
   "ref": "selftest 15/15; old code reds the 2 warning arms; .925 watcher restarted (no snapshot had been taken)",
   "revert": "restore 2>&1 and -n"
+ },
+ {
+  "date": "2026-12-20 04:09",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "fold_vs_syn.sh",
+  "value": "new tool: FOLD START check that the fold == syn + SEMVER bump only (and version matches/goes up)",
+  "why": "I did this by hand at every FOLD START .919-.925",
+  "ref": "selftest 6/6; known answers: .924/.925 CLEAN; .923 refold vs the 5-tip syn names the 2 sfx files; all tools 12/12",
+  "revert": "delete tools/fold_vs_syn.sh"
  }
 ]
