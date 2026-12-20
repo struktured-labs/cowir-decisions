@@ -6288,5 +6288,15 @@
   "why": "test_coming_back_out_lands_at_the_door_you_used (overworld #965) reds in the full suite: overworld -> castle_harmonia has no exit back; passed alone in its slot. Stand-down: no refold",
   "ref": "37097",
   "revert": "refold without #965 at all-clear"
+ },
+ {
+  "date": "2026-12-19 20:48",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "voice_pr_check: provenance of a re-take is a note",
+  "value": "model/seed/whisper_heard/whisper_score/gain_db/source_sha changes on a key whose .ogg the PR replaces -> RETAKE note; line/text/spoken/file stay findings",
+  "why": "every clean re-take read VERDICT FINDINGS (deploy 36709); spoken kept as a finding because .923 went red on it",
+  "ref": "selftest 20/20, mutation reds; known answers: #959 CLEAN, b39dc5604 + #969 FINDINGS on spoken, 08db952 FINDINGS on line",
+  "revert": "restore all-changed-are-findings"
  }
 ]
