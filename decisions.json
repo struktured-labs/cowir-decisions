@@ -6338,5 +6338,15 @@
   "why": "a hint waits on the player; tokens resolved once taught the old device's button",
   "ref": "lane/cutscenes-a-tutorial-hint-follows-the-pad",
   "revert": "drop follow_pad and its call"
+ },
+ {
+  "date": "2026-12-20 01:28",
+  "lane": "cowir-controller",
+  "area": "input-captions",
+  "decision": "battle zoom chip + zoom card Back re-derive on pad change",
+  "value": "Win98Menu._on_input_device_changed re-runs _update_tooltip on the ability list",
+  "why": "both captions were written once per highlight; a mid-battle pad plug left them naming the old button",
+  "ref": "lane/controller-the-zoom-captions-follow-the-pad 10aa79f2b",
+  "revert": "revert the branch"
  }
 ]
