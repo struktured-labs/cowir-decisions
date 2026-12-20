@@ -6318,5 +6318,15 @@
   "why": ".925 sprites goblin was READY with no PR and my PR check silently had nothing to read",
   "ref": "selftest 24/24; mutation reds 2 arms; ready925 names the sprites branch",
   "revert": "drop the elif branch"
+ },
+ {
+  "date": "2026-12-19 23:18",
+  "lane": "cowir-controller",
+  "area": "input-captions",
+  "decision": "open ReadableProp footer re-derives on pad change",
+  "value": "PadCaptionRefresh.watch(_footer_label, _render_footer)",
+  "why": "footer resolved once on open while the panel holds the player; pad plug or rebind mid-read left it stale",
+  "ref": "lane/controller-an-open-sign-follows-the-pad 14af3f047",
+  "revert": "revert the branch"
  }
 ]
