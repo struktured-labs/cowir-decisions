@@ -6328,5 +6328,15 @@
   "why": "footer resolved once on open while the panel holds the player; pad plug or rebind mid-read left it stale",
   "ref": "lane/controller-an-open-sign-follows-the-pad 14af3f047",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-19 23:52",
+  "lane": "cowir-cutscenes",
+  "area": "tutorial",
+  "decision": "a shown hint follows the pad",
+  "value": "TutorialHint.follow_pad re-resolves its body via PadCaptionRefresh",
+  "why": "a hint waits on the player; tokens resolved once taught the old device's button",
+  "ref": "lane/cutscenes-a-tutorial-hint-follows-the-pad",
+  "revert": "drop follow_pad and its call"
  }
 ]
