@@ -6378,5 +6378,15 @@
   "why": "Text Size lane: catch a new literal font size at READY, not after it ships; 9 queued .926/.927 UI branches add none (unscaled_fonts diff vs main, control v3.33.880 differs by 2)",
   "ref": "selftest 26/26; known answer 362baff8a names AutobattleGridEditor.gd x1; all tools 12/12",
   "revert": "drop the uf block"
+ },
+ {
+  "date": "2026-12-20 14:31",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "voice_pr_check: tests quoting an old line",
+  "value": "RUN note when a test at TIP still quotes a re-taken key's OLD line/spoken (>=12 chars, first 40)",
+  "why": "a key-name grep misses tests that pin what a clip says by quoting it",
+  "ref": "selftest 21/21; mutation reds the new arm; real re-takes unchanged (no stale quotes)",
+  "revert": "drop the quoted block"
  }
 ]
