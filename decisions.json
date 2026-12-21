@@ -6438,5 +6438,15 @@
   "why": "three syns were prebuilt during the hold; at the all-clear they must be proven current, not assumed",
   "ref": "selftest 5/5; tree-compare and MOVED mutations each red their arms; syn925b/926/927 FRESH at 01:10Z; tools 13/13",
   "revert": "delete tools/syn_fresh.sh"
+ },
+ {
+  "date": "2026-12-20 20:34",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "fold_vs_syn names a moved base",
+  "value": "on a FINDING, name main commits (between the syn's base and the fold's own start) that the fold has and the syn lacks: BASE MOVED ... rebuild the syn",
+  "why": "a hotfix landing during the hold would otherwise read as unexplained files beyond the bump",
+  "ref": "selftest 10/10; both mutations (drop the echo; drop the walk past the fold's own merges) red; .923/.924/.925 known answers unchanged with no false BASE MOVED; tools 13/13",
+  "revert": "drop the if-find block"
  }
 ]
