@@ -6428,5 +6428,15 @@
   "why": "fd7711c7b heads story's and sfx's branches; a story push after READY would have been silent (the sfx head satisfied the check)",
   "ref": "selftest 33/33; removing the line reds the new arm; prepared .925b/.926/.927 lists: 0 stale; tools 12/12",
   "revert": "drop the for-w line"
+ },
+ {
+  "date": "2026-12-20 20:04",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "syn_fresh.sh: is a prebuilt syn still current",
+  "value": "new tool: rebuild the list on its base and compare trees with the stored syn; name lane/ labels that moved past their sha",
+  "why": "three syns were prebuilt during the hold; at the all-clear they must be proven current, not assumed",
+  "ref": "selftest 5/5; tree-compare and MOVED mutations each red their arms; syn925b/926/927 FRESH at 01:10Z; tools 13/13",
+  "revert": "delete tools/syn_fresh.sh"
  }
 ]
