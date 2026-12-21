@@ -6418,5 +6418,15 @@
   "why": "fd7711c7b heads both story-casper and sfx-mage-retake; ready_check reported the sfx branch's PR status for story's note",
   "ref": "selftest 32/32; mutation (first head only) reds both new arms; real case now names the story branch; tools 12/12",
   "revert": "restore the head -1 lookup"
+ },
+ {
+  "date": "2026-12-20 19:03",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "ready_check: STALE for the note's branch",
+  "value": "print STALE? when the note names a lane/ branch that has moved past the listed sha, even if another branch still heads it",
+  "why": "fd7711c7b heads story's and sfx's branches; a story push after READY would have been silent (the sfx head satisfied the check)",
+  "ref": "selftest 33/33; removing the line reds the new arm; prepared .925b/.926/.927 lists: 0 stale; tools 12/12",
+  "revert": "drop the for-w line"
  }
 ]
