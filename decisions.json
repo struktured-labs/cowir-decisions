@@ -6678,5 +6678,15 @@
   "why": "they stopped and snapped back up to 43 dB on every loop",
   "ref": "#986 3efd5e8cd",
   "revert": "git checkout 53d80185f -- the track's ogg, and its duration in music_manifest.json"
+ },
+ {
+  "date": "2026-12-22 01:02",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "a reset row in rebalance history does not quote the AI",
+  "value": "status=reset hides the verdict line",
+  "why": "a player reset is stored with verdict no_change; the new wording credited the AI with it",
+  "ref": "lane/ai-a-rebalance-verdict-reads-in-words f46572331",
+  "revert": "revert f46572331"
  }
 ]
