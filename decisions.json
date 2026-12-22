@@ -6908,5 +6908,15 @@
   "why": "the cap is a hard ship rule; #969 had to be swapped by hand",
   "ref": "lane/sfx-a-recast-replaces-an-overlong-bark 0211f7abc",
   "revert": "git revert 0211f7abc"
+ },
+ {
+  "date": "2026-12-22 09:55",
+  "lane": "cowir-overworld",
+  "area": "hud",
+  "decision": "The objective arrow points in the nearest of eight directions",
+  "value": "45 degrees per arrow; pulse fades the whole label",
+  "why": "106 of 360 headings drew the wrong arrow, and it re-themed itself every frame",
+  "ref": "PR #1005 @ 7aebb58ec (not run yet)",
+  "revert": "revert #1005"
  }
 ]
