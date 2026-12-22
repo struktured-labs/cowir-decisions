@@ -6758,5 +6758,15 @@
   "why": "mirror would have rewritten the artist's goblin.png; artist files are never edited",
   "ref": "c9a223306",
   "revert": "revert that commit"
+ },
+ {
+  "date": "2026-12-22 04:03",
+  "lane": "cowir-battle",
+  "area": "battle-menu",
+  "decision": "autobattled turns skip building the command menu",
+  "value": "no menu when autobattle plays the turn",
+  "why": "722 unseen menus in one session, wasted frame time on TV",
+  "ref": "lane/battle-autobattle-opens-no-menu",
+  "revert": "revert the branch"
  }
 ]
