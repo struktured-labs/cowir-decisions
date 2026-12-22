@@ -6448,5 +6448,15 @@
   "why": "a hotfix landing during the hold would otherwise read as unexplained files beyond the bump",
   "ref": "selftest 10/10; both mutations (drop the echo; drop the walk past the fold's own merges) red; .923/.924/.925 known answers unchanged with no false BASE MOVED; tools 13/13",
   "revert": "drop the if-find block"
+ },
+ {
+  "date": "2026-12-21 20:52",
+  "lane": "cowir-main",
+  "area": "android",
+  "decision": "Dynamic Dialogue default OFF on Android",
+  "value": "web OR android",
+  "why": "a TV has no LLM backend; every line would fall back anyway (cowir-ai 37312)",
+  "ref": "37312",
+  "revert": "default it back on for android"
  }
 ]
