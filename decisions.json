@@ -6718,5 +6718,15 @@
   "why": "Leaked castle_harmonia_floor red the .925 gate; resuming on a saved floor is by design",
   "ref": "PR #965 @ 5682d36c6",
   "revert": "drop #965"
+ },
+ {
+  "date": "2026-12-22 01:32",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "rebalance dials shown in words",
+  "value": "XP rate / gold rate / encounter rate",
+  "why": "toast, review and history printed exp_multiplier",
+  "ref": "#987 808019b67",
+  "revert": "revert 808019b67"
  }
 ]
