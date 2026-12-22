@@ -6688,5 +6688,15 @@
   "why": "a player reset is stored with verdict no_change; the new wording credited the AI with it",
   "ref": "lane/ai-a-rebalance-verdict-reads-in-words f46572331",
   "revert": "revert f46572331"
+ },
+ {
+  "date": "2026-12-22 01:03",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "web music 201 moves to .928",
+  "value": "with the loop repairs #986",
+  "why": "web gets the themes and clean loops together; .927 stops waiting on the memory probe",
+  "ref": "37460",
+  "revert": "queue #985 in .927"
  }
 ]
