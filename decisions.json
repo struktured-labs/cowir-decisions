@@ -6868,5 +6868,15 @@
   "why": "closing scene stops the city, villagers never noticed",
   "ref": "393f74710",
   "revert": "revert 393f74710"
+ },
+ {
+  "date": "2026-12-22 08:24",
+  "lane": "controller",
+  "area": "Android TV captions",
+  "decision": "Prompts on Android name the remote's OK and Back; no new route to the field menu",
+  "value": "KeyLabel.tv_remote",
+  "why": "Remote has no X/Z/S/Tab; Back already opens the field menu, which has Settings",
+  "ref": "lane/controller-tv-captions-name-the-remote c9ba4d7b8",
+  "revert": "revert the branch"
  }
 ]
