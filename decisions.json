@@ -6768,5 +6768,15 @@
   "why": "722 unseen menus in one session, wasted frame time on TV",
   "ref": "lane/battle-autobattle-opens-no-menu",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-22 04:28",
+  "lane": "cowir-sfx",
+  "area": "android",
+  "decision": "check_android_audio.sh checks both APK audio tiers in one call",
+  "value": "bands read from deploy_web.sh; both tiers always judged",
+  "why": "two hand-copied commands could drift or be half-run",
+  "ref": "#980 7c8de823f",
+  "revert": "git revert 7c8de823f"
  }
 ]
