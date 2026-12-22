@@ -6738,5 +6738,15 @@
   "why": ".926 slot 5 went red on sfx #969 (2.08 s bark); the guard finds barks through BossBarks so the key grep said no test names it",
   "ref": "selftest 25/25, mutation reds the over-cap arm, 975f91b81 named at 2.08 s, b39dc5604's bark passes at 1.11 s",
   "revert": "drop the BARK_MAX_S block"
+ },
+ {
+  "date": "2026-12-22 03:01",
+  "lane": "cowir-overworld",
+  "area": "android",
+  "decision": "Map tests read the new Android map table",
+  "value": "20 test files re-pinned, 1 new guard",
+  "why": "Codex's on-demand map table red 25 tests that looked for the old preload lines; no game break",
+  "ref": "lane/overworld-android-map-table-pins @ 8f201cf98",
+  "revert": "drop the branch's top two commits"
  }
 ]
