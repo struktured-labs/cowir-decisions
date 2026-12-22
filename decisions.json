@@ -6938,5 +6938,15 @@
   "why": "green gate 20812/0, 21 tips incl. the Android stack, all three channels LIVE, store-verify identical",
   "ref": "tag v3.33.927-alpha",
   "revert": "revert main to 96b3b4fd1 and re-tag"
+ },
+ {
+  "date": "2026-12-22 11:42",
+  "lane": "cowir-battle",
+  "area": "tv-remote",
+  "decision": "with only a TV remote, Right Advances in battle menus; Left stays unused",
+  "value": "Right = Advance",
+  "why": "a remote had no way to Advance; Left as Defer could lose a turn by accident",
+  "ref": "lane/battle-a-tv-remote-can-advance",
+  "revert": "revert the branch"
  }
 ]
