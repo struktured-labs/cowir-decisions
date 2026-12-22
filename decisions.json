@@ -6898,5 +6898,15 @@
   "why": "the Director is gone and they never noticed",
   "ref": "a1721cf89",
   "revert": "revert a1721cf89"
+ },
+ {
+  "date": "2026-12-22 08:59",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "a fitting re-take replaces an over-long boss bark; an over-long re-take is always held",
+  "value": "cap 1.75 s, score >= 0.95",
+  "why": "the cap is a hard ship rule; #969 had to be swapped by hand",
+  "ref": "lane/sfx-a-recast-replaces-an-overlong-bark 0211f7abc",
+  "revert": "git revert 0211f7abc"
  }
 ]
