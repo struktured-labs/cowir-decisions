@@ -6488,5 +6488,15 @@
   "why": "APK is 499 MB, 378 MB of it untiered 96k audio (deploy 37317); a TV gets music above web's 24k",
   "ref": "37317",
   "revert": "ship 96k masters"
+ },
+ {
+  "date": "2026-12-21 20:53",
+  "lane": "cowir-main",
+  "area": "android",
+  "decision": "APK stores .oggvorbisstr uncompressed",
+  "value": "apktool doNotCompress",
+  "why": "deflate saves 5% and forces inflate before seek (deploy 37317)",
+  "ref": "37317",
+  "revert": "drop the doNotCompress entry"
  }
 ]
