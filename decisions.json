@@ -7008,5 +7008,15 @@
   "why": "green gate 20841/0, 9 tips, memory probe cleared, all three channels LIVE, store-verify identical",
   "ref": "tag v3.33.928-alpha",
   "revert": "revert main to f21950d06 and re-tag"
+ },
+ {
+  "date": "2026-12-22 15:33",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "synthetic merges leave the shared git repo alone",
+  "value": "syn_chain, ready_check and audit_tag write throwaway objects to cowir-adhoc/tmp/git_objects; SYN_SHARED=1 opts out",
+  "why": "7,657 unreachable loose objects kept gc --auto restarting on every fetch; part of them were mine",
+  "ref": "shared loose count 7657 before and after a chain + ready_check + fold check; selftests 13/13; both mutations red",
+  "revert": "restore tmp/audit/pre_scratch/*"
  }
 ]
