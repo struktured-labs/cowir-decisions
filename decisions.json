@@ -6778,5 +6778,15 @@
   "why": "two hand-copied commands could drift or be half-run",
   "ref": "#980 7c8de823f",
   "revert": "git revert 7c8de823f"
+ },
+ {
+  "date": "2026-12-22 04:34",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "release order after .927",
+  "value": ".928 Android stack, .929 web music 201 + loops",
+  "why": "Android is his top priority; music's hold (memory probe) moves with it",
+  "ref": "37554",
+  "revert": "swap them"
  }
 ]
