@@ -6538,5 +6538,15 @@
   "why": "her decline line played after the reading was done",
   "ref": "3f70f5761",
   "revert": "drop idle_after_complete from world1_fools_spread.json"
+ },
+ {
+  "date": "2026-12-21 20:55",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "Dynamic Dialogue default off on Android",
+  "value": "LLMContext.dynamic_dialogue_default(): off on web or android, on elsewhere",
+  "why": "cowir-main 37314 ruling: no LLM backend on an Android TV",
+  "ref": "lane/ai-dynamic-dialogue-defaults-off-on-android @ d79d1338e",
+  "revert": "revert d79d1338e"
  }
 ]
