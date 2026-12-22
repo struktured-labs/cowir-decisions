@@ -6948,5 +6948,15 @@
   "why": "a remote had no way to Advance; Left as Defer could lose a turn by accident",
   "ref": "lane/battle-a-tv-remote-can-advance",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-22 12:01",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "FOLD_VERIFIED vouch for 09bdde950",
+  "value": "c9ba4d7b8 [UNVERIFIED] rides in",
+  "why": "its 4 files are blob-identical to #1008 @ 172e7e213, tested green in slot 3 (37712)",
+  "ref": "37716",
+  "revert": "drop #1006"
  }
 ]
