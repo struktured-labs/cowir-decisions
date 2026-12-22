@@ -7118,5 +7118,15 @@
   "why": "The TCL remote registers as three gamepads, so every remote prompt was off in .928",
   "ref": "PR #1026 4fe9115f7",
   "revert": "revert #1026"
+ },
+ {
+  "date": "2026-12-22 18:00",
+  "lane": "sprites",
+  "area": "battle-perf",
+  "decision": "Sprite measurements cached by picture, not texture instance",
+  "value": "path+region+size; pathless textures by weakref",
+  "why": "each battle re-read every sprite's pixels; a reused id could answer for another picture",
+  "ref": "#1029",
+  "revert": "revert #1029"
  }
 ]
