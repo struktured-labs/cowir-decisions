@@ -6838,5 +6838,15 @@
   "why": "the TV app has no internet permission, so those rows lead nowhere",
   "ref": "lane/ai-the-tv-hides-rows-it-cannot-use f1e8d661f",
   "revert": "revert f1e8d661f"
+ },
+ {
+  "date": "2026-12-22 07:28",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "Android TV hides the four LLM switches; web keeps them",
+  "value": "shows_llm_rows() false on Android only",
+  "why": "no internet permission on the TV; web may get a reachable server later",
+  "ref": "#998 af9c1d250",
+  "revert": "revert af9c1d250"
  }
 ]
