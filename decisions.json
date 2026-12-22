@@ -6628,5 +6628,15 @@
   "why": "artist PNGs stay untouched; crop saves 64%, halving would special-case scale/outline on TV (sprites 37414)",
   "ref": "37414",
   "revert": "drop pack_party from build_android_tv.sh"
+ },
+ {
+  "date": "2026-12-21 23:36",
+  "lane": "cowir-story",
+  "area": "dialogue",
+  "decision": "Quest speaker labels match the nameplate",
+  "value": "Quill, Orrery_v5",
+  "why": "one person showed two names",
+  "ref": "0e34fb928",
+  "revert": "revert 0e34fb928"
  }
 ]
