@@ -6548,5 +6548,15 @@
   "why": "cowir-main 37314 ruling: no LLM backend on an Android TV",
   "ref": "lane/ai-dynamic-dialogue-defaults-off-on-android @ d79d1338e",
   "revert": "revert d79d1338e"
+ },
+ {
+  "date": "2026-12-21 20:56",
+  "lane": "cowir-overworld",
+  "area": "mode7",
+  "decision": "Android draws the Mode 7 sky without clouds",
+  "value": "cloud_density 0 when OS.has_feature(android); Mode 7 stays on",
+  "why": "TV frame rate is low; sky noise runs on every sky pixel in 4 presets; cowir-main 37332 asked for this lever, Mode 7 off held until a TV measurement",
+  "ref": "PR #976 @ 66d205d8a",
+  "revert": "set low_end_device default to false"
  }
 ]
