@@ -6888,5 +6888,15 @@
   "why": "a remote's Back cannot be held; one tap must not lose a scene",
   "ref": "lane/cutscenes-back-twice-skips-on-a-tv",
   "revert": "drop remote_back and _on_remote_back"
+ },
+ {
+  "date": "2026-12-22 08:33",
+  "lane": "cowir-story",
+  "area": "dialogue",
+  "decision": "Factory grounds after World 4",
+  "value": "Kessler, Worker #4471, Mara: 4 lines each",
+  "why": "the Director is gone and they never noticed",
+  "ref": "a1721cf89",
+  "revert": "revert a1721cf89"
  }
 ]
