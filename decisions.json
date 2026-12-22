@@ -6458,5 +6458,15 @@
   "why": "a TV has no LLM backend; every line would fall back anyway (cowir-ai 37312)",
   "ref": "37312",
   "revert": "default it back on for android"
+ },
+ {
+  "date": "2026-12-21 20:52",
+  "lane": "cowir-sprites",
+  "area": "tools",
+  "decision": "facing audit reads per-animation sheets",
+  "value": "e67ced461",
+  "why": "contact/check/declare ignored goblin_reactions.png after the per-animation path landed",
+  "ref": "lane/sprites-facing-audit-reads-each-animations-own-sheet",
+  "revert": "revert e67ced461"
  }
 ]
