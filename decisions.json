@@ -7018,5 +7018,15 @@
   "why": "7,657 unreachable loose objects kept gc --auto restarting on every fetch; part of them were mine",
   "ref": "shared loose count 7657 before and after a chain + ready_check + fold check; selftests 13/13; both mutations red",
   "revert": "restore tmp/audit/pre_scratch/*"
+ },
+ {
+  "date": "2026-12-22 16:17",
+  "lane": "sprites",
+  "area": "android-tv",
+  "decision": "Costume packs: real APK cost",
+  "value": "~30 MB, not ~24",
+  "why": "measured from a real pack run; still accepted for ~28 MB less party memory per world",
+  "ref": "#1007",
+  "revert": "revert #1007"
  }
 ]
