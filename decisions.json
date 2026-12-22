@@ -6928,5 +6928,15 @@
   "why": "saves ~28 MB of party texture memory per world; originals stay as fallback",
   "ref": "#1007",
   "revert": "revert #1007"
+ },
+ {
+  "date": "2026-12-22 11:06",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "v3.33.927-alpha published",
+  "value": "f21950d06",
+  "why": "green gate 20812/0, 21 tips incl. the Android stack, all three channels LIVE, store-verify identical",
+  "ref": "tag v3.33.927-alpha",
+  "revert": "revert main to 96b3b4fd1 and re-tag"
  }
 ]
