@@ -6498,5 +6498,15 @@
   "why": "deflate saves 5% and forces inflate before seek (deploy 37317)",
   "ref": "37317",
   "revert": "drop the doNotCompress entry"
+ },
+ {
+  "date": "2026-12-21 20:53",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "--audit judges a respelled take against the text score_take uses",
+  "value": "audit_text: line only if it scores strictly better",
+  "why": "Yesss/Yes was listed in LISTEN and --recast though a re-take cannot fix it",
+  "ref": "lane/sfx-a-stretched-word-is-the-word c50db6bfb",
+  "revert": "git revert c50db6bfb ce0cb4ca7"
  }
 ]
