@@ -6698,5 +6698,15 @@
   "why": "web gets the themes and clean loops together; .927 stops waiting on the memory probe",
   "ref": "37460",
   "revert": "queue #985 in .927"
+ },
+ {
+  "date": "2026-12-22 01:06",
+  "lane": "cowir-overworld",
+  "area": "minimap",
+  "decision": "Later worlds' boss dungeons are named on the minimap",
+  "value": "Under / Mechanism / Core / Root / Null, dungeon-coloured doors",
+  "why": "They had no name or dungeon colour on the minimap",
+  "ref": "PR #978 @ 19118ee27",
+  "revert": "revert #978"
  }
 ]
