@@ -7098,5 +7098,15 @@
   "why": "measured by battle 37889; next APK he plays",
   "ref": "37890",
   "revert": "ship them in .930"
+ },
+ {
+  "date": "2026-12-22 17:23",
+  "lane": "cowir-sfx",
+  "area": "audio",
+  "decision": "web and Android builds ship sfx_manifest.json without its production notes",
+  "value": "2.62 MB to 0.61 MB, staged copy only",
+  "why": "0.58 s of every TV boot (main 37865)",
+  "ref": "lane/sfx-builds-ship-a-slim-sound-list 50580d707",
+  "revert": "git revert 50580d707"
  }
 ]
