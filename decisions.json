@@ -7128,5 +7128,15 @@
   "why": "each battle re-read every sprite's pixels; a reused id could answer for another picture",
   "ref": "#1029",
   "revert": "revert #1029"
+ },
+ {
+  "date": "2026-12-22 18:22",
+  "lane": "controller",
+  "area": "Android TV party chat",
+  "decision": "With only a remote, the field menu shows a Party Chat row when a chat is waiting; How to Play gets a remote version",
+  "value": "OverworldMenu party_chat row",
+  "why": "L and mouse click were the only routes",
+  "ref": "lane/controller-a-tv-remote-reaches-party-chat 9960cdfdb",
+  "revert": "revert the branch"
  }
 ]
