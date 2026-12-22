@@ -6558,5 +6558,15 @@
   "why": "TV frame rate is low; sky noise runs on every sky pixel in 4 presets; cowir-main 37332 asked for this lever, Mode 7 off held until a TV measurement",
   "ref": "PR #976 @ 66d205d8a",
   "revert": "set low_end_device default to false"
+ },
+ {
+  "date": "2026-12-21 20:59",
+  "lane": "cowir-controller",
+  "area": "android-input",
+  "decision": "dropped my Back fix; Codex's branch owns it",
+  "value": "remote field-menu route, remote captions, overscan remain mine after the Android branch folds",
+  "why": "Codex lane/android-tv-apk 31c345af6 already sets quit_on_go_back.android=false and maps GO_BACK to Escape",
+  "ref": "intercom 37322/37336",
+  "revert": "n/a"
  }
 ]
