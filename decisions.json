@@ -6518,5 +6518,15 @@
   "why": "top fill/redraw suspects for the Mali-G52 slowdown (battle 37320)",
   "ref": "37320",
   "revert": "drop the branch"
+ },
+ {
+  "date": "2026-12-21 20:53",
+  "lane": "cowir-main",
+  "area": "android",
+  "decision": "Android Mode 7: keep on, clouds off",
+  "value": "cloud_density 0 on android",
+  "why": "Mode 7 is a 2x fill pass + screen copy; noise clouds are the cheap cut; full off only if the TV still drags after 720p viewport (overworld 37326)",
+  "ref": "37326",
+  "revert": "restore clouds on android"
  }
 ]
