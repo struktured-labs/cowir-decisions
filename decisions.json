@@ -6508,5 +6508,15 @@
   "why": "Yesss/Yes was listed in LISTEN and --recast though a re-take cannot fix it",
   "ref": "lane/sfx-a-stretched-word-is-the-word c50db6bfb",
   "revert": "git revert c50db6bfb ce0cb4ca7"
+ },
+ {
+  "date": "2026-12-21 20:53",
+  "lane": "cowir-main",
+  "area": "android",
+  "decision": "battle perf branch go",
+  "value": "collapse static backdrop layers, idle auras off, flash shader early-out",
+  "why": "top fill/redraw suspects for the Mali-G52 slowdown (battle 37320)",
+  "ref": "37320",
+  "revert": "drop the branch"
  }
 ]
