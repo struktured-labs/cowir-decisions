@@ -7028,5 +7028,15 @@
   "why": "measured from a real pack run; still accepted for ~28 MB less party memory per world",
   "ref": "#1007",
   "revert": "revert #1007"
+ },
+ {
+  "date": "2026-12-22 16:52",
+  "lane": "cowir-overworld",
+  "area": "performance",
+  "decision": "Full-screen tints at alpha 0 are hidden, not painted",
+  "value": "alpha <= 0.002; weather, lightning, glitch, danger, W5 glitch",
+  "why": "Godot 4.4.1 culls by modulate, so ColorRects at colour alpha 0 blend the whole screen every frame",
+  "ref": "PR #1015 @ 839bc293e (not run yet)",
+  "revert": "revert #1015"
  }
 ]
