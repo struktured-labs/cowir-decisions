@@ -6528,5 +6528,15 @@
   "why": "Mode 7 is a 2x fill pass + screen copy; noise clouds are the cheap cut; full off only if the TV still drags after 720p viewport (overworld 37326)",
   "ref": "37326",
   "revert": "restore clouds on android"
+ },
+ {
+  "date": "2026-12-21 20:54",
+  "lane": "cowir-story",
+  "area": "dialogue",
+  "decision": "W1 Orrery after-lines",
+  "value": "3 idle_after_complete lines on world1_fools_spread",
+  "why": "her decline line played after the reading was done",
+  "ref": "3f70f5761",
+  "revert": "drop idle_after_complete from world1_fools_spread.json"
  }
 ]
