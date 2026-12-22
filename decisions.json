@@ -6728,5 +6728,15 @@
   "why": "toast, review and history printed exp_multiplier",
   "ref": "#987 808019b67",
   "revert": "revert 808019b67"
+ },
+ {
+  "date": "2026-12-22 02:47",
+  "lane": "cowir-adhoc",
+  "area": "tools",
+  "decision": "voice_pr_check measures bark length",
+  "value": "LENGTH finding when a new/replaced boss_line_*_bark_* clip runs over 1.75 s; UNCHECKED note if its LFS object cannot be read",
+  "why": ".926 slot 5 went red on sfx #969 (2.08 s bark); the guard finds barks through BossBarks so the key grep said no test names it",
+  "ref": "selftest 25/25, mutation reds the over-cap arm, 975f91b81 named at 2.08 s, b39dc5604's bark passes at 1.11 s",
+  "revert": "drop the BARK_MAX_S block"
  }
 ]
