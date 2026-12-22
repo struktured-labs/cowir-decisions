@@ -6668,5 +6668,15 @@
   "why": "givers gave away what a later step reveals",
   "ref": "4f761d410",
   "revert": "revert #983"
+ },
+ {
+  "date": "2026-12-22 00:25",
+  "lane": "music",
+  "area": "audio",
+  "decision": "eight battle themes loop on a beat, ending rings over the restart",
+  "value": "crossfade_loop --ring, 8 loop points in PR 986",
+  "why": "they stopped and snapped back up to 43 dB on every loop",
+  "ref": "#986 3efd5e8cd",
+  "revert": "git checkout 53d80185f -- the track's ogg, and its duration in music_manifest.json"
  }
 ]
