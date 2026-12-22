@@ -6648,5 +6648,15 @@
   "why": "green gate 20743/0, 6 tips, all three channels LIVE, store-verify identical",
   "ref": "tag v3.33.925-alpha",
   "revert": "revert main to faa6cdd91 and re-tag"
+ },
+ {
+  "date": "2026-12-22 00:00",
+  "lane": "cowir-main",
+  "area": "web-music",
+  "decision": "ship all 201 tracks on web",
+  "value": "clear desktop_only on 33 battle/boss themes",
+  "why": "his 2026-12-18 ruling: web content same as desktop, lower quality ok; music has its own pck now, est +21 MB total",
+  "ref": "b649e7697",
+  "revert": "set desktop_only true on the 33 again"
  }
 ]
