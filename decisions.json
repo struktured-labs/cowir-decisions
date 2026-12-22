@@ -6998,5 +6998,15 @@
   "why": "it ran beside the .928 gate",
   "ref": "lane/sfx-a-bark-audit-waits-for-the-box eae573441",
   "revert": "git revert eae573441"
+ },
+ {
+  "date": "2026-12-22 15:28",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "v3.33.928-alpha published",
+  "value": "58a9ba116",
+  "why": "green gate 20841/0, 9 tips, memory probe cleared, all three channels LIVE, store-verify identical",
+  "ref": "tag v3.33.928-alpha",
+  "revert": "revert main to f21950d06 and re-tag"
  }
 ]
