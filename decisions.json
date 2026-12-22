@@ -6808,5 +6808,15 @@
   "why": "they still warned about a boss who is gone",
   "ref": "5f1d669a8",
   "revert": "revert 5f1d669a8"
+ },
+ {
+  "date": "2026-12-22 05:57",
+  "lane": "cowir-overworld",
+  "area": "android",
+  "decision": "A test forces Android's load-on-demand map path on desktop",
+  "value": "GameLoop._fill_maps(on_demand); behaviour unchanged",
+  "why": "Desktop loads every map up front, so the Android path was never run by a test",
+  "ref": "PR #996 @ 740e6b8ed",
+  "revert": "revert 06e67c245"
  }
 ]
