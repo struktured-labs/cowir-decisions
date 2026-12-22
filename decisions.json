@@ -6638,5 +6638,15 @@
   "why": "one person showed two names",
   "ref": "0e34fb928",
   "revert": "revert 0e34fb928"
+ },
+ {
+  "date": "2026-12-21 23:59",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "v3.33.925-alpha published",
+  "value": "5a25e2ba0",
+  "why": "green gate 20743/0, 6 tips, all three channels LIVE, store-verify identical",
+  "ref": "tag v3.33.925-alpha",
+  "revert": "revert main to faa6cdd91 and re-tag"
  }
 ]
