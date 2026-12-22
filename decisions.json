@@ -6748,5 +6748,15 @@
   "why": "Codex's on-demand map table red 25 tests that looked for the old preload lines; no game break",
   "ref": "lane/overworld-android-map-table-pins @ 8f201cf98",
   "revert": "drop the branch's top two commits"
+ },
+ {
+  "date": "2026-12-22 03:37",
+  "lane": "sprites",
+  "area": "facing-tool",
+  "decision": "monster_facing_audit mirror refuses artist (T2/T3) sheets",
+  "value": "refuse, no override flag",
+  "why": "mirror would have rewritten the artist's goblin.png; artist files are never edited",
+  "ref": "c9a223306",
+  "revert": "revert that commit"
  }
 ]
