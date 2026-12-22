@@ -6828,5 +6828,15 @@
   "why": "READY and green, desktop unchanged, APK needs .927's audio and battle work, saves a gate",
   "ref": "37593",
   "revert": "drop the three Android tips"
+ },
+ {
+  "date": "2026-12-22 06:24",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "Android TV hides BYOK, LLM Connection and Live Voice",
+  "value": "can_reach_a_server() false on web + Android",
+  "why": "the TV app has no internet permission, so those rows lead nowhere",
+  "ref": "lane/ai-the-tv-hides-rows-it-cannot-use f1e8d661f",
+  "revert": "revert f1e8d661f"
  }
 ]
