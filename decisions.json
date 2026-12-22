@@ -7058,5 +7058,15 @@
   "why": "they still warned about a beaten boss",
   "ref": "44b28cc7b",
   "revert": "revert 44b28cc7b"
+ },
+ {
+  "date": "2026-12-22 17:21",
+  "lane": "cowir-story",
+  "area": "quests",
+  "decision": "Quest loader names its files",
+  "value": "QUEST_FILES const, guard against drift",
+  "why": "folder listing is the likely 1.2 s of TV boot",
+  "ref": "a5139721b",
+  "revert": "revert a5139721b"
  }
 ]
