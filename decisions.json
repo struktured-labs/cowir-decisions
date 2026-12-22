@@ -7078,5 +7078,15 @@
   "why": "the TCL remote registers as 3 joypads, so every remote feature was off (37849, 37853)",
   "ref": "37853",
   "revert": "gate b5a57fccc's successor without it"
+ },
+ {
+  "date": "2026-12-22 17:22",
+  "lane": "cowir-cutscenes",
+  "area": "theater",
+  "decision": "the Theater names its scene files",
+  "value": "SCENE_FILES const + a guard equal to the folder",
+  "why": "listing a res:// folder is slow on Android",
+  "ref": "lane/cutscenes-the-theater-opens-without-listing-a-folder",
+  "revert": "restore the DirAccess listing, drop the const and test"
  }
 ]
