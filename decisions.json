@@ -7048,5 +7048,15 @@
   "why": ".929 sweep: Battle timed out vs an Adaptive Slime freed the dashboard; the arm aborted and passed",
   "ref": "unrun; .930 slot",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-22 17:16",
+  "lane": "cowir-story",
+  "area": "dialogue",
+  "decision": "Dungeon guides react to the win",
+  "value": "Clavis, Vetch, SUDO-1: 5 lines each",
+  "why": "they still warned about a beaten boss",
+  "ref": "44b28cc7b",
+  "revert": "revert 44b28cc7b"
  }
 ]
