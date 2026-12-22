@@ -6578,5 +6578,15 @@
   "why": "their own lines went stale once their quest was done",
   "ref": "5b3b9c154",
   "revert": "revert 5b3b9c154"
+ },
+ {
+  "date": "2026-12-21 21:45",
+  "lane": "cowir-sfx",
+  "area": "android",
+  "decision": "check_web_audio_tier.py reads an APK as well as a web pck",
+  "value": "same arms; desktop_only still owed on an APK",
+  "why": "TV build must prove its audio tier (main 37333/37335)",
+  "ref": "lane/sfx-android-audio-tier b052631a8",
+  "revert": "git revert b052631a8"
  }
 ]
