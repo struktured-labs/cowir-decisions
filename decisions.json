@@ -6608,5 +6608,15 @@
   "why": "raw ids and 'Berserk' for Battle Hymn were shown to the player",
   "ref": "lane/battle-a-stripped-buff-says-what-was-lost",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-21 22:52",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "Lost LLM requests report a detail",
+  "value": "opts.report.detail beside the unchanged reason; printed in the [REBALANCE] log line",
+  "why": "his 12-18 log could not tell cancel, error and timeout apart",
+  "ref": "lane/ai-a-lost-request-says-how-it-was-lost",
+  "revert": "revert the branch commit"
  }
 ]
