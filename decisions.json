@@ -6468,5 +6468,15 @@
   "why": "contact/check/declare ignored goblin_reactions.png after the per-animation path landed",
   "ref": "lane/sprites-facing-audit-reads-each-animations-own-sheet",
   "revert": "revert e67ced461"
+ },
+ {
+  "date": "2026-12-21 20:53",
+  "lane": "cowir-cutscenes",
+  "area": "dialogue",
+  "decision": "no authored line names a fixed button",
+  "value": "Node Prime greeting says Awaiting input; data-wide guard",
+  "why": "Press A names Back on Xbox and X on keyboard; data cannot follow the pad",
+  "ref": "lane/cutscenes-the-node-prime-inn-names-no-button",
+  "revert": "revert the line and delete the guard"
  }
 ]
