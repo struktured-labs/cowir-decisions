@@ -6988,5 +6988,15 @@
   "why": "A remote has no West face or A key; Left did nothing there. Run already has Settings Dash: always on",
   "ref": "lane/controller-a-tv-remote-can-zoom a0f521a6b",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-22 13:52",
+  "lane": "cowir-sfx",
+  "area": "voice",
+  "decision": "--audit-barks refuses to transcribe while a fold or publish holds the box",
+  "value": "checked at start and every 25 clips; cache hits exempt",
+  "why": "it ran beside the .928 gate",
+  "ref": "lane/sfx-a-bark-audit-waits-for-the-box eae573441",
+  "revert": "git revert eae573441"
  }
 ]
