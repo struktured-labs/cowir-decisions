@@ -6788,5 +6788,15 @@
   "why": "Android is his top priority; music's hold (memory probe) moves with it",
   "ref": "37554",
   "revert": "swap them"
+ },
+ {
+  "date": "2026-12-22 05:25",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "v3.33.926-alpha published",
+  "value": "96b3b4fd1",
+  "why": "green gate 20759/0, 10 tips, all three channels LIVE, store-verify identical",
+  "ref": "tag v3.33.926-alpha",
+  "revert": "revert main to 5a25e2ba0 and re-tag"
  }
 ]
