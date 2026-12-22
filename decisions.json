@@ -6958,5 +6958,15 @@
   "why": "its 4 files are blob-identical to #1008 @ 172e7e213, tested green in slot 3 (37712)",
   "ref": "37716",
   "revert": "drop #1006"
+ },
+ {
+  "date": "2026-12-22 12:25",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "routine rebalance triggers ask the model only with evidence",
+  "value": "level_up/area_entered skip unless a wipe or boss win is in the last 10 events",
+  "why": "9 of 9 answered said no_change in his logs; one request slot; paid APIs charge",
+  "ref": "lane/ai-a-rebalance-asks-only-with-evidence 5d3721e87",
+  "revert": "revert 5d3721e87"
  }
 ]
