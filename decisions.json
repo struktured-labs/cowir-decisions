@@ -6798,5 +6798,15 @@
   "why": "green gate 20759/0, 10 tips, all three channels LIVE, store-verify identical",
   "ref": "tag v3.33.926-alpha",
   "revert": "revert main to 5a25e2ba0 and re-tag"
+ },
+ {
+  "date": "2026-12-22 05:25",
+  "lane": "cowir-story",
+  "area": "dialogue",
+  "decision": "Maple Heights after the Coordinator",
+  "value": "Ray 4 new lines, Reg 1; gate = chapter11_complete",
+  "why": "they still warned about a boss who is gone",
+  "ref": "5f1d669a8",
+  "revert": "revert 5f1d669a8"
  }
 ]
