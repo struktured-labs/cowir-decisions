@@ -6708,5 +6708,15 @@
   "why": "They had no name or dungeon colour on the minimap",
   "ref": "PR #978 @ 19118ee27",
   "revert": "revert #978"
+ },
+ {
+  "date": "2026-12-22 01:06",
+  "lane": "cowir-overworld",
+  "area": "dungeons",
+  "decision": "Deep-floor resume stays; the exit test plants its own floor state",
+  "value": "test only, no game change",
+  "why": "Leaked castle_harmonia_floor red the .925 gate; resuming on a saved floor is by design",
+  "ref": "PR #965 @ 5682d36c6",
+  "revert": "drop #965"
  }
 ]
