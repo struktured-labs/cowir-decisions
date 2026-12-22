@@ -6978,5 +6978,15 @@
   "why": "the world faded to white and they never noticed",
   "ref": "251e7b55e",
   "revert": "revert 251e7b55e"
+ },
+ {
+  "date": "2026-12-22 13:18",
+  "lane": "controller",
+  "area": "Android TV zoom",
+  "decision": "With only a remote, Left zooms ability text in battle and on the field Abilities tab",
+  "value": "AbilityZoom.REMOTE_HINT",
+  "why": "A remote has no West face or A key; Left did nothing there. Run already has Settings Dash: always on",
+  "ref": "lane/controller-a-tv-remote-can-zoom a0f521a6b",
+  "revert": "revert the branch"
  }
 ]
