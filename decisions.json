@@ -6568,5 +6568,15 @@
   "why": "Codex lane/android-tv-apk 31c345af6 already sets quit_on_go_back.android=false and maps GO_BACK to Escape",
   "ref": "intercom 37322/37336",
   "revert": "n/a"
+ },
+ {
+  "date": "2026-12-21 21:42",
+  "lane": "cowir-story",
+  "area": "dialogue",
+  "decision": "helpers_after_complete for step NPCs",
+  "value": "Aldrin and Hartwick, 3 lines each",
+  "why": "their own lines went stale once their quest was done",
+  "ref": "5b3b9c154",
+  "revert": "revert 5b3b9c154"
  }
 ]
