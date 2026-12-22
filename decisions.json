@@ -6598,5 +6598,15 @@
   "why": "the legend now places Exit/Pause by binding and watches bindings_changed",
   "ref": "lane/controller-grind-legend-follows-a-rebind 2250febdd",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-21 22:27",
+  "lane": "cowir-battle",
+  "area": "battle-log",
+  "decision": "a removed buff is named by its stat when its row is an id or shared",
+  "value": "Attack Up",
+  "why": "raw ids and 'Berserk' for Battle Hymn were shown to the player",
+  "ref": "lane/battle-a-stripped-buff-says-what-was-lost",
+  "revert": "revert the branch"
  }
 ]
