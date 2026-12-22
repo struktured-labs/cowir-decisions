@@ -7088,5 +7088,15 @@
   "why": "listing a res:// folder is slow on Android",
   "ref": "lane/cutscenes-the-theater-opens-without-listing-a-folder",
   "revert": "restore the DirAccess listing, drop the const and test"
+ },
+ {
+  "date": "2026-12-22 17:23",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "#1015 #1016 #1017 move into .929",
+  "value": "overworld fill 6.1 -> 2.1 screens, battle -21%",
+  "why": "measured by battle 37889; next APK he plays",
+  "ref": "37890",
+  "revert": "ship them in .930"
  }
 ]
