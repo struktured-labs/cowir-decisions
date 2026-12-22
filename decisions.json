@@ -6918,5 +6918,15 @@
   "why": "106 of 360 headings drew the wrong arrow, and it re-themed itself every frame",
   "ref": "PR #1005 @ 7aebb58ec (not run yet)",
   "revert": "revert #1005"
+ },
+ {
+  "date": "2026-12-22 10:16",
+  "lane": "sprites",
+  "area": "android-tv",
+  "decision": "TV build trims W2-W6 party costumes too",
+  "value": "accept ~24 MB larger APK (estimate)",
+  "why": "saves ~28 MB of party texture memory per world; originals stay as fallback",
+  "ref": "#1007",
+  "revert": "revert #1007"
  }
 ]
