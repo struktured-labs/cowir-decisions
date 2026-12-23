@@ -7708,5 +7708,15 @@
   "why": "struktured: 'guitar is like 34.2 seconds'",
   "ref": "replaces the 32.1-34.3 entry",
   "revert": "edit the song's solos row"
+ },
+ {
+  "date": "2026-12-23 12:29",
+  "lane": "cowir-main",
+  "area": "muses",
+  "decision": "Where an enemy-side Muse stands when the left corner is full",
+  "value": "The party corner, facing the foes",
+  "why": "Beside the goblin Basso reads as a fourth enemy (story, 38293)",
+  "ref": "intercom 38291",
+  "revert": "restore the slide along the bottom edge"
  }
 ]
