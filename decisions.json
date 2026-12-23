@@ -7498,5 +7498,15 @@
   "why": "struktured asked for Muse sprites",
   "ref": "517f89d6a",
   "revert": "revert 517f89d6a"
+ },
+ {
+  "date": "2026-12-23 11:41",
+  "lane": "cowir-cutscenes",
+  "area": "battle",
+  "decision": "how a Muse appears",
+  "value": "MuseCameo node: one a side, clearest spot, wall clock, banner unchanged as caption",
+  "why": "struktured wants the Muses drawn; must not touch fight timing",
+  "ref": "lane/cutscenes-a-muse-takes-the-stage",
+  "revert": "drop _stage_muse and MuseCameo.gd"
  }
 ]
