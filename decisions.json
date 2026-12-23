@@ -7528,5 +7528,15 @@
   "why": "struktured 2026-12-23: 'the muse ABSOLUTELY must correlate with the song'",
   "ref": "38222",
   "revert": "today's fixed timing + shared chime"
+ },
+ {
+  "date": "2026-12-23 12:00",
+  "lane": "cowir-story",
+  "area": "lore",
+  "decision": "Muse off-beat jokes as beats",
+  "value": "Stacc -1 beat, Rubato +1, Tutti's odd one +1/2, Caesura one strike",
+  "why": "struktured: the Muse must correlate with the song",
+  "ref": "95b12c7e5",
+  "revert": "revert it"
  }
 ]
