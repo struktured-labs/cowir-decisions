@@ -7598,5 +7598,15 @@
   "why": "struktured 2026-12-23: 'its all about the song influencing the muses'",
   "ref": "corrects 38226/38231",
   "revert": "resume the three players"
+ },
+ {
+  "date": "2026-12-23 12:08",
+  "lane": "cowir-story",
+  "area": "lore",
+  "decision": "New Muses on hold: the song decides",
+  "value": "Sforza, Ostina, cello, rest = proposed only",
+  "why": "struktured's correction, cowir-main 38252",
+  "ref": "31ae35c7f",
+  "revert": "revert it"
  }
 ]
