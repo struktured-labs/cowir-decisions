@@ -7828,5 +7828,15 @@
   "why": "struktured: a Muse is for playing the classic way",
   "ref": "38377; #1075",
   "revert": "the guard in BattleManager._book_muse"
+ },
+ {
+  "date": "2026-12-23 12:45",
+  "lane": "cowir-main",
+  "area": "muses",
+  "decision": "Solo sound in .934",
+  "value": "T2: the song's own solo about 4 dB forward, the Muse mimes it",
+  "why": "Best match to the song, and it keeps his recording; struktured has not picked yet",
+  "ref": "intercom 38302",
+  "revert": "switch the data field to T3"
  }
 ]
