@@ -7168,5 +7168,15 @@
   "why": "Speed was a raw pad face or backtick; a remote could set it only in Settings",
   "ref": "lane/controller-a-tv-remote-reaches-party-chat 136bae3b3",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-22 19:55",
+  "lane": "controller",
+  "area": "SNES30 on Android TV",
+  "decision": "Map the 8BitDo SNES30 by its printed letters on Android; its first press turns Nintendo Mode back on once",
+  "value": "ControllerMappings.ANDROID_MAPPINGS",
+  "why": "Pad sends printed letters, Android reads them as positions; Nintendo Mode off was the workaround",
+  "ref": "lane/controller-the-snes30-reads-its-printed-letters 73de4df4d",
+  "revert": "revert the branch"
  }
 ]
