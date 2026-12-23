@@ -7188,5 +7188,15 @@
   "why": "green gate 20885/0, 10 tips, all three channels LIVE, store-verify identical",
   "ref": "tag v3.33.929-alpha",
   "revert": "revert main to 58a9ba116 and re-tag"
+ },
+ {
+  "date": "2026-12-22 21:31",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "4x: an action owns 0.3 battle s, not 0.075",
+  "value": "BRISK_ACTION_HOLD",
+  "why": "his TV report: actions overlapped; at 0.075 only 1 of 4 swings reached contact",
+  "ref": "#1031 37959",
+  "revert": "set BRISK_ACTION_HOLD back to 0.075"
  }
 ]
