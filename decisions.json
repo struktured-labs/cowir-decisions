@@ -7408,5 +7408,15 @@
   "why": "all 110 monsters and every job have a sheet, so they were never seen",
   "ref": "#1050",
   "revert": "revert #1050"
+ },
+ {
+  "date": "2026-12-23 08:12",
+  "lane": "cowir-story",
+  "area": "quests",
+  "decision": "Objectives name their place",
+  "value": "17 steps in 11 quests",
+  "why": "examine points have no marker, the arrow is main-story only",
+  "ref": "723aa831c",
+  "revert": "revert 723aa831c"
  }
 ]
