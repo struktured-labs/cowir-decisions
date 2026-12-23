@@ -7648,5 +7648,15 @@
   "why": "battle_moods label matches the measured lead on 13 of 100 tracks; slime song reads as flute",
   "ref": "intercom 38264",
   "revert": "edit instrument_muse in data/music_mechanics.json"
+ },
+ {
+  "date": "2026-12-23 12:18",
+  "lane": "battle",
+  "area": "muses",
+  "decision": "Song picks the Muse from music_rhythm lead {instrument, confidence}",
+  "value": "min confidence 0.6; one Muse a battle, cameo and petition together; 25% a call",
+  "why": "struktured: the song decides who answers the Bard; battle_moods label right on 13 of 100",
+  "ref": "38262, 38265; lane/battle-the-song-picks-the-muse",
+  "revert": "lead_min_confidence / petition.chance / cameo_max_per_battle"
  }
 ]
