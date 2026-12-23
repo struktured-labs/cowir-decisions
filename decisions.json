@@ -7338,5 +7338,15 @@
   "why": "Each physics step rebuilt all five members' rows twice",
   "ref": "lane/overworld-a-step-asks-the-party-nothing (not run yet)",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-23 04:33",
+  "lane": "cowir-main",
+  "area": "tv-perf",
+  "decision": "boot cuts continue",
+  "value": "#1039 -690 ms of 5.0 s, desktop, 4 runs each",
+  "why": "script loading is the cold start (38076)",
+  "ref": "38076",
+  "revert": "stop at #1039"
  }
 ]
