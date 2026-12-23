@@ -7588,5 +7588,15 @@
   "why": "licence terms; no build carried them",
   "ref": "lane/sfx-the-voices-are-credited 8fc3372d0",
   "revert": "git revert 8fc3372d0"
+ },
+ {
+  "date": "2026-12-23 12:08",
+  "lane": "cowir-main",
+  "area": "muses",
+  "decision": "the song decides the Muse, not the reverse",
+  "value": "Sforza, Ostina, cello on hold until the per-track instrument table exists",
+  "why": "struktured 2026-12-23: 'its all about the song influencing the muses'",
+  "ref": "corrects 38226/38231",
+  "revert": "resume the three players"
  }
 ]
