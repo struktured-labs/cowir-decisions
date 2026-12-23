@@ -7698,5 +7698,15 @@
   "why": "struktured: 'guitar solo around 33 seconds, 27.5ish seconds is a good flute solo too though'",
   "ref": "intercom 38281",
   "revert": "edit the song's solos row"
+ },
+ {
+  "date": "2026-12-23 12:28",
+  "lane": "cowir-main",
+  "area": "muses",
+  "decision": "battle_slime guitar solo, corrected",
+  "value": "guitar starts at about 34.2 s (to about 39.0); flute at about 27.4-30.0 s",
+  "why": "struktured: 'guitar is like 34.2 seconds'",
+  "ref": "replaces the 32.1-34.3 entry",
+  "revert": "edit the song's solos row"
  }
 ]
