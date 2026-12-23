@@ -7538,5 +7538,15 @@
   "why": "struktured: the Muse must correlate with the song",
   "ref": "95b12c7e5",
   "revert": "revert it"
+ },
+ {
+  "date": "2026-12-23 12:01",
+  "lane": "cowir-main",
+  "area": "muses",
+  "decision": "a Muse's instrument takes over the song while she is on stage",
+  "value": "cameos on real solos; petitions play their own 2-bar solo; mismatched cameos off (43+ of 100 tracks)",
+  "why": "struktured 2026-12-23: 'if its a guitar solo muse then a guitar should be riffing hard in the song'",
+  "ref": "38226",
+  "revert": "cameos by lead instrument at round start"
  }
 ]
