@@ -7518,5 +7518,15 @@
   "why": "struktured 2026-12-23: 'more like the corners'",
   "ref": "38210",
   "revert": "back to the clearest spot near her side"
+ },
+ {
+  "date": "2026-12-23 12:00",
+  "lane": "cowir-main",
+  "area": "muses",
+  "decision": "Muses play ON the beat and in the key of the battle track",
+  "value": "landing, play frames, notes, bobbing; per-Muse phrase transposed",
+  "why": "struktured 2026-12-23: 'the muse ABSOLUTELY must correlate with the song'",
+  "ref": "38222",
+  "revert": "today's fixed timing + shared chime"
  }
 ]
