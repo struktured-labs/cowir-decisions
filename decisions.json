@@ -7748,5 +7748,15 @@
   "why": "it played before the Warden can be fought",
   "ref": "85daf99d7",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-23 12:35",
+  "lane": "cowir-main",
+  "area": "overworld",
+  "decision": "Where a New Game starts",
+  "value": "On the road just outside Harmonia, inside the monster-free box",
+  "why": "The old tile became forest when the map was enlarged: 108 steps out, level 4 monsters against a level 1 party, before any story",
+  "ref": "intercom 38337",
+  "revert": "restore spawn tile (80, 50)"
  }
 ]
