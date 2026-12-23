@@ -7918,5 +7918,15 @@
   "why": "struktured to cowir-sprites: 'demo should end suggestions semes reasonable'",
   "ref": "intercom 38498",
   "revert": "he re-rules"
+ },
+ {
+  "date": "2026-12-23 15:57",
+  "lane": "cowir-story",
+  "area": "demo",
+  "decision": "Demo card plays right after world2_prologue",
+  "value": "arrival, Lawn Guy, card, title",
+  "why": "struktured: the first moment of World 2",
+  "ref": "46cd0c3a9",
+  "revert": "revert the commit"
  }
 ]
