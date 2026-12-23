@@ -8018,5 +8018,15 @@
   "why": "struktured: 'lets try it'",
   "ref": "#1072",
   "revert": "restore spawn tile (80, 50)"
+ },
+ {
+  "date": "2026-12-23 17:32",
+  "lane": "cowir-main",
+  "area": "art",
+  "decision": "Harmonia gets a full visual pass before the demo",
+  "value": "Yes; cowir-overworld owns it, art from the 100 USD budget, before/after to struktured first",
+  "why": "struktured: 'we need to make harmonia look really good then too and flesh out the gaps if any'",
+  "ref": "chat 2026-12-23",
+  "revert": "drop the project"
  }
 ]
