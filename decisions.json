@@ -8068,5 +8068,15 @@
   "why": "struktured: 'I guess g1'",
   "ref": "https://claude.ai/artifact/PzDHV5tyKDgKgLBLfyW2AE",
   "revert": "G2 or a new take"
+ },
+ {
+  "date": "2026-12-23 17:44",
+  "lane": "cowir-main",
+  "area": "art",
+  "decision": "Harmonia look, four more renderings",
+  "value": "Storybook SNES, moody SNES, lush SNES, and PlayStation 2D 'SNES on goofballs'",
+  "why": "struktured: 'lets make like 4 more renderings try to mimic some classic SNES style looks and/or playtation games that look like SNES on goofballs'",
+  "ref": "intercom 38636",
+  "revert": "go on with G1b"
  }
 ]
