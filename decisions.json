@@ -7868,5 +7868,15 @@
   "why": "Only MP stopped repeat steals, so a free Steal would be an endless gold farm",
   "ref": "#1080",
   "revert": "drop the robbed flag"
+ },
+ {
+  "date": "2026-12-23 12:59",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "What Steal gives",
+  "value": "Always one item (rare 1 in 8), gold only if the enemy has nothing; drops still happen",
+  "why": "struktured: 'stealing items is esssential to steal skill we need to fix that'",
+  "ref": "chat 2026-12-23",
+  "revert": "gold-only steal in #1080"
  }
 ]
