@@ -7998,5 +7998,15 @@
   "why": "struktured: 'voice A but even that could be deeper'",
   "ref": "intercom 38559",
   "revert": "pick B or C"
+ },
+ {
+  "date": "2026-12-23 17:30",
+  "lane": "cowir-main",
+  "area": "voice",
+  "decision": "King Aldric's voice, final",
+  "value": "A2: LibriTTS-R 908 lowered about 3 semitones",
+  "why": "struktured: 'a2'",
+  "ref": "https://claude.ai/artifact/TXgpi1RcgBZfZVTRSLCg3D",
+  "revert": "pick A, A1 or D"
  }
 ]
