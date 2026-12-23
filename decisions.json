@@ -8048,5 +8048,15 @@
   "why": "the painted ground shows a square; no story, quest or sign needs the water",
   "ref": "lane/overworld-a-village-stands-on-painted-ground",
   "revert": "restore the F cells in HarmoniaVillage map_data"
+ },
+ {
+  "date": "2026-12-23 17:38",
+  "lane": "cowir-main",
+  "area": "art",
+  "decision": "The look has a name: 24-bit",
+  "value": "Between 16-bit and 32-bit; SNES bones, a little richer; lean SNES when in doubt",
+  "why": "struktured: 'I like to say 24 bit'",
+  "ref": "intercom 38627",
+  "revert": "he re-rules"
  }
 ]
