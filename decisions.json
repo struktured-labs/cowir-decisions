@@ -7608,5 +7608,15 @@
   "why": "struktured's correction, cowir-main 38252",
   "ref": "31ae35c7f",
   "revert": "revert it"
+ },
+ {
+  "date": "2026-12-23 12:08",
+  "lane": "cowir-main",
+  "area": "muses",
+  "decision": "Muse art spend cap lifted",
+  "value": "RetroDiffusion; 3 new players, then world costumes; $8.82 so far",
+  "why": "struktured 2026-12-23: 'keep spending on art Ill bump the credits when need be'",
+  "ref": "38253",
+  "revert": "re-cap at $15"
  }
 ]
