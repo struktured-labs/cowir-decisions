@@ -7948,5 +7948,15 @@
   "why": "struktured: 'world 1 art redo is good ship it'",
   "ref": "https://claude.ai/artifact/MYCj8GRC6W5HJ1GLvZZCcU",
   "revert": "restore the old layer files"
+ },
+ {
+  "date": "2026-12-23 16:08",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "Stealing while autogrinding",
+  "value": "Half the success chance in autogrind only; by hand and in ordinary autobattle as written",
+  "why": "A thief who steals all fight earns 231 items per 100 fights, about twice the ordinary drops",
+  "ref": "intercom 38545",
+  "revert": "set the grind factor to 1"
  }
 ]
