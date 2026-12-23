@@ -7138,5 +7138,15 @@
   "why": "L and mouse click were the only routes",
   "ref": "lane/controller-a-tv-remote-reaches-party-chat 9960cdfdb",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-22 19:02",
+  "lane": "cowir-sfx",
+  "area": "android",
+  "decision": "the 96-sound cache drops the sound unused longest, not the one loaded first",
+  "value": "limit stays 96, Android only",
+  "why": "voiced lines pushed out menu and footstep cues",
+  "ref": "lane/sfx-android-keeps-the-sounds-in-use 46b7f2f67",
+  "revert": "git revert 46b7f2f67"
  }
 ]
