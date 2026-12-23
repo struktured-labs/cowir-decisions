@@ -8008,5 +8008,15 @@
   "why": "struktured: 'a2'",
   "ref": "https://claude.ai/artifact/TXgpi1RcgBZfZVTRSLCg3D",
   "revert": "pick A, A1 or D"
+ },
+ {
+  "date": "2026-12-23 17:31",
+  "lane": "cowir-main",
+  "area": "overworld",
+  "decision": "New Game starts at Harmonia's gate, confirmed",
+  "value": "Yes, in .933, to try",
+  "why": "struktured: 'lets try it'",
+  "ref": "#1072",
+  "revert": "restore spawn tile (80, 50)"
  }
 ]
