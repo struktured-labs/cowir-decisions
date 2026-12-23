@@ -7328,5 +7328,15 @@
   "why": "green gate 20933/0, 14 tips, all three channels LIVE, store-verify identical (first publish blocked by a tool selftest flake, relaunched)",
   "ref": "tag v3.33.930-alpha",
   "revert": "revert main to 8c1483473 and re-tag"
+ },
+ {
+  "date": "2026-12-23 04:26",
+  "lane": "cowir-overworld",
+  "area": "performance",
+  "decision": "The party's walking speed bonus is read when a walk starts, not every step",
+  "value": "same speeds; terrain tables once per map",
+  "why": "Each physics step rebuilt all five members' rows twice",
+  "ref": "lane/overworld-a-step-asks-the-party-nothing (not run yet)",
+  "revert": "revert the branch"
  }
 ]
