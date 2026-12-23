@@ -7568,5 +7568,15 @@
   "why": "struktured: a Muse's instrument must be what you hear",
   "ref": "38231",
   "revert": "drop the new muse_sheets rows"
+ },
+ {
+  "date": "2026-12-23 12:02",
+  "lane": "battle",
+  "area": "muses",
+  "decision": "Sforza = attack_down on foes; Ostina = magic_down on foes",
+  "value": "2 turns, x0.85 like the other Muse debuffs",
+  "why": "Distinct from the eight existing effects: a hard riff rattles their swings, a hypnotic loop dulls their spells",
+  "ref": "cowir-story 38231, for .934",
+  "revert": "change the status in data/muses.json"
  }
 ]
