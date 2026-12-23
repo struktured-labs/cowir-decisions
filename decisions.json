@@ -7628,5 +7628,15 @@
   "why": "struktured: song influences the Muse; plan by cowir-sfx",
   "ref": "38256",
   "revert": "eight fixed scores"
+ },
+ {
+  "date": "2026-12-23 12:16",
+  "lane": "cowir-main",
+  "area": "muses",
+  "decision": "Who answers the Bard",
+  "value": "The song decides: it picks the Muse, her own personality sets the effect; any of the four Bard songs can call her and the Bard makes her likelier; no matching Muse = nobody comes; the spell keeps its normal effect",
+  "why": "struktured 2026-12-23: 'the song decideds'; matches his #502 design",
+  "ref": "#502",
+  "revert": "restore petition_ability per Muse in data/muses.json"
  }
 ]
