@@ -7788,5 +7788,15 @@
   "why": "Today's Muses use wrong labels and random moments; struktured saw no correlation",
   "ref": "intercom 38348",
   "revert": "add lead rows to music_rhythm.json"
+ },
+ {
+  "date": "2026-12-23 12:40",
+  "lane": "cowir-story",
+  "area": "w1-story",
+  "decision": "King Aldric on the main path; portal crossed once",
+  "value": "castle floor 3; crossing on arrival in W2",
+  "why": "the ending quoted scenes most players never saw; approved 38351",
+  "ref": "d7c44ff3f",
+  "revert": "revert the commit"
  }
 ]
