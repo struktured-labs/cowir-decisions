@@ -7818,5 +7818,15 @@
   "why": "struktured: 'people wont see the muses unless they play at a slower speed and thats fine I think, its a classic vs automated gaming tension'",
   "ref": "chat 2026-12-23",
   "revert": "he re-rules"
+ },
+ {
+  "date": "2026-12-23 12:44",
+  "lane": "battle",
+  "area": "muses",
+  "decision": "No Muse in turbo or any autogrind",
+  "value": "no booking, effect or caption",
+  "why": "struktured: a Muse is for playing the classic way",
+  "ref": "38377; #1075",
+  "revert": "the guard in BattleManager._book_muse"
  }
 ]
