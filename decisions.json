@@ -7808,5 +7808,15 @@
   "why": "7 of 16 hand-played slime fights in his logs last past 24 s, when the first solo arrives",
   "ref": "intercom 38365",
   "revert": "turn off the data switch"
+ },
+ {
+  "date": "2026-12-23 12:44",
+  "lane": "cowir-main",
+  "area": "muses",
+  "decision": "Fast or automated play mostly misses the Muses",
+  "value": "On purpose; no Muse at all in turbo or the grind console",
+  "why": "struktured: 'people wont see the muses unless they play at a slower speed and thats fine I think, its a classic vs automated gaming tension'",
+  "ref": "chat 2026-12-23",
+  "revert": "he re-rules"
  }
 ]
