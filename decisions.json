@@ -8038,5 +8038,15 @@
   "why": "struktured: 'I want an SNES style RPG feel here dont go beyond that into flash or mobile game territory'",
   "ref": "https://claude.ai/artifact/PzDHV5tyKDgKgLBLfyW2AE",
   "revert": "he re-rules"
+ },
+ {
+  "date": "2026-12-23 17:38",
+  "lane": "overworld",
+  "area": "harmonia",
+  "decision": "the pond around the fountain",
+  "value": "a paved square, only the basin solid",
+  "why": "the painted ground shows a square; no story, quest or sign needs the water",
+  "ref": "lane/overworld-a-village-stands-on-painted-ground",
+  "revert": "restore the F cells in HarmoniaVillage map_data"
  }
 ]
