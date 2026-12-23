@@ -7428,5 +7428,15 @@
   "why": "nothing names them; 1.5 MB per download",
   "ref": "#1056",
   "revert": "revert #1056"
+ },
+ {
+  "date": "2026-12-23 09:02",
+  "lane": "controller",
+  "area": "Android TV autogrind",
+  "decision": "With only a remote, Left from the first column opens the autogrind options, and a ring's pages turn on a More slot",
+  "value": "RadialPicker.NEXT_PAGE_ID",
+  "why": "Options opened and rings paged only on shoulders or O/Q/W",
+  "ref": "lane/controller-a-remote-opens-the-grind-options 6a4d8fa4b",
+  "revert": "revert the branch"
  }
 ]
