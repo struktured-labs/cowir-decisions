@@ -8058,5 +8058,15 @@
   "why": "struktured: 'I like to say 24 bit'",
   "ref": "intercom 38627",
   "revert": "he re-rules"
+ },
+ {
+  "date": "2026-12-23 17:42",
+  "lane": "cowir-main",
+  "area": "art",
+  "decision": "Harmonia's ground",
+  "value": "G1 (natural edges, G1b grass), mild yes; next he judges one finished corner",
+  "why": "struktured: 'I guess g1'",
+  "ref": "https://claude.ai/artifact/PzDHV5tyKDgKgLBLfyW2AE",
+  "revert": "G2 or a new take"
  }
 ]
