@@ -7268,5 +7268,15 @@
   "why": "GameLoop builds the next battle before the old one's sheets are freed; the probe waited 5 frames",
   "ref": "#1033",
   "revert": "revert #1033"
+ },
+ {
+  "date": "2026-12-23 00:51",
+  "lane": "cowir-overworld",
+  "area": "boot",
+  "decision": "The TV loads the battle behind the title, not before it",
+  "value": "Android only; desktop and web unchanged; speed ladder moves to BattleSpeed.gd",
+  "why": "Boot compiled the battle and ~20 scripts behind it because saves and Settings read a speed ladder",
+  "ref": "lane/overworld-the-title-does-not-wait-for-battle @ 2814aa9b5 (not run yet)",
+  "revert": "revert the branch"
  }
 ]
