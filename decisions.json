@@ -7968,5 +7968,15 @@
   "why": "struktured 2026-12-23: world 1 art redo is good ship it",
   "ref": "38521 38542",
   "revert": "git revert the two lane/sprites backdrop folds"
+ },
+ {
+  "date": "2026-12-23 16:14",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "Ship v3.33.932-alpha",
+  "value": "Live on web, linux, windows",
+  "why": "Green gate: 20,997 passing, 0 failing",
+  "ref": "6f050284a",
+  "revert": "republish v3.33.931-alpha"
  }
 ]
