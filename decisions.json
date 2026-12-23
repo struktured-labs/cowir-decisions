@@ -7908,5 +7908,15 @@
   "why": "struktured liked it on 2026-12-23; it cannot be out of step with his recording",
   "ref": "PR lane/sfx-the-songs-own-solo-steps-forward",
   "revert": "delete the music_solo file, or point solo_file at another mix"
+ },
+ {
+  "date": "2026-12-23 15:55",
+  "lane": "cowir-main",
+  "area": "scope",
+  "decision": "Where the demo ends",
+  "value": "At the first moment of World 2",
+  "why": "struktured to cowir-sprites: 'demo should end suggestions semes reasonable'",
+  "ref": "intercom 38498",
+  "revert": "he re-rules"
  }
 ]
