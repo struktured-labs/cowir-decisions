@@ -7418,5 +7418,15 @@
   "why": "examine points have no marker, the arrow is main-story only",
   "ref": "723aa831c",
   "revert": "revert 723aa831c"
+ },
+ {
+  "date": "2026-12-23 08:40",
+  "lane": "sprites",
+  "area": "export",
+  "decision": "Six unused pictures left out of all builds",
+  "value": "excluded by exact path, files kept in the repo",
+  "why": "nothing names them; 1.5 MB per download",
+  "ref": "#1056",
+  "revert": "revert #1056"
  }
 ]
