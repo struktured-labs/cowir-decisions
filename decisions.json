@@ -7758,5 +7758,15 @@
   "why": "The old tile became forest when the map was enlarged: 108 steps out, level 4 monsters against a level 1 party, before any story",
   "ref": "intercom 38337",
   "revert": "restore spawn tile (80, 50)"
+ },
+ {
+  "date": "2026-12-23 12:35",
+  "lane": "cowir-story",
+  "area": "w1-story",
+  "decision": "The four W1 Masterite farewells play",
+  "value": "once, after the fight, before the fragment; old saves skipped",
+  "why": "finished scenes nothing played; cowir-main 38306",
+  "ref": "54ff55616",
+  "revert": "revert the commit"
  }
 ]
