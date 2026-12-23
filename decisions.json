@@ -7958,5 +7958,15 @@
   "why": "A thief who steals all fight earns 231 items per 100 fights, about twice the ordinary drops",
   "ref": "intercom 38545",
   "revert": "set the grind factor to 1"
+ },
+ {
+  "date": "2026-12-23 16:13",
+  "lane": "sprites",
+  "area": "art",
+  "decision": "World 1 battle backdrops repainted",
+  "value": "RetroDiffusion paintings, 3-5 moving layers",
+  "why": "struktured 2026-12-23: world 1 art redo is good ship it",
+  "ref": "38521 38542",
+  "revert": "git revert the two lane/sprites backdrop folds"
  }
 ]
