@@ -7478,5 +7478,15 @@
   "why": "struktured's yes in cowir-main's chat, 2026-12-23 ('3. yes 4. yes I'll test on tv later')",
   "ref": "sha256 7d9a4556",
   "revert": "push the .924 APK again"
+ },
+ {
+  "date": "2026-12-23 11:37",
+  "lane": "cowir-main",
+  "area": "muses",
+  "decision": "Muse art via RetroDiffusion",
+  "value": "8 Muses, T1, cap $15, for .933",
+  "why": "struktured asked for it directly 2026-12-23: 'thats like half the point'",
+  "ref": "issue #502",
+  "revert": "drop muse_sheets; the banner stays"
  }
 ]
