@@ -7778,5 +7778,15 @@
   "why": "the old start was the edge of a level 4 forest 108 steps from the first village, before any story",
   "ref": "PR 1072",
   "revert": "set _spawn_point back to default in GameLoop._on_title_new_game"
+ },
+ {
+  "date": "2026-12-23 12:39",
+  "lane": "cowir-main",
+  "area": "muses",
+  "decision": "Muses in .933",
+  "value": "None appear; they return in .934, starting with the slime battle on his chosen solos",
+  "why": "Today's Muses use wrong labels and random moments; struktured saw no correlation",
+  "ref": "intercom 38348",
+  "revert": "add lead rows to music_rhythm.json"
  }
 ]
