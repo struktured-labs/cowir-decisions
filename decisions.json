@@ -7288,5 +7288,15 @@
   "why": "two full decodes of 3,200 clips on every publish and APK",
   "ref": "lane/sfx-a-checked-voice-tier-is-not-decoded-again 8c750a2c2",
   "revert": "git revert 8c750a2c2"
+ },
+ {
+  "date": "2026-12-23 01:26",
+  "lane": "cowir-story",
+  "area": "quests",
+  "decision": "Annex kids stay freed",
+  "value": "gate on kids_freed, not quest complete; officer 4 lines",
+  "why": "re-entering before the turn-in put them back",
+  "ref": "4d3efe89c",
+  "revert": "revert 4d3efe89c"
  }
 ]
