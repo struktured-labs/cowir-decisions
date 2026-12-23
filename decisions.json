@@ -7668,5 +7668,15 @@
   "why": "struktured: 'yeah the slime melody is a flute I think or something like that'; agrees with the measurement",
   "ref": "intercom 38264",
   "revert": "change the lead row for battle_slime"
+ },
+ {
+  "date": "2026-12-23 12:23",
+  "lane": "cowir-main",
+  "area": "muses",
+  "decision": "Muse arrival chime",
+  "value": "Removed; only her playing is heard",
+  "why": "struktured: 'the sound it makes when the muse appears is distracting'",
+  "ref": "#502",
+  "revert": "restore play_flourish(\"muse_cameo\")"
  }
 ]
