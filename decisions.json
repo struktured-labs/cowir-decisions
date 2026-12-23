@@ -7148,5 +7148,15 @@
   "why": "voiced lines pushed out menu and footstep cues",
   "ref": "lane/sfx-android-keeps-the-sounds-in-use 46b7f2f67",
   "revert": "git revert 46b7f2f67"
+ },
+ {
+  "date": "2026-12-22 19:52",
+  "lane": "cowir-battle",
+  "area": "battle-pace",
+  "decision": "4x gives each action 0.3 battle seconds (was 0.075) so every hit lands before the next",
+  "value": "0.3 at 4x; 8x+ unchanged",
+  "why": "struktured on the TV: actions feel simultaneous",
+  "ref": "lane/battle-each-action-lands-before-the-next",
+  "revert": "BRISK_ACTION_HOLD back to 0.075"
  }
 ]
