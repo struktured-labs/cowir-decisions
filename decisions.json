@@ -7208,5 +7208,15 @@
   "why": "46 of ~180 ms per new battle; the TV is short of memory",
   "ref": "#1033",
   "revert": "revert #1033"
+ },
+ {
+  "date": "2026-12-22 22:06",
+  "lane": "cowir-main",
+  "area": "tv-perf",
+  "decision": "#1033 ships: a grind keeps the party's frames",
+  "value": "~45 MB held between fights on the TV (est.)",
+  "why": "in-fight peak unchanged, dropped at grind end; repeat battle start 137 -> 63 ms",
+  "ref": "37971",
+  "revert": "fold #1029 alone"
  }
 ]
