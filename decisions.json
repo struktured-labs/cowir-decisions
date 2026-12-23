@@ -7358,5 +7358,15 @@
   "why": "threaded script loading is new on Android; possible deadlock read in 4.4.1 (38083)",
   "ref": "38083",
   "revert": "ship without the TV run"
+ },
+ {
+  "date": "2026-12-23 05:44",
+  "lane": "cowir-overworld",
+  "area": "boot",
+  "decision": "A TV loads menus, cutscenes, the first overworld and the grind behind its title too",
+  "value": "boot code 5,037 -> 2,782 KB; one at a time; desktop and web unchanged",
+  "why": "Time followed size on the first cut (-14%)",
+  "ref": "PR #1051 (not run yet)",
+  "revert": "revert per commit"
  }
 ]
