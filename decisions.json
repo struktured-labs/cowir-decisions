@@ -7738,5 +7738,15 @@
   "why": "struktured: 'by end of the game the fighter is mostly a fighter but its derived job classes secondary abilities give it more flavor'",
   "ref": "chat 2026-12-23",
   "revert": "he re-rules"
+ },
+ {
+  "date": "2026-12-23 12:33",
+  "lane": "cowir-story",
+  "area": "w1-story",
+  "decision": "Chapter 4 rewritten as 'Out of the Cave'",
+  "value": "Warden farewell only in his own scene",
+  "why": "it played before the Warden can be fought",
+  "ref": "85daf99d7",
+  "revert": "revert the commit"
  }
 ]
