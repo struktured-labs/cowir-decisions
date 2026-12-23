@@ -7198,5 +7198,15 @@
   "why": "his TV report: actions overlapped; at 0.075 only 1 of 4 swings reached contact",
   "ref": "#1031 37959",
   "revert": "set BRISK_ACTION_HOLD back to 0.075"
+ },
+ {
+  "date": "2026-12-22 21:36",
+  "lane": "sprites",
+  "area": "battle-perf",
+  "decision": "Party frames kept between grind battles only",
+  "value": "one party, dropped at grind end or memory warning; monsters not kept",
+  "why": "46 of ~180 ms per new battle; the TV is short of memory",
+  "ref": "#1033",
+  "revert": "revert #1033"
  }
 ]
