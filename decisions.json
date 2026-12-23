@@ -7508,5 +7508,15 @@
   "why": "struktured wants the Muses drawn; must not touch fight timing",
   "ref": "lane/cutscenes-a-muse-takes-the-stage",
   "revert": "drop _stage_muse and MuseCameo.gd"
+ },
+ {
+  "date": "2026-12-23 11:54",
+  "lane": "cowir-main",
+  "area": "muses",
+  "decision": "Muses stand in the front corners of the battlefield",
+  "value": "party side bottom right, foe side bottom left, inside the panels",
+  "why": "struktured 2026-12-23: 'more like the corners'",
+  "ref": "38210",
+  "revert": "back to the clearest spot near her side"
  }
 ]
