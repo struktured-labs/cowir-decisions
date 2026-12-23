@@ -7578,5 +7578,15 @@
   "why": "Distinct from the eight existing effects: a hard riff rattles their swings, a hypnotic loop dulls their spells",
   "ref": "cowir-story 38231, for .934",
   "revert": "change the status in data/muses.json"
+ },
+ {
+  "date": "2026-12-23 12:04",
+  "lane": "cowir-sfx",
+  "area": "legal",
+  "decision": "credits and a shipped notices file name VCTK, LibriTTS-R (CC BY 4.0) and FluidR3 (MIT)",
+  "value": "data/third_party_licenses.json + credits roll",
+  "why": "licence terms; no build carried them",
+  "ref": "lane/sfx-the-voices-are-credited 8fc3372d0",
+  "revert": "git revert 8fc3372d0"
  }
 ]
