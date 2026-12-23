@@ -7248,5 +7248,15 @@
   "why": "the tip that contains it ran 20/20 green + 2 mutations red (37996); test file only",
   "ref": "#1032",
   "revert": "drop #1032"
+ },
+ {
+  "date": "2026-12-23 00:14",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "no LLM server probe on Android",
+  "value": "HTTPBackend.can_probe = LLMContext.llm_possible()",
+  "why": "each TV boot logged an engine error and a warning for a server it has no permission to reach",
+  "ref": "lane/ai-the-tv-does-not-probe-for-a-server 7e3dfd482",
+  "revert": "revert 7e3dfd482"
  }
 ]
