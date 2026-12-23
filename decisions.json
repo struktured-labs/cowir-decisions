@@ -7318,5 +7318,15 @@
   "why": "the composer can never answer there, yet it opened by itself on an empty grid",
   "ref": "lane/ai-an-empty-grid-does-not-open-a-dead-composer 7f12821fc",
   "revert": "revert 7f12821fc"
+ },
+ {
+  "date": "2026-12-23 04:25",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "v3.33.930-alpha published",
+  "value": "ff2e83d57",
+  "why": "green gate 20933/0, 14 tips, all three channels LIVE, store-verify identical (first publish blocked by a tool selftest flake, relaunched)",
+  "ref": "tag v3.33.930-alpha",
+  "revert": "revert main to 8c1483473 and re-tag"
  }
 ]
