@@ -7768,5 +7768,15 @@
   "why": "finished scenes nothing played; cowir-main 38306",
   "ref": "54ff55616",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-23 12:37",
+  "lane": "overworld",
+  "area": "new-game",
+  "decision": "where a New Game starts",
+  "value": "tile (12,53), road outside Harmonia, facing west",
+  "why": "the old start was the edge of a level 4 forest 108 steps from the first village, before any story",
+  "ref": "PR 1072",
+  "revert": "set _spawn_point back to default in GameLoop._on_title_new_game"
  }
 ]
