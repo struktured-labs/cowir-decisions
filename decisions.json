@@ -7858,5 +7858,15 @@
   "why": "Steal is free now (struktured); MP was all that stopped farming one enemy",
   "ref": "38407; lane/battle-steal-costs-nothing",
   "revert": "drop the _robbed meta in BattleManager and HeadlessBattleResolver"
+ },
+ {
+  "date": "2026-12-23 12:52",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "How often one enemy can be robbed",
+  "value": "Once per battle, by Steal or Mug; a miss doesn't count",
+  "why": "Only MP stopped repeat steals, so a free Steal would be an endless gold farm",
+  "ref": "#1080",
+  "revert": "drop the robbed flag"
  }
 ]
