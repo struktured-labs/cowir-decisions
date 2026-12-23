@@ -7978,5 +7978,15 @@
   "why": "Green gate: 20,997 passing, 0 failing",
   "ref": "6f050284a",
   "revert": "republish v3.33.931-alpha"
+ },
+ {
+  "date": "2026-12-23 16:18",
+  "lane": "cowir-story",
+  "area": "w1-story",
+  "decision": "Arbiter of Steel is he in the game",
+  "value": "narration and Trude",
+  "why": "portrait and 156 clips are male; novellas say she",
+  "ref": "5296e19ee",
+  "revert": "swap the pronouns back"
  }
 ]
