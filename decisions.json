@@ -7258,5 +7258,15 @@
   "why": "each TV boot logged an engine error and a warning for a server it has no permission to reach",
   "ref": "lane/ai-the-tv-does-not-probe-for-a-server 7e3dfd482",
   "revert": "revert 7e3dfd482"
+ },
+ {
+  "date": "2026-12-23 00:48",
+  "lane": "sprites",
+  "area": "battle-perf",
+  "decision": "#1033 kept-party-frames probably saves nothing in a real grind",
+  "value": "measure the real handover in .931; revert if so",
+  "why": "GameLoop builds the next battle before the old one's sheets are freed; the probe waited 5 frames",
+  "ref": "#1033",
+  "revert": "revert #1033"
  }
 ]
