@@ -7718,5 +7718,15 @@
   "why": "Beside the goblin Basso reads as a fourth enemy (story, 38293)",
   "ref": "intercom 38291",
   "revert": "restore the slide along the bottom edge"
+ },
+ {
+  "date": "2026-12-23 12:30",
+  "lane": "cowir-main",
+  "area": "scope",
+  "decision": "Demo target",
+  "value": "A demo of just over World 1, 1-2 months out (late January to late February 2027)",
+  "why": "struktured 2026-12-23: 'I put us at 1-2 months away from demo of just over world 1'",
+  "ref": "chat",
+  "revert": "he changes the date or scope"
  }
 ]
