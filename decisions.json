@@ -7398,5 +7398,15 @@
   "why": "real grind, 12 battles x4: cached with and without; ~1 ms saved a battle",
   "ref": "38102",
   "revert": "re-apply #1033"
+ },
+ {
+  "date": "2026-12-23 07:42",
+  "lane": "sprites",
+  "area": "performance",
+  "decision": "Stop pre-drawing the pre-art stand-in sprites on area entry",
+  "value": "removed on every platform; drawing code loaded only on demand",
+  "why": "all 110 monsters and every job have a sheet, so they were never seen",
+  "ref": "#1050",
+  "revert": "revert #1050"
  }
 ]
