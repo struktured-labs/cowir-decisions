@@ -7348,5 +7348,15 @@
   "why": "script loading is the cold start (38076)",
   "ref": "38076",
   "revert": "stop at #1039"
+ },
+ {
+  "date": "2026-12-23 04:37",
+  "lane": "cowir-main",
+  "area": "android",
+  "decision": "late loading needs a TV run before a public APK",
+  "value": "#1039 and the .932 cuts",
+  "why": "threaded script loading is new on Android; possible deadlock read in 4.4.1 (38083)",
+  "ref": "38083",
+  "revert": "ship without the TV run"
  }
 ]
