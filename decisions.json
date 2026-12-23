@@ -7278,5 +7278,15 @@
   "why": "Boot compiled the battle and ~20 scripts behind it because saves and Settings read a speed ladder",
   "ref": "lane/overworld-the-title-does-not-wait-for-battle @ 2814aa9b5 (not run yet)",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-23 01:16",
+  "lane": "cowir-sfx",
+  "area": "build",
+  "decision": "a cached voice tier is trusted by sha256 once it has passed both decode gates",
+  "value": "record keyed to the gates' own code",
+  "why": "two full decodes of 3,200 clips on every publish and APK",
+  "ref": "lane/sfx-a-checked-voice-tier-is-not-decoded-again 8c750a2c2",
+  "revert": "git revert 8c750a2c2"
  }
 ]
