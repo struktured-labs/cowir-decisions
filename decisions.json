@@ -7308,5 +7308,15 @@
   "why": "A TV has no mouse; testers saw Enter/Click and X/RClick",
   "ref": "lane/controller-a-tv-has-no-mouse 830fb3ee6",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-23 03:15",
+  "lane": "cowir-ai",
+  "area": "llm",
+  "decision": "no AI composer on web and Android TV rule editors",
+  "value": "empty grid starts from the default rule; row, legend and K hidden",
+  "why": "the composer can never answer there, yet it opened by itself on an empty grid",
+  "ref": "lane/ai-an-empty-grid-does-not-open-a-dead-composer 7f12821fc",
+  "revert": "revert 7f12821fc"
  }
 ]
