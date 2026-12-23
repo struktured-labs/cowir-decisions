@@ -7848,5 +7848,15 @@
   "why": "struktured: 'steal should not require mp for the rogue', 'mug should', '(as it does)'",
   "ref": "chat 2026-12-23",
   "revert": "restore mp_cost 4 on steal"
+ },
+ {
+  "date": "2026-12-23 12:51",
+  "lane": "battle",
+  "area": "steal",
+  "decision": "An enemy can be robbed once a battle, Steal or Mug",
+  "value": "live and grind",
+  "why": "Steal is free now (struktured); MP was all that stopped farming one enemy",
+  "ref": "38407; lane/battle-steal-costs-nothing",
+  "revert": "drop the _robbed meta in BattleManager and HeadlessBattleResolver"
  }
 ]
