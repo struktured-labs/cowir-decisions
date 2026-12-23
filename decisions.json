@@ -7678,5 +7678,15 @@
   "why": "struktured: 'the sound it makes when the muse appears is distracting'",
   "ref": "#502",
   "revert": "restore play_flourish(\"muse_cameo\")"
+ },
+ {
+  "date": "2026-12-23 12:26",
+  "lane": "cowir-story",
+  "area": "party-chat",
+  "decision": "11 chats close when their chapter ends",
+  "value": "lock flags in PartyChatSystem.REGISTRY",
+  "why": "they gave directions to beaten bosses",
+  "ref": "722dfe57f",
+  "revert": "revert the commit"
  }
 ]
