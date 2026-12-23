@@ -7798,5 +7798,15 @@
   "why": "the ending quoted scenes most players never saw; approved 38351",
   "ref": "d7c44ff3f",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-23 12:41",
+  "lane": "cowir-main",
+  "area": "music",
+  "decision": "Battle songs with solos pick up where the last fight left off",
+  "value": "Yes, for songs with solos only; bosses and the first fight start from the top",
+  "why": "7 of 16 hand-played slime fights in his logs last past 24 s, when the first solo arrives",
+  "ref": "intercom 38365",
+  "revert": "turn off the data switch"
  }
 ]
