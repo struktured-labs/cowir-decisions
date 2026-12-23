@@ -7218,5 +7218,15 @@
   "why": "in-fight peak unchanged, dropped at grind end; repeat battle start 137 -> 63 ms",
   "ref": "37971",
   "revert": "fold #1029 alone"
+ },
+ {
+  "date": "2026-12-22 22:13",
+  "lane": "cowir-overworld",
+  "area": "performance",
+  "decision": "Hidden names and field labels do no per-frame work",
+  "value": "field scripts 332 -> 147 us a frame on desktop",
+  "why": "Every sign and villager measured every other one each frame; two labels re-themed themselves",
+  "ref": "PR #1025 @ 4de9558dd",
+  "revert": "revert #1025"
  }
 ]
