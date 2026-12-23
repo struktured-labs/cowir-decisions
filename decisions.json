@@ -7838,5 +7838,15 @@
   "why": "Best match to the song, and it keeps his recording; struktured has not picked yet",
   "ref": "intercom 38302",
   "revert": "switch the data field to T3"
+ },
+ {
+  "date": "2026-12-23 12:50",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "Steal's MP cost",
+  "value": "0 MP; Mug keeps its cost",
+  "why": "struktured: 'steal should not require mp for the rogue', 'mug should', '(as it does)'",
+  "ref": "chat 2026-12-23",
+  "revert": "restore mp_cost 4 on steal"
  }
 ]
