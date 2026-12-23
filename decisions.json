@@ -7938,5 +7938,15 @@
   "why": "struktured: 'your idea for easing the player is reasonable but I need a debug mode to unlock everything early like I have for th espotlights'",
   "ref": "chat 2026-12-23",
   "revert": "he re-rules"
+ },
+ {
+  "date": "2026-12-23 16:00",
+  "lane": "cowir-main",
+  "area": "art",
+  "decision": "World 1 battle backdrops repainted",
+  "value": "Yes: forest now, then cave, plains, Harmonia, then ghost and cursed armor",
+  "why": "struktured: 'world 1 art redo is good ship it'",
+  "ref": "https://claude.ai/artifact/MYCj8GRC6W5HJ1GLvZZCcU",
+  "revert": "restore the old layer files"
  }
 ]
