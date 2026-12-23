@@ -7438,5 +7438,15 @@
   "why": "Options opened and rings paged only on shoulders or O/Q/W",
   "ref": "lane/controller-a-remote-opens-the-grind-options 6a4d8fa4b",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-23 10:20",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "v3.33.931-alpha published",
+  "value": "7bf471d6d",
+  "why": "green gate 20962/0, 15 tips, all three channels LIVE, store-verify identical",
+  "ref": "tag v3.33.931-alpha",
+  "revert": "revert main to ff2e83d57 and re-tag"
  }
 ]
