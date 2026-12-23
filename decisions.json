@@ -7378,5 +7378,15 @@
   "why": "Those verbs were single keys or pad faces, so a remote could add actions but not remove one",
   "ref": "lane/controller-a-remote-can-delete-a-rule-action a4bdb3d7b",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-23 06:10",
+  "lane": "sprites",
+  "area": "battle-perf",
+  "decision": "Revert #1033 (kept party frames)",
+  "value": "saves ~1 ms a battle in the real grind, not ~70",
+  "why": "art was already cached at every handover: 285 of 290 loads",
+  "ref": "#1052",
+  "revert": "re-apply d53d1764a"
  }
 ]
