@@ -7988,5 +7988,15 @@
   "why": "portrait and 156 clips are male; novellas say she",
   "ref": "5296e19ee",
   "revert": "swap the pronouns back"
+ },
+ {
+  "date": "2026-12-23 17:13",
+  "lane": "cowir-main",
+  "area": "voice",
+  "decision": "King Aldric's voice",
+  "value": "Voice A (LibriTTS-R 908), but deeper; new takes coming",
+  "why": "struktured: 'voice A but even that could be deeper'",
+  "ref": "intercom 38559",
+  "revert": "pick B or C"
  }
 ]
