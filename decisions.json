@@ -7468,5 +7468,15 @@
   "why": "Chrome 142+ guards a public page's localhost request with a permission prompt; the feature is off by default there",
   "ref": "lane/ai-web-asks-for-a-server-only-when-told-to 18bdf51b5",
   "revert": "revert the branch's 2 commits"
+ },
+ {
+  "date": "2026-12-23 11:17",
+  "lane": "cowir-main",
+  "area": "android",
+  "decision": ".930 TV APK pushed to itch :android",
+  "value": "build #2842320",
+  "why": "struktured's yes in cowir-main's chat, 2026-12-23 ('3. yes 4. yes I'll test on tv later')",
+  "ref": "sha256 7d9a4556",
+  "revert": "push the .924 APK again"
  }
 ]
