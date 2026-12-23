@@ -7298,5 +7298,15 @@
   "why": "re-entering before the turn-in put them back",
   "ref": "4d3efe89c",
   "revert": "revert 4d3efe89c"
+ },
+ {
+  "date": "2026-12-23 02:46",
+  "lane": "controller",
+  "area": "Android TV prompts",
+  "decision": "On Android, menu prompts drop mouse words and turn Enter/Esc into OK/Back",
+  "value": "KeyLabel.on_tv",
+  "why": "A TV has no mouse; testers saw Enter/Click and X/RClick",
+  "ref": "lane/controller-a-tv-has-no-mouse 830fb3ee6",
+  "revert": "revert the branch"
  }
 ]
