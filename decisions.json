@@ -7878,5 +7878,15 @@
   "why": "struktured: 'stealing items is esssential to steal skill we need to fix that'",
   "ref": "chat 2026-12-23",
   "revert": "gold-only steal in #1080"
+ },
+ {
+  "date": "2026-12-23 13:03",
+  "lane": "cowir-main",
+  "area": "battle-ui",
+  "decision": "Where the battle log lives",
+  "value": "A wide strip along the bottom: 2 lines while choosing, 3 while attacks play; events only; left panel removed",
+  "why": "struktured: 'build the log strip along the bottom'",
+  "ref": "https://claude.ai/artifact/EnSHNb4NBgg258sy5589za",
+  "revert": "restore BattleLogPanel"
  }
 ]
