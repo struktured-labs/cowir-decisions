@@ -7658,5 +7658,15 @@
   "why": "struktured: the song decides who answers the Bard; battle_moods label right on 13 of 100",
   "ref": "38262, 38265; lane/battle-the-song-picks-the-muse",
   "revert": "lead_min_confidence / petition.chance / cameo_max_per_battle"
+ },
+ {
+  "date": "2026-12-23 12:19",
+  "lane": "cowir-main",
+  "area": "muses",
+  "decision": "battle_slime's lead instrument",
+  "value": "flute, so Glissy",
+  "why": "struktured: 'yeah the slime melody is a flute I think or something like that'; agrees with the measurement",
+  "ref": "intercom 38264",
+  "revert": "change the lead row for battle_slime"
  }
 ]
