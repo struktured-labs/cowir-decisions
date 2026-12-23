@@ -7158,5 +7158,15 @@
   "why": "struktured on the TV: actions feel simultaneous",
   "ref": "lane/battle-each-action-lands-before-the-next",
   "revert": "BRISK_ACTION_HOLD back to 0.075"
+ },
+ {
+  "date": "2026-12-22 19:53",
+  "lane": "controller",
+  "area": "Android TV battle speed",
+  "decision": "With only a remote, the battle menu has a Speed row: OK or Right steps it, wrapping, no turn spent",
+  "value": "BattleCommandMenu battle_speed row",
+  "why": "Speed was a raw pad face or backtick; a remote could set it only in Settings",
+  "ref": "lane/controller-a-tv-remote-reaches-party-chat 136bae3b3",
+  "revert": "revert the branch"
  }
 ]
