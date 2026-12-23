@@ -7558,5 +7558,15 @@
   "why": "struktured: the Muse's instrument must be what the song is playing",
   "ref": "600c6f79c",
   "revert": "revert it"
+ },
+ {
+  "date": "2026-12-23 12:02",
+  "lane": "cowir-main",
+  "area": "muses",
+  "decision": "three new players: Sforza (guitar), Ostina (synth), Rubato's cello",
+  "value": "covers 42 of 43 mismatched tracks",
+  "why": "struktured: a Muse's instrument must be what you hear",
+  "ref": "38231",
+  "revert": "drop the new muse_sheets rows"
  }
 ]
