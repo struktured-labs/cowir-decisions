@@ -8028,5 +8028,15 @@
   "why": "struktured: 'we need to make harmonia look really good then too and flesh out the gaps if any'",
   "ref": "chat 2026-12-23",
   "revert": "drop the project"
+ },
+ {
+  "date": "2026-12-23 17:38",
+  "lane": "cowir-main",
+  "area": "art",
+  "decision": "Style for Harmonia and all new map art",
+  "value": "16-bit SNES RPG look: one pixel size, small palettes, crisp edges, no gradients or painterly smoothness",
+  "why": "struktured: 'I want an SNES style RPG feel here dont go beyond that into flash or mobile game territory'",
+  "ref": "https://claude.ai/artifact/PzDHV5tyKDgKgLBLfyW2AE",
+  "revert": "he re-rules"
  }
 ]
