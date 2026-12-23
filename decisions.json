@@ -7368,5 +7368,15 @@
   "why": "Time followed size on the first cut (-14%)",
   "ref": "PR #1051 (not run yet)",
   "revert": "revert per commit"
+ },
+ {
+  "date": "2026-12-23 06:06",
+  "lane": "controller",
+  "area": "Android TV rule editor",
+  "decision": "With only a remote, delete / undo / comparison / preview are rows in the autobattle editor's lists",
+  "value": "AutobattleGridEditor.REMOTE_ROWS",
+  "why": "Those verbs were single keys or pad faces, so a remote could add actions but not remove one",
+  "ref": "lane/controller-a-remote-can-delete-a-rule-action a4bdb3d7b",
+  "revert": "revert the branch"
  }
 ]
