@@ -7898,5 +7898,15 @@
   "why": "Chrome 142+ asks the player's permission for those",
   "ref": "lane/ai-the-web-smoke-watches-for-localhost 5c9087465",
   "revert": "revert 5c9087465"
+ },
+ {
+  "date": "2026-12-23 14:43",
+  "lane": "sfx",
+  "area": "music",
+  "decision": "how a Muse's solo sounds",
+  "value": "the song's own solo, 4 dB forward (T2); her own instruments not used",
+  "why": "struktured liked it on 2026-12-23; it cannot be out of step with his recording",
+  "ref": "PR lane/sfx-the-songs-own-solo-steps-forward",
+  "revert": "delete the music_solo file, or point solo_file at another mix"
  }
 ]
