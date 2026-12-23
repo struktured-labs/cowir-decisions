@@ -7888,5 +7888,15 @@
   "why": "struktured: 'build the log strip along the bottom'",
   "ref": "https://claude.ai/artifact/EnSHNb4NBgg258sy5589za",
   "revert": "restore BattleLogPanel"
+ },
+ {
+  "date": "2026-12-23 14:09",
+  "lane": "cowir-ai",
+  "area": "web",
+  "decision": "web smoke fails on any request to localhost or a private address",
+  "value": "tools/web_private_requests.mjs",
+  "why": "Chrome 142+ asks the player's permission for those",
+  "ref": "lane/ai-the-web-smoke-watches-for-localhost 5c9087465",
+  "revert": "revert 5c9087465"
  }
 ]
