@@ -7448,5 +7448,15 @@
   "why": "green gate 20962/0, 15 tips, all three channels LIVE, store-verify identical",
   "ref": "tag v3.33.931-alpha",
   "revert": "revert main to ff2e83d57 and re-tag"
+ },
+ {
+  "date": "2026-12-23 10:36",
+  "lane": "cowir-main",
+  "area": "tv-perf",
+  "decision": "#1051 stays in .932",
+  "value": "-25% token boot on top of .931 (-38% vs .930)",
+  "why": "4 alternating runs each, no overlap (38172); needs early-press test + TV run before a public APK",
+  "ref": "38172",
+  "revert": "drop #1051"
  }
 ]
