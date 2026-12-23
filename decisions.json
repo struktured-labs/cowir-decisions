@@ -7488,5 +7488,15 @@
   "why": "struktured asked for it directly 2026-12-23: 'thats like half the point'",
   "ref": "issue #502",
   "revert": "drop muse_sheets; the banner stays"
+ },
+ {
+  "date": "2026-12-23 11:38",
+  "lane": "cowir-story",
+  "area": "lore",
+  "decision": "Muse stage business; costumes later",
+  "value": "one entrance/exit per Muse, W1 look everywhere for now",
+  "why": "struktured asked for Muse sprites",
+  "ref": "517f89d6a",
+  "revert": "revert 517f89d6a"
  }
 ]
