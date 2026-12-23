@@ -7388,5 +7388,15 @@
   "why": "art was already cached at every handover: 285 of 290 loads",
   "ref": "#1052",
   "revert": "re-apply d53d1764a"
+ },
+ {
+  "date": "2026-12-23 06:10",
+  "lane": "cowir-main",
+  "area": "tv-perf",
+  "decision": "#1033 reverted (#1052)",
+  "value": "a grind already reuses the party's art",
+  "why": "real grind, 12 battles x4: cached with and without; ~1 ms saved a battle",
+  "ref": "38102",
+  "revert": "re-apply #1033"
  }
 ]
