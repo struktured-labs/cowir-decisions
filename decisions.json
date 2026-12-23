@@ -7928,5 +7928,15 @@
   "why": "struktured: the first moment of World 2",
   "ref": "46cd0c3a9",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-23 15:58",
+  "lane": "cowir-main",
+  "area": "onboarding",
+  "decision": "Gradual battle menu for new players",
+  "value": "Yes, opened step by step, with a Settings debug switch that unlocks everything at once, like Unlock All Party",
+  "why": "struktured: 'your idea for easing the player is reasonable but I need a debug mode to unlock everything early like I have for th espotlights'",
+  "ref": "chat 2026-12-23",
+  "revert": "he re-rules"
  }
 ]
