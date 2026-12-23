@@ -7638,5 +7638,15 @@
   "why": "struktured 2026-12-23: 'the song decideds'; matches his #502 design",
   "ref": "#502",
   "revert": "restore petition_ability per Muse in data/muses.json"
+ },
+ {
+  "date": "2026-12-23 12:17",
+  "lane": "cowir-main",
+  "area": "muses",
+  "decision": "Which instrument calls which Muse in .933",
+  "value": "Measured lead only; winds to Glissy (was synth/guitar); Caesura off until a song really falls silent",
+  "why": "battle_moods label matches the measured lead on 13 of 100 tracks; slime song reads as flute",
+  "ref": "intercom 38264",
+  "revert": "edit instrument_muse in data/music_mechanics.json"
  }
 ]
