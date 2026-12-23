@@ -7548,5 +7548,15 @@
   "why": "struktured 2026-12-23: 'if its a guitar solo muse then a guitar should be riffing hard in the song'",
   "ref": "38226",
   "revert": "cameos by lead instrument at round start"
+ },
+ {
+  "date": "2026-12-23 12:01",
+  "lane": "cowir-story",
+  "area": "lore",
+  "decision": "New Muses: Sforza (guitar), Ostina (synth); Rubato's cello; Caesura = a rest",
+  "value": "docs/lore/muses.md, The solo is hers",
+  "why": "struktured: the Muse's instrument must be what the song is playing",
+  "ref": "600c6f79c",
+  "revert": "revert it"
  }
 ]
