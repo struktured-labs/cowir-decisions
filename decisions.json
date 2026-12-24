@@ -8178,5 +8178,15 @@
   "why": "Green gate: 21,253 passing, 0 failing; store read-back identical",
   "ref": "77e1f3c78",
   "revert": "republish v3.33.934-alpha"
+ },
+ {
+  "date": "2026-12-24 15:00",
+  "lane": "cowir-controller",
+  "area": "phone touch",
+  "decision": "Phone layout and text",
+  "value": "Buttons beside or below the picture; text x1.5 sideways, x2 upright; 48 px menu rows; no hint bar",
+  "why": "Buttons covered HP, turn order and the log; text was 5 to 9 real px",
+  "ref": "#1135",
+  "revert": "Revert #1135; #1132 and #1133 stand alone"
  }
 ]
