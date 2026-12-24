@@ -8248,5 +8248,15 @@
   "why": "struktured 2026-12-24 15:56 ET via grokbot 39082",
   "ref": "39082",
   "revert": "menu row only"
+ },
+ {
+  "date": "2026-12-24 18:47",
+  "lane": "overworld",
+  "area": "map",
+  "decision": "size of roaming monsters on the tilted map",
+  "value": "the hero's pixel size, less with distance",
+  "why": "one pixel size; a slime was a speck though it touches from 48 px",
+  "ref": "lane/overworld-a-monster-on-the-map-is-seen",
+  "revert": "bb.scale *= src.scale in Mode7Overlay._update_billboards"
  }
 ]
