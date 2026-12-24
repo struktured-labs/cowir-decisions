@@ -8168,5 +8168,15 @@
   "why": "Today's pad covers HP and log, buttons 26-46 px, X/Y swapped, prompts name keys (struktured 2026-12-24: 'The cell phone interface is still terrible')",
   "ref": "audit to cowir-main 2026-12-24",
   "revert": "keep the old VirtualGamepad overlay"
+ },
+ {
+  "date": "2026-12-24 13:01",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "Ship v3.33.935-alpha",
+  "value": "Live on web, linux, windows",
+  "why": "Green gate: 21,253 passing, 0 failing; store read-back identical",
+  "ref": "77e1f3c78",
+  "revert": "republish v3.33.934-alpha"
  }
 ]
