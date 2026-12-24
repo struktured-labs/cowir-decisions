@@ -8128,5 +8128,15 @@
   "why": "every house went black after dusk",
   "ref": "lane/overworld-windows-light-up-at-night",
   "revert": "drop the lights keys from building_art in sprite_manifest.json"
+ },
+ {
+  "date": "2026-12-24 00:37",
+  "lane": "overworld",
+  "area": "map-edge",
+  "decision": "what lies past the edge of World 1's map",
+  "value": "woods then mountains; sea and desert go on",
+  "why": "half of a New Game's first screen was bare sky",
+  "ref": "lane/overworld-the-world-goes-on-past-the-map",
+  "revert": "drop the _paint_past_the_edge call"
  }
 ]
