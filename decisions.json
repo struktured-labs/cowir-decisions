@@ -8138,5 +8138,15 @@
   "why": "half of a New Game's first screen was bare sky",
   "ref": "lane/overworld-the-world-goes-on-past-the-map",
   "revert": "drop the _paint_past_the_edge call"
+ },
+ {
+  "date": "2026-12-24 04:55",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "Ship v3.33.934-alpha, the Muses",
+  "value": "Live on web, linux, windows",
+  "why": "Second gate green: 21,150 passing, 0 failing",
+  "ref": "116c0edf8",
+  "revert": "republish v3.33.933-alpha"
  }
 ]
