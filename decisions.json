@@ -8108,5 +8108,15 @@
   "why": "Green gate: 21,110 passing, 0 failing",
   "ref": "053e319e5",
   "revert": "republish v3.33.932-alpha"
+ },
+ {
+  "date": "2026-12-23 22:51",
+  "lane": "cowir-ai",
+  "area": "web",
+  "decision": "The web smoke waits for the save file in the browser, not a flat 4 s",
+  "value": "30 s budget",
+  "why": "4 s was shorter than the headless browser's real 7-9 s",
+  "ref": "#1106",
+  "revert": "revert #1106"
  }
 ]
