@@ -8198,5 +8198,15 @@
   "why": "their 3x field size was made to read lying flat; upright they were giants",
   "ref": "PR 1137",
   "revert": "drop the WanderingNPC branch in Mode7Overlay._update_billboards"
+ },
+ {
+  "date": "2026-12-24 16:52",
+  "lane": "overworld",
+  "area": "harmonia",
+  "decision": "the Forge's rear entrance",
+  "value": "cellar hatch against the smithy's east wall",
+  "why": "a flag on the lawn belonged to nothing",
+  "ref": "lane/overworld-the-forge-has-a-back-door",
+  "revert": "drop cellar_hatch and put the door back at (38,7)"
  }
 ]
