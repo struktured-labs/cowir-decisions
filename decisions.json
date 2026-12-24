@@ -8098,5 +8098,15 @@
   "why": "A first-time player has no server or key; saved settings stay for the full game",
   "ref": "lane/ai-a-demo-shows-no-ai-settings",
   "revert": "close the PR"
+ },
+ {
+  "date": "2026-12-23 22:10",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "Ship v3.33.933-alpha",
+  "value": "Live on web, linux, windows",
+  "why": "Green gate: 21,110 passing, 0 failing",
+  "ref": "053e319e5",
+  "revert": "republish v3.33.932-alpha"
  }
 ]
