@@ -8238,5 +8238,15 @@
   "why": "struktured on voice 2026-12-24 17:39 ET via grokbot 39144",
   "ref": "39144",
   "revert": "slime song only"
+ },
+ {
+  "date": "2026-12-24 17:40",
+  "lane": "struktured",
+  "area": "controls",
+  "decision": "Gamepad Auto-Heal on the field",
+  "value": "L + R together",
+  "why": "struktured 2026-12-24 15:56 ET via grokbot 39082",
+  "ref": "39082",
+  "revert": "menu row only"
  }
 ]
