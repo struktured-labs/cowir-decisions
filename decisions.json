@@ -8158,5 +8158,15 @@
   "why": "A tab closed right after saving lost the save",
   "ref": "#1111",
   "revert": "revert #1111"
+ },
+ {
+  "date": "2026-12-24 09:23",
+  "lane": "cowir-controller",
+  "area": "phone-touch",
+  "decision": "Phone controls sit in the black bars (sideways) or below the game (upright), buttons with words, tap menus directly",
+  "value": "layout",
+  "why": "Today's pad covers HP and log, buttons 26-46 px, X/Y swapped, prompts name keys (struktured 2026-12-24: 'The cell phone interface is still terrible')",
+  "ref": "audit to cowir-main 2026-12-24",
+  "revert": "keep the old VirtualGamepad overlay"
  }
 ]
