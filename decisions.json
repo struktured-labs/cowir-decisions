@@ -8148,5 +8148,15 @@
   "why": "Second gate green: 21,150 passing, 0 failing",
   "ref": "116c0edf8",
   "revert": "republish v3.33.933-alpha"
+ },
+ {
+  "date": "2026-12-24 05:59",
+  "lane": "cowir-ai",
+  "area": "web",
+  "decision": "On web the save file goes straight into the browser's storage and 'saved' waits for its answer",
+  "value": "15 s before 'not confirmed yet'",
+  "why": "A tab closed right after saving lost the save",
+  "ref": "#1111",
+  "revert": "revert #1111"
  }
 ]
