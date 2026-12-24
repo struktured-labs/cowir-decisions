@@ -8188,5 +8188,15 @@
   "why": "Buttons covered HP, turn order and the log; text was 5 to 9 real px",
   "ref": "#1135",
   "revert": "Revert #1135; #1132 and #1133 stand alone"
+ },
+ {
+  "date": "2026-12-24 16:01",
+  "lane": "overworld",
+  "area": "map",
+  "decision": "how tall a traveller is on the tilted map",
+  "value": "as tall as the player would be on that spot",
+  "why": "their 3x field size was made to read lying flat; upright they were giants",
+  "ref": "PR 1137",
+  "revert": "drop the WanderingNPC branch in Mode7Overlay._update_billboards"
  }
 ]
