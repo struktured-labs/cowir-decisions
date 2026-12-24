@@ -8118,5 +8118,15 @@
   "why": "4 s was shorter than the headless browser's real 7-9 s",
   "ref": "#1106",
   "revert": "revert #1106"
+ },
+ {
+  "date": "2026-12-23 23:48",
+  "lane": "overworld",
+  "area": "harmonia",
+  "decision": "houses at night",
+  "value": "windows light up from dusk to dawn; the chapel's glass is coloured",
+  "why": "every house went black after dusk",
+  "ref": "lane/overworld-windows-light-up-at-night",
+  "revert": "drop the lights keys from building_art in sprite_manifest.json"
  }
 ]
