@@ -8088,5 +8088,15 @@
   "why": "the exit was a flag in the middle of a paved patch inside an unbroken wall",
   "ref": "lane/overworld-harmonia-has-a-south-gate",
   "revert": "revert that commit"
+ },
+ {
+  "date": "2026-12-23 21:01",
+  "lane": "cowir-ai",
+  "area": "demo",
+  "decision": "A demo hides the 8 AI and voice-server Settings rows and keeps the LLM off",
+  "value": "8 rows hidden",
+  "why": "A first-time player has no server or key; saved settings stay for the full game",
+  "ref": "lane/ai-a-demo-shows-no-ai-settings",
+  "revert": "close the PR"
  }
 ]
