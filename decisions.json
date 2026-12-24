@@ -8078,5 +8078,15 @@
   "why": "struktured: 'lets make like 4 more renderings try to mimic some classic SNES style looks and/or playtation games that look like SNES on goofballs'",
   "ref": "intercom 38636",
   "revert": "go on with G1b"
+ },
+ {
+  "date": "2026-12-23 19:30",
+  "lane": "overworld",
+  "area": "harmonia",
+  "decision": "where you enter and leave",
+  "value": "a gate in the south wall, x 20-23, y 33; you arrive at (22,30)",
+  "why": "the exit was a flag in the middle of a paved patch inside an unbroken wall",
+  "ref": "lane/overworld-harmonia-has-a-south-gate",
+  "revert": "revert that commit"
  }
 ]
