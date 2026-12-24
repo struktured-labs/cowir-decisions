@@ -8208,5 +8208,15 @@
   "why": "a flag on the lawn belonged to nothing",
   "ref": "lane/overworld-the-forge-has-a-back-door",
   "revert": "drop cellar_hatch and put the door back at (38,7)"
+ },
+ {
+  "date": "2026-12-24 17:38",
+  "lane": "struktured",
+  "area": "art",
+  "decision": "World 1 / Harmonia look: Storybook base + Lush feel",
+  "value": "Paint ground, walls, trees, props, rooms, first World 2 street",
+  "why": "struktured on voice 2026-12-24 17:38 ET via grokbot 39136; goofballs not for World 1, noted for a later overworld",
+  "ref": "https://claude.ai/artifact/PzDHV5tyKDgKgLBLfyW2AE",
+  "revert": "keep today's tiles"
  }
 ]
