@@ -8418,5 +8418,15 @@
   "why": "tip was sliced off by the cell and floated in the wind-up frame",
   "ref": "#1172",
   "revert": "git revert ae9c742aa"
+ },
+ {
+  "date": "2026-12-25 09:52",
+  "lane": "overworld",
+  "area": "dungeons",
+  "decision": "Eight floor traps in the fire, lightning and shadow caves",
+  "value": "spikes 8%, dart 6% of max HP, poison 2% every 4 steps for 20 steps, never the last HP",
+  "why": "struktured asked for more traps",
+  "ref": "#1174",
+  "revert": "empty floor_traps in the three caves"
  }
 ]
