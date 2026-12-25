@@ -8448,5 +8448,15 @@
   "why": "Warp to Boss left every gate below shut and stranded them",
   "ref": "#1174",
   "revert": "revert 2826cb948"
+ },
+ {
+  "date": "2026-12-25 13:01",
+  "lane": "cowir-music",
+  "area": "rhythm",
+  "decision": "Umbraxis, Corrupted Guardian, elementals and two more songs follow their real beat",
+  "value": "5 rows of music_rhythm.json",
+  "why": "their stored beat ran up to 130 ms late, past the 80 ms window",
+  "ref": "lane/music-the-goblins-keep-a-steady-beat",
+  "revert": "restore the five rows"
  }
 ]
