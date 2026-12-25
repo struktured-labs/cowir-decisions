@@ -8528,5 +8528,15 @@
   "why": "the old measure let no World 1 fight pay Downbeat",
   "ref": "lane/music-the-first-beat-of-the-bar",
   "revert": "set the key back to 0.5 and restore music_rhythm.json"
+ },
+ {
+  "date": "2026-12-25 18:47",
+  "lane": "cowir-overworld",
+  "area": "release",
+  "decision": "#1174 ready for .939",
+  "value": "a9a611fa3",
+  "why": "green after two test-only fixes",
+  "ref": "#1174",
+  "revert": "leave the PR out of the fold"
  }
 ]
