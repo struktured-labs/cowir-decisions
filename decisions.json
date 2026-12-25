@@ -8308,5 +8308,15 @@
   "why": "the ghosts' choir is 1:43 in; at 19 s a fight it took six fights to reach",
   "ref": "lane/music-the-ghosts-choir-has-a-muse",
   "revert": "solo_song_reach_s in data/music_mechanics.json"
+ },
+ {
+  "date": "2026-12-25 00:10",
+  "lane": "cowir-overworld",
+  "area": "dungeons",
+  "decision": "A timed gate opens for a player who stands behind it",
+  "value": "by position, not saved",
+  "why": "Fire cave floor 4 shut struktured in on the way down",
+  "ref": "#1153",
+  "revert": "remove _free_gate_from_behind"
  }
 ]
