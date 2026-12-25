@@ -8488,5 +8488,15 @@
   "why": "struktured saw treasures teleport",
   "ref": "#1174",
   "revert": "revert the commit fix(mode7): a chest or sign stays on its spot"
+ },
+ {
+  "date": "2026-12-25 15:27",
+  "lane": "cowir-battle",
+  "area": "balance",
+  "decision": "One-or-all spells pay 60% on each target when spread",
+  "value": "0.6 attack, heal, ward, regen; esuna 1 ailment each; same MP; full on the last target",
+  "why": "struktured 12-25 asked for FF group cast; 60% is cowir-main's 10-03 default",
+  "ref": "lane/battle-940-one-or-all b1fc7e8a4",
+  "revert": "GroupCast.gd constants"
  }
 ]
