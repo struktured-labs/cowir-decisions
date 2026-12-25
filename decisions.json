@@ -8478,5 +8478,15 @@
   "why": "Green gate: 21,425 passing, 0 failing",
   "ref": "7ed498b8f",
   "revert": "republish v3.33.937-alpha"
+ },
+ {
+  "date": "2026-12-25 14:49",
+  "lane": "cowir-overworld",
+  "area": "mode7",
+  "decision": "Chests and signs always stand up on the tilted map; no lying copy and no 400 px swap",
+  "value": "always standing, faded with the ground",
+  "why": "struktured saw treasures teleport",
+  "ref": "#1174",
+  "revert": "revert the commit fix(mode7): a chest or sign stays on its spot"
  }
 ]
