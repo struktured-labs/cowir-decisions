@@ -8388,5 +8388,15 @@
   "why": "A remote has no key for the number, comparison or delete",
   "ref": "lane/controller-a-remote-edits-an-autogrind-rule",
   "revert": "drop the branch"
+ },
+ {
+  "date": "2026-12-25 06:50",
+  "lane": "overworld",
+  "area": "mode7",
+  "decision": "Far creatures vanish where the ground ends",
+  "value": "fade over the shader's own 6% edge",
+  "why": "A dog hung in the sky over the end of the demo",
+  "ref": "#1168",
+  "revert": "revert b0a780bea"
  }
 ]
