@@ -8368,5 +8368,15 @@
   "why": "A phone has no L-Stick; a queue is the player's work",
   "ref": "#1163 #1164",
   "revert": "drop #1164"
+ },
+ {
+  "date": "2026-12-25 05:30",
+  "lane": "cowir-music",
+  "area": "muse-solos",
+  "decision": "Snake fights get Glissy at 0:14; a song whose last solo is far behind restarts from the top",
+  "value": "battle_snake 14.468-18.468 s",
+  "why": "carrying on would keep her away for seven fights",
+  "ref": "lane/music-the-snakes-flute-has-a-muse",
+  "revert": "remove battle_snake solos row"
  }
 ]
