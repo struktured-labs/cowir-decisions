@@ -8518,5 +8518,15 @@
   "why": "warnings were dimmed by the cave and signs were read across spikes",
   "ref": "#1174",
   "revert": "revert a66cccde0"
+ },
+ {
+  "date": "2026-12-25 18:06",
+  "lane": "music",
+  "area": "beat-timed crits",
+  "decision": "Downbeat needs a bar agreed by kick, chords and bass in 80% of the song",
+  "value": "rhythm_downbeat_min_confidence 0.8 (was 0.5)",
+  "why": "the old measure let no World 1 fight pay Downbeat",
+  "ref": "lane/music-the-first-beat-of-the-bar",
+  "revert": "set the key back to 0.5 and restore music_rhythm.json"
  }
 ]
