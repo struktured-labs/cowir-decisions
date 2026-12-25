@@ -8408,5 +8408,15 @@
   "why": "Names were dark blue and the hero vanished between lamps",
   "ref": "lane/overworld-the-night-can-be-read",
   "revert": "revert 841c8da4a"
+ },
+ {
+  "date": "2026-12-25 07:58",
+  "lane": "sprites",
+  "area": "art",
+  "decision": "Rat King cape tip restored",
+  "value": "scrap removed, both lunges get a tucked tip",
+  "why": "tip was sliced off by the cell and floated in the wind-up frame",
+  "ref": "#1172",
+  "revert": "git revert ae9c742aa"
  }
 ]
