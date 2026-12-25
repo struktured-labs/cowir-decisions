@@ -8328,5 +8328,15 @@
   "why": "same pixel size as the other cave props; green gas read as a bush",
   "ref": "49422c413",
   "revert": "drop the four prop_art rows; the code-drawn look returns"
+ },
+ {
+  "date": "2026-12-25 03:59",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "Ship v3.33.937-alpha",
+  "value": "Live on web, linux, windows",
+  "why": "Green gate: 21,360 passing, 0 failing; fire cave softlock",
+  "ref": "b5c916275",
+  "revert": "republish v3.33.936-alpha (brings the softlock back)"
  }
 ]
