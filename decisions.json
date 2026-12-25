@@ -8278,5 +8278,15 @@
   "why": "everything else already stands",
   "ref": "lane/overworld-landmarks-stand-up",
   "revert": "drop the group line in Landmark._ready"
+ },
+ {
+  "date": "2026-12-24 23:42",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "Ship v3.33.936-alpha",
+  "value": "Live on web, linux, windows",
+  "why": "Green gate: 21,350 passing, 0 failing",
+  "ref": "82c329626",
+  "revert": "republish v3.33.935-alpha"
  }
 ]
