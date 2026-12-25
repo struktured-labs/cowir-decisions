@@ -8438,5 +8438,15 @@
   "why": "they were stored as drifting and are not; 22% of goblin beats were credited",
   "ref": "lane/music-the-goblins-keep-a-steady-beat",
   "revert": "restore the six rows"
+ },
+ {
+  "date": "2026-12-25 12:31",
+  "lane": "overworld",
+  "area": "dungeons",
+  "decision": "A warped party leaves the boss floor by the entrance",
+  "value": "one stair or portal, straight to floor 1",
+  "why": "Warp to Boss left every gate below shut and stranded them",
+  "ref": "#1174",
+  "revert": "revert 2826cb948"
  }
 ]
