@@ -8458,5 +8458,15 @@
   "why": "their stored beat ran up to 130 ms late, past the 80 ms window",
   "ref": "lane/music-the-goblins-keep-a-steady-beat",
   "revert": "restore the five rows"
+ },
+ {
+  "date": "2026-12-25 13:26",
+  "lane": "sprites",
+  "area": "art",
+  "decision": "Four fallen monsters rejoined",
+  "value": "Lockward, barbarian, hostile courtier, abstract Curator",
+  "why": "cell edge had cut the foot off and left it floating in the hit frame",
+  "ref": "lane/sprites-the-fallen-keep-their-feet",
+  "revert": "revert that commit"
  }
 ]
