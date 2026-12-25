@@ -8298,5 +8298,15 @@
   "why": "His P0 (grokbot 39243): the player is trapped on floor 4",
   "ref": "fc442e508",
   "revert": "fold it with .938 instead"
+ },
+ {
+  "date": "2026-12-25 00:07",
+  "lane": "cowir-music",
+  "area": "music",
+  "decision": "How soon a song's late solo is heard",
+  "value": "over 30 s away: the next fight starts 4 s before it",
+  "why": "the ghosts' choir is 1:43 in; at 19 s a fight it took six fights to reach",
+  "ref": "lane/music-the-ghosts-choir-has-a-muse",
+  "revert": "solo_song_reach_s in data/music_mechanics.json"
  }
 ]
