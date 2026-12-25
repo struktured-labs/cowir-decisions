@@ -8358,5 +8358,15 @@
   "why": "The SNES30 has no right stick, so a rule's number could not be changed",
   "ref": "#1165",
   "revert": "drop #1165"
+ },
+ {
+  "date": "2026-12-25 05:27",
+  "lane": "cowir-controller",
+  "area": "phone",
+  "decision": "The open battle log says only Close on a phone, and a fight resizes its text at once when the phone turns, except while a queue is held",
+  "value": "resize now, keep a held queue",
+  "why": "A phone has no L-Stick; a queue is the player's work",
+  "ref": "#1163 #1164",
+  "revert": "drop #1164"
  }
 ]
