@@ -8258,5 +8258,15 @@
   "why": "one pixel size; a slime was a speck though it touches from 48 px",
   "ref": "lane/overworld-a-monster-on-the-map-is-seen",
   "revert": "bb.scale *= src.scale in Mode7Overlay._update_billboards"
+ },
+ {
+  "date": "2026-12-24 20:08",
+  "lane": "overworld",
+  "area": "villages",
+  "decision": "who keeps hours in the other World 1 villages",
+  "value": "Tilly, Lumi, Soot-Faced Pip, the camel haggler; Grimhollow's two never sleep",
+  "why": "children ran about at midnight everywhere but Harmonia",
+  "ref": "lane/overworld-children-are-in-bed-by-night",
+  "revert": "drop the hours keys and Lumi's _on_shift"
  }
 ]
