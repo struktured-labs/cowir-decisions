@@ -8398,5 +8398,15 @@
   "why": "A dog hung in the sky over the end of the demo",
   "ref": "#1168",
   "revert": "revert b0a780bea"
+ },
+ {
+  "date": "2026-12-25 06:52",
+  "lane": "overworld",
+  "area": "villages",
+  "decision": "Names stay at day brightness at night; hero carries a small light",
+  "value": "88 px, 0.5 energy, off by day",
+  "why": "Names were dark blue and the hero vanished between lamps",
+  "ref": "lane/overworld-the-night-can-be-read",
+  "revert": "revert 841c8da4a"
  }
 ]
