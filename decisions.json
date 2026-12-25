@@ -8428,5 +8428,15 @@
   "why": "struktured asked for more traps",
   "ref": "#1174",
   "revert": "empty floor_traps in the three caves"
+ },
+ {
+  "date": "2026-12-25 11:13",
+  "lane": "cowir-music",
+  "area": "rhythm",
+  "decision": "Goblin fights use one steady beat of 158.45 bpm; five more songs from Worlds 4 to 6 corrected the same way",
+  "value": "6 rows of music_rhythm.json",
+  "why": "they were stored as drifting and are not; 22% of goblin beats were credited",
+  "ref": "lane/music-the-goblins-keep-a-steady-beat",
+  "revert": "restore the six rows"
  }
 ]
