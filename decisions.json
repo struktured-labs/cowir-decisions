@@ -8468,5 +8468,15 @@
   "why": "cell edge had cut the foot off and left it floating in the hit frame",
   "ref": "lane/sprites-the-fallen-keep-their-feet",
   "revert": "revert that commit"
+ },
+ {
+  "date": "2026-12-25 14:42",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "Ship v3.33.938-alpha",
+  "value": "Live on web, linux, windows",
+  "why": "Green gate: 21,425 passing, 0 failing",
+  "ref": "7ed498b8f",
+  "revert": "republish v3.33.937-alpha"
  }
 ]
