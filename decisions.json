@@ -8378,5 +8378,15 @@
   "why": "carrying on would keep her away for seven fights",
   "ref": "lane/music-the-snakes-flute-has-a-muse",
   "revert": "remove battle_snake solos row"
+ },
+ {
+  "date": "2026-12-25 05:54",
+  "lane": "cowir-controller",
+  "area": "input",
+  "decision": "With only a TV remote, OK on an autogrind rule cell opens a list (what it checks, comparison, value, on/off, delete); pads and keyboards are unchanged",
+  "value": "list on OK, remote only",
+  "why": "A remote has no key for the number, comparison or delete",
+  "ref": "lane/controller-a-remote-edits-an-autogrind-rule",
+  "revert": "drop the branch"
  }
 ]
