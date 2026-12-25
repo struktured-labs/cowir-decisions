@@ -8498,5 +8498,15 @@
   "why": "struktured 12-25 asked for FF group cast; 60% is cowir-main's 10-03 default",
   "ref": "lane/battle-940-one-or-all b1fc7e8a4",
   "revert": "GroupCast.gd constants"
+ },
+ {
+  "date": "2026-12-25 16:15",
+  "lane": "cowir-controller",
+  "area": "TV remote",
+  "decision": "Advance is a visible menu row on a TV",
+  "value": "OK turns it on, OK queues, the row then sends exactly the queue; last thing pressed decides remote or pad hints",
+  "why": "He could not Advance or Defer with only the TCL remote",
+  "ref": "#1183",
+  "revert": "revert #1183"
  }
 ]
