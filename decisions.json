@@ -8318,5 +8318,15 @@
   "why": "Fire cave floor 4 shut struktured in on the way down",
   "ref": "#1153",
   "revert": "remove _free_gate_from_behind"
+ },
+ {
+  "date": "2026-12-25 00:15",
+  "lane": "sprites",
+  "area": "art",
+  "decision": "floor trap art drawn 32x32 at 1x, yellow gas",
+  "value": "trap_spikes trap_vent trap_dart trap_dart_mouth",
+  "why": "same pixel size as the other cave props; green gas read as a bush",
+  "ref": "49422c413",
+  "revert": "drop the four prop_art rows; the code-drawn look returns"
  }
 ]
