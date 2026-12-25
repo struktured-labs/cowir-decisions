@@ -8268,5 +8268,15 @@
   "why": "children ran about at midnight everywhere but Harmonia",
   "ref": "lane/overworld-children-are-in-bed-by-night",
   "revert": "drop the hours keys and Lumi's _on_shift"
+ },
+ {
+  "date": "2026-12-24 21:44",
+  "lane": "overworld",
+  "area": "map",
+  "decision": "landmarks on the tilted map",
+  "value": "stand up, except the stone circle",
+  "why": "everything else already stands",
+  "ref": "lane/overworld-landmarks-stand-up",
+  "revert": "drop the group line in Landmark._ready"
  }
 ]
