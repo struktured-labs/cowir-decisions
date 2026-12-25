@@ -8288,5 +8288,15 @@
   "why": "Green gate: 21,350 passing, 0 failing",
   "ref": "82c329626",
   "revert": "republish v3.33.935-alpha"
+ },
+ {
+  "date": "2026-12-24 23:42",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "Fire cave softlock ships alone as .937",
+  "value": "old .937 becomes .938, Harmonia .939",
+  "why": "His P0 (grokbot 39243): the player is trapped on floor 4",
+  "ref": "fc442e508",
+  "revert": "fold it with .938 instead"
  }
 ]
