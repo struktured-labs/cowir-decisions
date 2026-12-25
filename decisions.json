@@ -8348,5 +8348,15 @@
   "why": "It looked shut but could be walked through",
   "ref": "lane/overworld-a-shut-gate-is-shut",
   "revert": "revert the branch's one commit"
+ },
+ {
+  "date": "2026-12-25 05:27",
+  "lane": "cowir-controller",
+  "area": "input",
+  "decision": "In the autogrind rule grid Select steps the number up and round; in autobattle Confirm opens 'Change the value'",
+  "value": "Select / Confirm list",
+  "why": "The SNES30 has no right stick, so a rule's number could not be changed",
+  "ref": "#1165",
+  "revert": "drop #1165"
  }
 ]
