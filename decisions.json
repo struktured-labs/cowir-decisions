@@ -8588,5 +8588,15 @@
   "why": "Whispering Cave floor 4 sign was cut at the left edge",
   "ref": "lane/overworld-940-signs-by-a-wall",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-26 12:40",
+  "lane": "cowir-cutscenes",
+  "area": "cutscenes",
+  "decision": "party breakup places everyone on open floor",
+  "value": "authored row kept when it fits, else a line along the corridor",
+  "why": "struktured 2026-12-25: party stuck in cave walls when talking",
+  "ref": "#1158 eb07e4d26",
+  "revert": "revert src/cutscene/PartyPopGround.gd and its call in CutsceneDirector._step_party_pop"
  }
 ]
