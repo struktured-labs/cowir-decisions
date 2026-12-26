@@ -8568,5 +8568,15 @@
   "why": "the door opened onto grass",
   "ref": "#1191 d8dd5c83c",
   "revert": "restore (10.5,26.9,14.4,27.5) in gen_harmonia_ground.py and repaint"
+ },
+ {
+  "date": "2026-12-26 12:02",
+  "lane": "cowir-overworld",
+  "area": "harmonia",
+  "decision": "eight walkers get two later lines each",
+  "value": "after the Rat King; after the Chancellor",
+  "why": "one line for the whole game, and one was wrong beside the mended cart",
+  "ref": "#1191",
+  "revert": "delete _WALKERS_LATER and its loop in HarmoniaVillage.gd"
  }
 ]
