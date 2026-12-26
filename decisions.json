@@ -8558,5 +8558,15 @@
   "why": "guards 1,111 files green",
   "ref": "#1177",
   "revert": "leave the PR out of the fold; #1174 stands alone"
+ },
+ {
+  "date": "2026-12-26 10:16",
+  "lane": "cowir-overworld",
+  "area": "harmonia",
+  "decision": "green house path moved up one row in the ground painter",
+  "value": "path starts at the door, row 26",
+  "why": "the door opened onto grass",
+  "ref": "#1191 d8dd5c83c",
+  "revert": "restore (10.5,26.9,14.4,27.5) in gen_harmonia_ground.py and repaint"
  }
 ]
