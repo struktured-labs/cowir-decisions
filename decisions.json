@@ -8638,5 +8638,15 @@
   "why": "Playtest: Pyrroth said resistant to ice and still took 1.5x. One step keeps his 'stack ice' tip and one-shot possible",
   "ref": "#1202",
   "revert": "BattleManager._maybe_apply_elemental_adaptation: restore the append-only branch"
+ },
+ {
+  "date": "2026-12-26 17:58",
+  "lane": "overworld",
+  "area": "caves",
+  "decision": "A walked floor rolls half the fights in the Whispering Cave too; the annex does not count",
+  "value": "WALKED_RATE 0.5",
+  "why": "Turning back to rest cost full fights",
+  "ref": "#1201 (.942)",
+  "revert": "Remove the has_walked lines in WhisperingCave.gd"
  }
 ]
