@@ -8538,5 +8538,15 @@
   "why": "green after two test-only fixes",
   "ref": "#1174",
   "revert": "leave the PR out of the fold"
+ },
+ {
+  "date": "2026-12-25 19:01",
+  "lane": "cowir-sprites",
+  "area": "art",
+  "decision": "Harmonia's hatch, sword rack and fence redrawn by script",
+  "value": "three PNGs, no spend",
+  "why": "old drawings stood out against the new village",
+  "ref": "lane/sprites-940-harmonias-old-three",
+  "revert": "drop the three prop_art rows"
  }
 ]
