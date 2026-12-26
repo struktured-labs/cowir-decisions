@@ -8598,5 +8598,15 @@
   "why": "struktured 2026-12-25: party stuck in cave walls when talking",
   "ref": "#1158 eb07e4d26",
   "revert": "revert src/cutscene/PartyPopGround.gd and its call in CutsceneDirector._step_party_pop"
+ },
+ {
+  "date": "2026-12-26 12:43",
+  "lane": "cowir-sprites",
+  "area": "sprites",
+  "decision": "Hippie's standing frames mirrored for .940",
+  "value": "drawn_facing right",
+  "why": "his two-coloured shorts swapped legs between standing and striking",
+  "ref": "lane/sprites-940-the-hippies-shorts",
+  "revert": "git revert the commit"
  }
 ]
