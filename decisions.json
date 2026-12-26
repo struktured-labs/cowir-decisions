@@ -8628,5 +8628,15 @@
   "why": "backtracking for the Big Key was too many fights",
   "ref": "lane/overworld-941-a-walked-floor-is-quieter",
   "revert": "set WALKED_RATE to 1.0 in DragonCave.gd"
+ },
+ {
+  "date": "2026-12-26 13:54",
+  "lane": "cowir-battle",
+  "area": "combat",
+  "decision": "A boss that adapts moves an element one step: weak 1.5x to normal 1.0x, normal to resisted 0.5x",
+  "value": "one step",
+  "why": "Playtest: Pyrroth said resistant to ice and still took 1.5x. One step keeps his 'stack ice' tip and one-shot possible",
+  "ref": "#1202",
+  "revert": "BattleManager._maybe_apply_elemental_adaptation: restore the append-only branch"
  }
 ]
