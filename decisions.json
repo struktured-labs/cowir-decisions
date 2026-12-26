@@ -8608,5 +8608,15 @@
   "why": "his two-coloured shorts swapped legs between standing and striking",
   "ref": "lane/sprites-940-the-hippies-shorts",
   "revert": "git revert the commit"
+ },
+ {
+  "date": "2026-12-26 13:13",
+  "lane": "cowir-overworld",
+  "area": "caves",
+  "decision": "solid rock drawn nearly black",
+  "value": "colour 0.10,0.09,0.16 before cave dark",
+  "why": "rock and corridor looked the same",
+  "ref": "lane/overworld-940-solid-rock-is-dark",
+  "revert": "revert the commit"
  }
 ]
