@@ -8578,5 +8578,15 @@
   "why": "one line for the whole game, and one was wrong beside the mended cart",
   "ref": "#1191",
   "revert": "delete _WALKERS_LATER and its loop in HarmoniaVillage.gd"
+ },
+ {
+  "date": "2026-12-26 12:05",
+  "lane": "cowir-overworld",
+  "area": "signs",
+  "decision": "words slide sideways to stay on screen",
+  "value": "just enough to fit, 4 px margin",
+  "why": "Whispering Cave floor 4 sign was cut at the left edge",
+  "ref": "lane/overworld-940-signs-by-a-wall",
+  "revert": "revert the commit"
  }
 ]
