@@ -8548,5 +8548,15 @@
   "why": "old drawings stood out against the new village",
   "ref": "lane/sprites-940-harmonias-old-three",
   "revert": "drop the three prop_art rows"
+ },
+ {
+  "date": "2026-12-25 20:27",
+  "lane": "cowir-overworld",
+  "area": "release",
+  "decision": "#1177 Harmonia's new look ready for .939",
+  "value": "53bc1cf82b7335d279fbd2326fb0af8d1d53f976",
+  "why": "guards 1,111 files green",
+  "ref": "#1177",
+  "revert": "leave the PR out of the fold; #1174 stands alone"
  }
 ]
