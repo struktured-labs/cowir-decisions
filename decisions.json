@@ -8618,5 +8618,15 @@
   "why": "rock and corridor looked the same",
   "ref": "lane/overworld-940-solid-rock-is-dark",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-26 13:54",
+  "lane": "cowir-overworld",
+  "area": "caves",
+  "decision": "encounter rate on a floor already walked this visit",
+  "value": "x0.5",
+  "why": "backtracking for the Big Key was too many fights",
+  "ref": "lane/overworld-941-a-walked-floor-is-quieter",
+  "revert": "set WALKED_RATE to 1.0 in DragonCave.gd"
  }
 ]
