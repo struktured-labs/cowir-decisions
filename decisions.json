@@ -8798,5 +8798,15 @@
   "why": "at 200% every box was 510 of 720 px and hid the speaker",
   "ref": "#1221 97f9890d5",
   "revert": "drop the minf in CutsceneDialogue._box_metrics"
+ },
+ {
+  "date": "2026-12-27 17:44",
+  "lane": "cowir-music",
+  "area": "music",
+  "decision": "Three more World 1 Muses",
+  "value": "Mordaine brass 0:12, Elder Mushroom guitar 1:18, Umbraxis choir 2:07",
+  "why": "His ruling 2026-12-24: expand Muses across World 1; clearest solos first",
+  "ref": "#1232 7f2c0528e",
+  "revert": "remove the solos rows and assets/audio/music_solo/boss_*.ogg"
  }
 ]
