@@ -8718,5 +8718,15 @@
   "why": "no code opens a flank; first steal is guaranteed and cracks the plate",
   "ref": "415fee65aaf58942bf8b42498cd6ed63b9ed23b9",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-27 04:21",
+  "lane": "story",
+  "area": "duel-tips",
+  "decision": "Lockward advice: steal first (corrects the entry before this: the PR is #1226)",
+  "value": "PR #1226",
+  "why": "no code opens a flank; first steal is guaranteed and cracks the plate",
+  "ref": "415fee65aaf58942bf8b42498cd6ed63b9ed23b9",
+  "revert": "revert the commit"
  }
 ]
