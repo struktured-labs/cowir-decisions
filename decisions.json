@@ -8708,5 +8708,15 @@
   "why": "The lines were words only; players who heard them saw no effect",
   "ref": "PR #1225, intercom 39796",
   "revert": "Drop _raise_posture_ward"
+ },
+ {
+  "date": "2026-12-27 04:20",
+  "lane": "story",
+  "area": "duel-tips",
+  "decision": "Lockward advice: steal first, not wait for a flank",
+  "value": "#1225-area text",
+  "why": "no code opens a flank; first steal is guaranteed and cracks the plate",
+  "ref": "415fee65aaf58942bf8b42498cd6ed63b9ed23b9",
+  "revert": "revert the commit"
  }
 ]
