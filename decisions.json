@@ -8788,5 +8788,15 @@
   "why": "A 2026-08-22 change to lock the castle locked the capital with it by accident, while three quests and Theron send players there",
   "ref": "bad8511ca, PR #1230, intercom 39937",
   "revert": "Move ScripturaEntrance back under _castle_is_earned"
+ },
+ {
+  "date": "2026-12-27 15:46",
+  "lane": "cutscenes",
+  "area": "dialogue",
+  "decision": "Above 100% Text Size a talk box is as tall as its longest line needs",
+  "value": "one height per conversation, 150 px floor, never taller than before",
+  "why": "at 200% every box was 510 of 720 px and hid the speaker",
+  "ref": "#1221 97f9890d5",
+  "revert": "drop the minf in CutsceneDialogue._box_metrics"
  }
 ]
