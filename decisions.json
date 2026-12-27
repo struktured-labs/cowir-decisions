@@ -8678,5 +8678,15 @@
   "why": "Rock looked like corridors; a sign was cut off",
   "ref": "#1200 (.941)",
   "revert": "Remove the DeepRock child in WhisperingCave.gd and DragonCave.gd"
+ },
+ {
+  "date": "2026-12-27 03:49",
+  "lane": "cutscenes",
+  "area": "chapter7",
+  "decision": "The Tempo hops and raises dust as it runs; listeners face the opener",
+  "value": "strides 3, hop 14 art px",
+  "why": "it slid with still legs; the row's ends had their backs to the talk",
+  "ref": "#1185 46c929f99",
+  "revert": "remove strides in world1_chapter7.json; drop the face_toward loop in _step_party_pop"
  }
 ]
