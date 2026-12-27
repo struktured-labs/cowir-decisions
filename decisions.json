@@ -8728,5 +8728,15 @@
   "why": "no code opens a flank; first steal is guaranteed and cracks the plate",
   "ref": "415fee65aaf58942bf8b42498cd6ed63b9ed23b9",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-27 04:36",
+  "lane": "cowir-music",
+  "area": "music",
+  "decision": "First beat of the bar pays its bonus in every song whose bar line is sure",
+  "value": "52 of 100 songs, confidence 0.8 or more",
+  "why": "Only 3 songs paid it before; unsure songs keep the plain beat bonus",
+  "ref": "#1189 91b47f58b",
+  "revert": "rhythm_downbeat_min_confidence in data/music_mechanics.json"
  }
 ]
