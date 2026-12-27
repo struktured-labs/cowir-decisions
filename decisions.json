@@ -8738,5 +8738,15 @@
   "why": "Only 3 songs paid it before; unsure songs keep the plain beat bonus",
   "ref": "#1189 91b47f58b",
   "revert": "rhythm_downbeat_min_confidence in data/music_mechanics.json"
+ },
+ {
+  "date": "2026-12-27 07:06",
+  "lane": "overworld",
+  "area": "dungeons",
+  "decision": "A gate to the front door stands by the boss floor's stair once the boss is beaten",
+  "value": "3 cells beside the stair, pressed",
+  "why": "Walking back 4-5 empty floors had no purpose",
+  "ref": "lane/overworld-943-a-way-out-after-the-boss (.943)",
+  "revert": "Remove the WayOut branch in DragonCave.gd and WhisperingCave.gd"
  }
 ]
