@@ -8658,5 +8658,15 @@
   "why": "Web refused .939 over 0 vs 0.0 in a solo's loop settings; a fix alone put web level the same evening. The suite that counted was deploy_web's own full run on the exact commit, not a second fold gate",
   "ref": "v3.33.940-alpha 31ff80351",
   "revert": "Renumber only; nothing in the game to revert"
+ },
+ {
+  "date": "2026-12-26 21:07",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "Skeleton Knight keeps his spoken promise not to strike while the Fighter guards",
+  "value": "holds at most 2 rounds in a row, warns first",
+  "why": "His voiced line, persona and Bestiary promise it and the AI ignored it; players who trusted him got hit. No re-recording needed",
+  "ref": "intercom 39684",
+  "revert": "Remove the hold from _ai_tank"
  }
 ]
