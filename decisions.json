@@ -8688,5 +8688,15 @@
   "why": "it slid with still legs; the row's ends had their backs to the talk",
   "ref": "#1185 46c929f99",
   "revert": "remove strides in world1_chapter7.json; drop the face_toward loop in _step_party_pop"
+ },
+ {
+  "date": "2026-12-27 03:50",
+  "lane": "battle",
+  "area": "boss postures",
+  "decision": "a *_resist posture wards one step for 2 rounds",
+  "value": "weak 1.5->1.0, normal 1.0->0.5, resisted unchanged",
+  "why": "five bosses announced a resistance that did nothing; one step matches #1202's adaptation",
+  "ref": "4368cdc9e",
+  "revert": "drop _raise_posture_ward"
  }
 ]
