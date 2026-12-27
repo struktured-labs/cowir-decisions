@@ -8698,5 +8698,15 @@
   "why": "five bosses announced a resistance that did nothing; one step matches #1202's adaptation",
   "ref": "4368cdc9e",
   "revert": "drop _raise_posture_ward"
+ },
+ {
+  "date": "2026-12-27 03:51",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "A boss that says it resists an element really does",
+  "value": "one damage step down for 2 rounds, any element, dispellable",
+  "why": "The lines were words only; players who heard them saw no effect",
+  "ref": "PR #1225, intercom 39796",
+  "revert": "Drop _raise_posture_ward"
  }
 ]
