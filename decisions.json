@@ -8748,5 +8748,15 @@
   "why": "Walking back 4-5 empty floors had no purpose",
   "ref": "lane/overworld-943-a-way-out-after-the-boss (.943)",
   "revert": "Remove the WayOut branch in DragonCave.gd and WhisperingCave.gd"
+ },
+ {
+  "date": "2026-12-27 10:58",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "Suite, staged web build and browser smoke run together on the fold commit before the tag",
+  "value": "v3.33.941-alpha",
+  "why": "A web-only red split .939 after desktop had shipped; building web first shows it before anything is public, at no extra time",
+  "ref": "v3.33.941-alpha 7c74eb6ea",
+  "revert": "Go back to chain_when_quiet.sh NNN"
  }
 ]
