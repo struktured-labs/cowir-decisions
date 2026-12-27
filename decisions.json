@@ -8768,5 +8768,15 @@
   "why": "Players could not tell which dragon to fight first",
   "ref": "#1230 (.943)",
   "revert": "Remove the next_seal rows in QuestTracker.OBJECTIVES"
+ },
+ {
+  "date": "2026-12-27 15:09",
+  "lane": "overworld",
+  "area": "map",
+  "decision": "Scriptura's road opens with Theron's castle scene, not after all four dragons",
+  "value": "castle_harmonia_revealed()",
+  "why": "Locked by accident with the castle on 2026-08-22; three quests need it",
+  "ref": "#1230 (.943)",
+  "revert": "Make _scriptura_road_is_open return _castle_is_earned(gs)"
  }
 ]
