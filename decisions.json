@@ -8668,5 +8668,15 @@
   "why": "His voiced line, persona and Bestiary promise it and the AI ignored it; players who trusted him got hit. No re-recording needed",
   "ref": "intercom 39684",
   "revert": "Remove the hold from _ai_tank"
+ },
+ {
+  "date": "2026-12-27 02:24",
+  "lane": "overworld",
+  "area": "caves",
+  "decision": "Solid cave rock is nearly black; signs by a wall slide into view; Fire 4's plate sign shortened",
+  "value": "ROCK 0.10,0.09,0.16",
+  "why": "Rock looked like corridors; a sign was cut off",
+  "ref": "#1200 (.941)",
+  "revert": "Remove the DeepRock child in WhisperingCave.gd and DragonCave.gd"
  }
 ]
