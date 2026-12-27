@@ -8808,5 +8808,15 @@
   "why": "His ruling 2026-12-24: expand Muses across World 1; clearest solos first",
   "ref": "#1232 7f2c0528e",
   "revert": "remove the solos rows and assets/audio/music_solo/boss_*.ogg"
+ },
+ {
+  "date": "2026-12-27 17:44",
+  "lane": "cowir-music",
+  "area": "tips",
+  "decision": "A one-time tip explains On beat!",
+  "value": "shown with the third beat hit by hand",
+  "why": "The popup had shown since 2026-12-10 with no explanation",
+  "ref": "#1232 7f2c0528e",
+  "revert": "BEATS_BEFORE_THE_TIP in BattleScene.gd, or drop on_the_beat from TutorialHints.gd"
  }
 ]
