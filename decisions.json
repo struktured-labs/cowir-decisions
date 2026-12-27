@@ -8778,5 +8778,15 @@
   "why": "Locked by accident with the castle on 2026-08-22; three quests need it",
   "ref": "#1230 (.943)",
   "revert": "Make _scriptura_road_is_open return _castle_is_earned(gs)"
+ },
+ {
+  "date": "2026-12-27 15:10",
+  "lane": "cowir-main",
+  "area": "overworld",
+  "decision": "The road to Scriptura opens after the Rat King again, in .942",
+  "value": "opens with Theron's castle scene; castle still needs all four dragons",
+  "why": "A 2026-08-22 change to lock the castle locked the capital with it by accident, while three quests and Theron send players there",
+  "ref": "bad8511ca, PR #1230, intercom 39937",
+  "revert": "Move ScripturaEntrance back under _castle_is_earned"
  }
 ]
