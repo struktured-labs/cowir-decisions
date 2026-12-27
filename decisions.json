@@ -8648,5 +8648,15 @@
   "why": "Turning back to rest cost full fights",
   "ref": "#1201 (.942)",
   "revert": "Remove the has_walked lines in WhisperingCave.gd"
+ },
+ {
+  "date": "2026-12-26 19:07",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "Ship the web fix alone as .940; the planned .940 batch becomes .941",
+  "value": "v3.33.940-alpha",
+  "why": "Web refused .939 over 0 vs 0.0 in a solo's loop settings; a fix alone put web level the same evening. The suite that counted was deploy_web's own full run on the exact commit, not a second fold gate",
+  "ref": "v3.33.940-alpha 31ff80351",
+  "revert": "Renumber only; nothing in the game to revert"
  }
 ]
