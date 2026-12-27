@@ -8758,5 +8758,15 @@
   "why": "A web-only red split .939 after desktop had shipped; building web first shows it before anything is public, at no extra time",
   "ref": "v3.33.941-alpha 7c74eb6ea",
   "revert": "Go back to chain_when_quiet.sh NNN"
+ },
+ {
+  "date": "2026-12-27 14:19",
+  "lane": "overworld",
+  "area": "hud",
+  "decision": "The goal strip names the next dragon and its village, weakest first",
+  "value": "fire, ice, lightning, shadow",
+  "why": "Players could not tell which dragon to fight first",
+  "ref": "#1230 (.943)",
+  "revert": "Remove the next_seal rows in QuestTracker.OBJECTIVES"
  }
 ]
