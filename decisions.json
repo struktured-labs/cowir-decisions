@@ -8878,5 +8878,15 @@
   "why": "World 1 Muses, instrument checked with an audio tagger",
   "ref": "#1267 56ca4c2ca",
   "revert": "remove the solos rows and the three music_solo files"
+ },
+ {
+  "date": "2026-12-28 09:34",
+  "lane": "cowir-music",
+  "area": "settings",
+  "decision": "Sound Delay setting for late speakers",
+  "value": "0 to 250 ms, default 0",
+  "why": "A TV plays sound late and a well-timed press missed the beat",
+  "ref": "#1267 56ca4c2ca",
+  "revert": "GameState.sound_delay_ms and its Settings row"
  }
 ]
