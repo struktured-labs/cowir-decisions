@@ -8818,5 +8818,15 @@
   "why": "The popup had shown since 2026-12-10 with no explanation",
   "ref": "#1232 7f2c0528e",
   "revert": "BEATS_BEFORE_THE_TIP in BattleScene.gd, or drop on_the_beat from TutorialHints.gd"
+ },
+ {
+  "date": "2026-12-27 23:29",
+  "lane": "cowir-main",
+  "area": "battle",
+  "decision": "Diamond and Spread formations get real effects",
+  "value": "Diamond: 1 in 3 single blows go to the tank; Spread: -15% party-wide damage, +10% single",
+  "why": "The menu and tips promised effects since April and nothing read them",
+  "ref": "intercom 40097, fddf4f24b",
+  "revert": "Remove both rules and change the words"
  }
 ]
