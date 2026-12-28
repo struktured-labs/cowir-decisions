@@ -8898,5 +8898,15 @@
   "why": "The card says the story waits there; a taste of World 2 is a good last impression",
   "ref": "intercom 40270",
   "revert": "Show the card a few steps from the portal"
+ },
+ {
+  "date": "2026-12-28 17:53",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "Ship .943 after resuming its gate past a box freeze",
+  "value": "v3.33.943-alpha",
+  "why": "The full suite passed before the 14:15 freeze; the web build, smoke and checks were rerun on the same commit with a local-only tag carrying that evidence; one selftest red was shown to come from that local tag",
+  "ref": "v3.33.943-alpha 01204dc09",
+  "revert": "Republish v3.33.942-alpha"
  }
 ]
