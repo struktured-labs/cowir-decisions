@@ -8848,5 +8848,15 @@
   "why": "promised since April, did nothing; numbers by cowir-main 40098",
   "ref": "da0c81555",
   "revert": "BattleFormation consts back to 0 / 1.0"
+ },
+ {
+  "date": "2026-12-28 01:21",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "Ship .942 overnight",
+  "value": "v3.33.942-alpha",
+  "why": "Green gate; includes the reopened road to Scriptura",
+  "ref": "v3.33.942-alpha 9d7763288",
+  "revert": "Republish v3.33.941-alpha"
  }
 ]
