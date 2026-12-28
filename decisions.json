@@ -8828,5 +8828,15 @@
   "why": "The menu and tips promised effects since April and nothing read them",
   "ref": "intercom 40097, fddf4f24b",
   "revert": "Remove both rules and change the words"
+ },
+ {
+  "date": "2026-12-27 23:53",
+  "lane": "cowir-controller",
+  "area": "Android TV",
+  "decision": "With only a TV remote, the party runs without a held button",
+  "value": "run speed 1.7x by default; Settings row turns it off",
+  "why": "a remote has no button to hold; walking everywhere is slow",
+  "ref": "lane/controller-944-a-remote-runs",
+  "revert": "GameState.runs_without_holding: return dash_always_on"
  }
 ]
