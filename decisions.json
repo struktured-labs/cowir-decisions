@@ -8838,5 +8838,15 @@
   "why": "a remote has no button to hold; walking everywhere is slow",
   "ref": "lane/controller-944-a-remote-runs",
   "revert": "GameState.runs_without_holding: return dash_always_on"
+ },
+ {
+  "date": "2026-12-27 23:55",
+  "lane": "battle",
+  "area": "formations",
+  "decision": "Diamond and Spread get their rules",
+  "value": "Diamond 1/3 of single blows to the tank; Spread wide x0.85, single x1.10",
+  "why": "promised since April, did nothing; numbers by cowir-main 40098",
+  "ref": "da0c81555",
+  "revert": "BattleFormation consts back to 0 / 1.0"
  }
 ]
