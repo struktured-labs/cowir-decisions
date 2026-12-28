@@ -8868,5 +8868,15 @@
   "why": "13 songs said the opposite or nothing, Glacius and the fungoids among them",
   "ref": "#1270",
   "revert": "sway_line and the aggro_lean guard in MusicMechanics.gd"
+ },
+ {
+  "date": "2026-12-28 09:34",
+  "lane": "cowir-music",
+  "area": "music",
+  "decision": "Sforza's guitar for the Arbiter, the Warden and the imp",
+  "value": "1:46, 1:53, 1:48, lifted 3.8 / 3.4 / 3.9 dB",
+  "why": "World 1 Muses, instrument checked with an audio tagger",
+  "ref": "#1267 56ca4c2ca",
+  "revert": "remove the solos rows and the three music_solo files"
  }
 ]
