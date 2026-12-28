@@ -8888,5 +8888,15 @@
   "why": "A TV plays sound late and a well-timed press missed the beat",
   "ref": "#1267 56ca4c2ca",
   "revert": "GameState.sound_delay_ms and its Settings row"
+ },
+ {
+  "date": "2026-12-28 10:13",
+  "lane": "cowir-main",
+  "area": "story",
+  "decision": "Demo players may walk the World 2 street after the end card",
+  "value": "street open, every way on shows the end card, no World 2 scene or boss starts there",
+  "why": "The card says the story waits there; a taste of World 2 is a good last impression",
+  "ref": "intercom 40270",
+  "revert": "Show the card a few steps from the portal"
  }
 ]
