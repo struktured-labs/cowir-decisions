@@ -8858,5 +8858,15 @@
   "why": "Green gate; includes the reopened road to Scriptura",
   "ref": "v3.33.942-alpha 9d7763288",
   "revert": "Republish v3.33.941-alpha"
+ },
+ {
+  "date": "2026-12-28 07:31",
+  "lane": "cowir-music",
+  "area": "music",
+  "decision": "The music line follows what moves the foes",
+  "value": "aggression decides; the mood lean never works against it",
+  "why": "13 songs said the opposite or nothing, Glacius and the fungoids among them",
+  "ref": "#1270",
+  "revert": "sway_line and the aggro_lean guard in MusicMechanics.gd"
  }
 ]
