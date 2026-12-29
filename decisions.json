@@ -9138,5 +9138,15 @@
   "why": "playtest: slide carried party behind F4 cracked wall; floor change restores control",
   "ref": "#1309 3fa77ff32",
   "revert": "revert 3fa77ff32"
+ },
+ {
+  "date": "2026-12-29 09:33",
+  "lane": "cowir-overworld",
+  "area": "castle",
+  "decision": "F4 save crystal before Mordaine",
+  "value": "extra_save_floors=[4]; crystal by stairs_down when no stairs_up",
+  "why": "playtest: losing to Mordaine replayed the Warden",
+  "ref": "#1310 a86131419",
+  "revert": "revert a86131419"
  }
 ]
