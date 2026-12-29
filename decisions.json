@@ -8978,5 +8978,15 @@
   "why": "A pair can match as masters and part after encoding",
   "ref": "#1270 0ad0027da",
   "revert": "chain.sh.tmpl back to --masters"
+ },
+ {
+  "date": "2026-12-29 02:31",
+  "lane": "cowir-overworld",
+  "area": "dungeons",
+  "decision": "W1 boss stair sign names the boss (opt-in per cave)",
+  "value": "Pyrroth/Glacius/Voltharion/Umbraxis/Chancellor Mordaine",
+  "why": "matches Whispering Cave; later worlds keep generic to avoid spoilers",
+  "ref": "#1277",
+  "revert": "revert the commit"
  }
 ]
