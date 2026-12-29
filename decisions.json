@@ -9058,5 +9058,15 @@
   "why": "#1255: you arrived a tile beside a re-centred door; examines still anchor on the authored entrance",
   "ref": "#1298 2a993fc28",
   "revert": "revert 2a993fc28"
+ },
+ {
+  "date": "2026-12-29 06:39",
+  "lane": "cowir-overworld",
+  "area": "cave",
+  "decision": "carry PR #1259 cave-duel hold in .945",
+  "value": "cherry-picked 379857301 as 770d514ab",
+  "why": "cowir-main 40576 assigned it; demo-relevant #1250",
+  "ref": "#1277 770d514ab",
+  "revert": "revert 770d514ab"
  }
 ]
