@@ -9088,5 +9088,15 @@
   "why": "Gate green; audit clean; store read-back CURRENT on all three",
   "ref": "tmp/_detached/v3.33.944-alpha/publish.log",
   "revert": "Publish .943 again"
+ },
+ {
+  "date": "2026-12-29 08:32",
+  "lane": "cowir-main",
+  "area": "tools",
+  "decision": "The web gate prints the block gate_line.py reads",
+  "value": "tag numbers derived, not typed",
+  "why": ".944's gated: line was hand-copied because gate_line could not read the new web gate's log",
+  "ref": "lane/main-945-the-web-gate-feeds-the-tag fba529301",
+  "revert": "Revert the commit"
  }
 ]
