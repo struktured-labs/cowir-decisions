@@ -9128,5 +9128,15 @@
   "why": "He merged it himself outside the slot order; no file overlap with slots 1-3; gate + sweep cover the combined tree",
   "ref": "tmp/fold_args_945.queue",
   "revert": "Fold on the .944 tag instead"
+ },
+ {
+  "date": "2026-12-29 09:33",
+  "lane": "cowir-overworld",
+  "area": "dungeon",
+  "decision": "adopt #1229 ice-slide fix",
+  "value": "cherry-picked 76d710ab4 as 3fa77ff32 (#1309)",
+  "why": "playtest: slide carried party behind F4 cracked wall; floor change restores control",
+  "ref": "#1309 3fa77ff32",
+  "revert": "revert 3fa77ff32"
  }
 ]
