@@ -9108,5 +9108,15 @@
   "why": "A real W1 fight (Harmonia floor 3) with a tapped guitar solo early in the song; his 12-24 ruling expands Muses across W1",
   "ref": "lane/music-946-the-meta-knight-plays-his-own-guitar",
   "revert": "remove the solos row and assets/audio/music_solo/boss_meta_knight.ogg"
+ },
+ {
+  "date": "2026-12-29 08:43",
+  "lane": "cowir-main",
+  "area": "tools",
+  "decision": "pre_ready_guards selects walkers that build res:// in two pieces",
+  "value": "tree leg also matches a bare \"<tree>/ string; PRE_READY_NAMES=1 lists names",
+  "why": ".945 title PNG skipped the artist ledger guard; 74 tests build paths by concatenation",
+  "ref": "lane/main-945-a-split-path-is-still-a-walk 53baa52cb",
+  "revert": "Revert the commit"
  }
 ]
