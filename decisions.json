@@ -8998,5 +8998,15 @@
   "why": "All nine READY with 0 failing; fold equals adhoc's swept tree; sprites absent since 12-28 16:54",
   "ref": "intercom 40545, tmp/fold944.out",
   "revert": "Drop the fold branch; main unchanged"
+ },
+ {
+  "date": "2026-12-29 04:16",
+  "lane": "cowir-overworld",
+  "area": "dungeons",
+  "decision": "Rivet Row boss_flag_key renamed to rivet_row_tunnels_cleared",
+  "value": "was rivet_row_tunnels_walked",
+  "why": "same name as the walked-floors record; is_story_flag_set reads both; nothing wrote or read it",
+  "ref": "#1277",
+  "revert": "revert the commit"
  }
 ]
