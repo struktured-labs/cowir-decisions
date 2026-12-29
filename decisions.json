@@ -8908,5 +8908,15 @@
   "why": "The full suite passed before the 14:15 freeze; the web build, smoke and checks were rerun on the same commit with a local-only tag carrying that evidence; one selftest red was shown to come from that local tag",
   "ref": "v3.33.943-alpha 01204dc09",
   "revert": "Republish v3.33.942-alpha"
+ },
+ {
+  "date": "2026-12-28 20:39",
+  "lane": "cowir-main",
+  "area": "story",
+  "decision": "Construct's 'Wrong element. I felt nothing.' gets new words, the fight stays",
+  "value": "reword + one take for .945",
+  "why": "A wrong element lands at 1.0 vs 1.5; the line overstated it",
+  "ref": "intercom 40405",
+  "revert": "Make a wrong element do nothing instead"
  }
 ]
