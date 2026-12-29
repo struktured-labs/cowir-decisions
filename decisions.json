@@ -9078,5 +9078,15 @@
   "why": "#1255: it said Overworld everywhere; one name source with the save slot",
   "ref": "#1299 8e3f5a858",
   "revert": "revert 8e3f5a858"
+ },
+ {
+  "date": "2026-12-29 07:08",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "Publish v3.33.944-alpha",
+  "value": "LIVE on web/linux/windows @ 3925af694",
+  "why": "Gate green; audit clean; store read-back CURRENT on all three",
+  "ref": "tmp/_detached/v3.33.944-alpha/publish.log",
+  "revert": "Publish .943 again"
  }
 ]
