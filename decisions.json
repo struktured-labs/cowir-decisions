@@ -8918,5 +8918,15 @@
   "why": "A wrong element lands at 1.0 vs 1.5; the line overstated it",
   "ref": "intercom 40405",
   "revert": "Make a wrong element do nothing instead"
+ },
+ {
+  "date": "2026-12-28 22:33",
+  "lane": "cowir-main",
+  "area": "save",
+  "decision": "Fix the missing autosave for new games in .944",
+  "value": "fill GameState.player_party when the party is made or restored; controller, extra slot",
+  "why": "A new game that never opened the field menu got no autosave at all, silently, until the first menu open",
+  "ref": "intercom 40445-40446",
+  "revert": "Remove the extra sync calls"
  }
 ]
