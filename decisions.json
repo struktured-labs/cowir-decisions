@@ -9028,5 +9028,15 @@
   "why": "the tips promise it; the monster AI made a 1-HP Cleric re-cast Praesidium (#1251). Early fights get easier (issue: 26% -> 61% vs three wolves); no number changed",
   "ref": "#1291 @ 6e7eef432",
   "revert": "drop waits_for_spotlight from the _process_ai_selection gate"
+ },
+ {
+  "date": "2026-12-29 04:52",
+  "lane": "cowir-overworld",
+  "area": "villages",
+  "decision": "Harmonia sleeper counts beaten dragons",
+  "value": "SLEEPER_COUNTS 1-4",
+  "why": "Harmonia was the one W1 town that never noticed a dragon fall",
+  "ref": "#1277",
+  "revert": "revert the commit"
  }
 ]
