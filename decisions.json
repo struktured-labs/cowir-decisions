@@ -9148,5 +9148,15 @@
   "why": "playtest: losing to Mordaine replayed the Warden",
   "ref": "#1310 a86131419",
   "revert": "revert a86131419"
+ },
+ {
+  "date": "2026-12-29 09:34",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "Sandrift/Stormspire overlap left as is",
+  "value": "no change",
+  "why": "overlap by design; nearest-door press pinned since 12-16",
+  "ref": "40647 reply",
+  "revert": "n/a"
  }
 ]
