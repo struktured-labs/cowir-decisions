@@ -9018,5 +9018,15 @@
   "why": "A squash or rebase READY can drop work an earlier READY vouched for; .944 controller squash was checked by hand",
   "ref": "lane/main-945-a-moved-tip-keeps-its-ready 03dd36743",
   "revert": "Revert the commit"
+ },
+ {
+  "date": "2026-12-29 04:27",
+  "lane": "cowir-battle",
+  "area": "battle/balance",
+  "decision": "locked heroes run their own autobattle rules",
+  "value": "waits_for_spotlight -> _process_grid_autobattle",
+  "why": "the tips promise it; the monster AI made a 1-HP Cleric re-cast Praesidium (#1251). Early fights get easier (issue: 26% -> 61% vs three wolves); no number changed",
+  "ref": "#1291 @ 6e7eef432",
+  "revert": "drop waits_for_spotlight from the _process_ai_selection gate"
  }
 ]
