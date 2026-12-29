@@ -9098,5 +9098,15 @@
   "why": ".944's gated: line was hand-copied because gate_line could not read the new web gate's log",
   "ref": "lane/main-945-the-web-gate-feeds-the-tag fba529301",
   "revert": "Revert the commit"
+ },
+ {
+  "date": "2026-12-29 08:40",
+  "lane": "cowir-music",
+  "area": "muse",
+  "decision": "The Meta Knight gets a guitar Muse",
+  "value": "boss_meta_knight solo 20.836-40.848, guitar, lifted +4 dB",
+  "why": "A real W1 fight (Harmonia floor 3) with a tapped guitar solo early in the song; his 12-24 ruling expands Muses across W1",
+  "ref": "lane/music-946-the-meta-knight-plays-his-own-guitar",
+  "revert": "remove the solos row and assets/audio/music_solo/boss_meta_knight.ogg"
  }
 ]
