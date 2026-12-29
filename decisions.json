@@ -9038,5 +9038,15 @@
   "why": "Harmonia was the one W1 town that never noticed a dragon fall",
   "ref": "#1277",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-29 06:34",
+  "lane": "cowir-main",
+  "area": "fleet",
+  "decision": "Use the second engine for the TV build and playtests, not a second slot",
+  "value": "slots stay serial; box_hold unchanged",
+  "why": "Slots stack on each other's RELEASE; two at once would skip that; box_hold already allows one unheld engine beside a slot",
+  "ref": "grokbot 40568",
+  "revert": "Write a two-slot box_hold with tests if he asks"
  }
 ]
