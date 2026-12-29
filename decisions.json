@@ -8968,5 +8968,15 @@
   "why": "Sound Delay helps only a player who knows the TV is late, and by how much",
   "ref": "#1270 0ad0027da",
   "revert": "LATE_PRESSES / LATE_SPREAD_MS / LATE_FROM_MS in MusicRhythm.gd, or drop late_speakers from TutorialHints.gd"
+ },
+ {
+  "date": "2026-12-29 02:02",
+  "lane": "cowir-music",
+  "area": "gate",
+  "decision": "Every solo encoded once at the web rate before a tag",
+  "value": "make_web_solo.sh --encoded in the fold chain, about 35 s",
+  "why": "A pair can match as masters and part after encoding",
+  "ref": "#1270 0ad0027da",
+  "revert": "chain.sh.tmpl back to --masters"
  }
 ]
