@@ -8988,5 +8988,15 @@
   "why": "matches Whispering Cave; later worlds keep generic to avoid spoilers",
   "ref": "#1277",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-29 03:54",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "Fold .944 and gate it",
+  "value": "fold/v3.33.944 @ 3925af694, 9 tips; sprites to .945",
+  "why": "All nine READY with 0 failing; fold equals adhoc's swept tree; sprites absent since 12-28 16:54",
+  "ref": "intercom 40545, tmp/fold944.out",
+  "revert": "Drop the fold branch; main unchanged"
  }
 ]
