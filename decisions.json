@@ -8938,5 +8938,15 @@
   "why": "a new game that never opened the field menu had no autosave and shop buys refunded (cowir-main 40467)",
   "ref": "#1261 c7ae46131",
   "revert": "remove the two sync lines"
+ },
+ {
+  "date": "2026-12-29 01:16",
+  "lane": "cowir-overworld",
+  "area": "quests",
+  "decision": "W2 talk steps name Maple Heights or Birchwood Commons",
+  "value": "10 steps / 6 quests",
+  "why": "W2 has two places; steps never said the strip mall",
+  "ref": "#1277 e5793f546",
+  "revert": "revert the commit"
  }
 ]
