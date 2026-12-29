@@ -8948,5 +8948,15 @@
   "why": "W2 has two places; steps never said the strip mall",
   "ref": "#1277 e5793f546",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-29 01:56",
+  "lane": "cowir-overworld",
+  "area": "overworld",
+  "decision": "flat-map nearer-keeps-words rule shared by doors, chests, readable props",
+  "value": "Mode7Prompt.flat_words_yield",
+  "why": "forge fix was doors-only; a chest beside a door at 200% would still mix",
+  "ref": "#1277",
+  "revert": "revert the commit"
  }
 ]
