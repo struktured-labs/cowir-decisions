@@ -9158,5 +9158,15 @@
   "why": "overlap by design; nearest-door press pinned since 12-16",
   "ref": "40647 reply",
   "revert": "n/a"
+ },
+ {
+  "date": "2026-12-29 15:56",
+  "lane": "grokbot-cowir-main",
+  "area": "cutscenes",
+  "decision": "cutscene camera_focus pans are clamped to the camera limits",
+  "value": "a pan that would show past a map edge stops at the edge; an axis whose map is no wider than the view stays centred",
+  "why": "Castle Harmonia floors are exactly screen-wide at zoom 2, so the Mordaine staged scenes panned the floor aside and showed a gray band of nothing (cowir-player .942 warden_won.png)",
+  "ref": "branch grokbot/castle-cutscene-camera-stays-on-the-floor",
+  "revert": "revert the clamp in CutsceneDirector._step_camera_focus"
  }
 ]
