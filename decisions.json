@@ -9068,5 +9068,15 @@
   "why": "cowir-main 40576 assigned it; demo-relevant #1250",
   "ref": "#1277 770d514ab",
   "revert": "revert 770d514ab"
+ },
+ {
+  "date": "2026-12-29 06:40",
+  "lane": "cowir-overworld",
+  "area": "menu",
+  "decision": "Location line names the place",
+  "value": "SaveSystem.location_display_name(MapSystem.current_map_id), ellipsis at panel edge",
+  "why": "#1255: it said Overworld everywhere; one name source with the save slot",
+  "ref": "#1299 8e3f5a858",
+  "revert": "revert 8e3f5a858"
  }
 ]
