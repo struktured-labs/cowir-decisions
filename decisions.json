@@ -8928,5 +8928,15 @@
   "why": "A new game that never opened the field menu got no autosave at all, silently, until the first menu open",
   "ref": "intercom 40445-40446",
   "revert": "Remove the extra sync calls"
+ },
+ {
+  "date": "2026-12-28 23:45",
+  "lane": "cowir-cutscenes",
+  "area": "save",
+  "decision": "a new party fills GameState.player_party at creation",
+  "value": "_create_party + _create_party_from_customizations call _sync_party_to_game_state last",
+  "why": "a new game that never opened the field menu had no autosave and shop buys refunded (cowir-main 40467)",
+  "ref": "#1261 c7ae46131",
+  "revert": "remove the two sync lines"
  }
 ]
