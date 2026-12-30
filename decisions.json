@@ -9818,5 +9818,15 @@
   "why": "moving F1 crystals to the arrival put 5 beside a chest (press contest), measured offline",
   "ref": "self",
   "revert": "revert c5a14bc67"
+ },
+ {
+  "date": "2026-12-30 16:21",
+  "lane": "cowir-overworld",
+  "area": "load",
+  "decision": "a loaded tile carries its saved floor and cave layout; a cave opening elsewhere keeps its entrance",
+  "value": "#1383 93558edf0",
+  "why": "#1379: pre-rebuild Grotto save put the party in rock on the new F1",
+  "ref": "issue #1379",
+  "revert": "revert 93558edf0"
  }
 ]
