@@ -9928,5 +9928,15 @@
   "why": "Avoid three serial 2.2s waits without altering the real battle speed and timing probes",
   "ref": "test_a_tier3_spell_takes_the_screen.gd",
   "revert": "Revert the paired test if spawn counts or isolation differ"
+ },
+ {
+  "date": "2026-12-30 18:56",
+  "lane": "codex-sq-bugs-1",
+  "area": "teleport",
+  "decision": "Compare rendered destination labels to live cave scripts",
+  "value": "Change five static captions, retain IDs, headings and spawns",
+  "why": "The resolver parses the full location file on each call. A relationship test guards drift without repeated I/O in layout.",
+  "ref": "#1389 e5bb3358e",
+  "revert": "Revert the label and regression commit"
  }
 ]
