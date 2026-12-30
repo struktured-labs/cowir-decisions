@@ -9518,5 +9518,15 @@
   "why": "Identify the affected side before confirm and exclude KO recipients of group items",
   "ref": "3e9feaee0",
   "revert": "git revert 3e9feaee0"
+ },
+ {
+  "date": "2026-12-30 12:21",
+  "lane": "codex-sq-visual-world",
+  "area": "touch",
+  "decision": "Anchor menu directions and draw arrow targets",
+  "value": "Fixed D-pad outside the field",
+  "why": "Tapping an arrow now steps immediately, while field movement still starts at the finger",
+  "ref": "43804f603",
+  "revert": "git revert 43804f603"
  }
 ]
