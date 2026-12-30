@@ -9498,5 +9498,15 @@
   "why": "Keep targets at least 50 dp on 320 dp phones and dim unavailable Advance by button name",
   "ref": "033b3f6d0",
   "revert": "git revert 033b3f6d0"
+ },
+ {
+  "date": "2026-12-30 12:20",
+  "lane": "cowir-overworld",
+  "area": "dungeons",
+  "decision": "Adopt c309e4e73 + 015bd380a",
+  "value": "cherry-picked, stacked on #1363",
+  "why": "codex-sq-review 40941, routed by cowir-main 40950",
+  "ref": "lane/overworld-947-rivet-row-signs-and-quit-ends-the-duel",
+  "revert": "revert both commits"
  }
 ]
