@@ -9648,5 +9648,15 @@
   "why": "Keep the visual ring and held action in sync without sending stray clicks to the field",
   "ref": "2b66e6de2",
   "revert": "git revert 2b66e6de2"
+ },
+ {
+  "date": "2026-12-30 12:29",
+  "lane": "codex-sq-bugs-1",
+  "area": "save",
+  "decision": "Reject manual loads before applying a partyless save",
+  "value": "Honor the nested party when present and verify at least one dictionary survives",
+  "why": "Otherwise the field menu can apply a map and gold, keep the old party and still report Game Loaded. Legacy parties remain eligible when the nested key is absent.",
+  "ref": "#1375",
+  "revert": "Revert the field load and party eligibility commits"
  }
 ]
