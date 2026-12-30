@@ -9358,5 +9358,15 @@
   "why": "A new paid rest offer can replace the receipt while its timer runs. Keep its price and controls visible.",
   "ref": "#1364",
   "revert": "Revert the receipt identity guard and paired tests"
+ },
+ {
+  "date": "2026-12-30 12:17",
+  "lane": "codex-sq-visual-battle",
+  "area": "battle",
+  "decision": "Painted backdrop motion",
+  "value": "Two depths of 8 Hz native pixel motes on six terrains",
+  "why": "Keep the paintings sharp and avoid gameplay RNG, shader passes and low-memory overhead",
+  "ref": "c5797fc3d",
+  "revert": "git revert c5797fc3d"
  }
 ]
