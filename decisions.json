@@ -9608,5 +9608,15 @@
   "why": "Preserve the 60 Hz lean at all refresh rates and avoid restarting steps between physics ticks",
   "ref": "7ac1ae5ff",
   "revert": "git revert 7ac1ae5ff"
+ },
+ {
+  "date": "2026-12-30 12:27",
+  "lane": "codex-sq-visual-battle",
+  "area": "battle",
+  "decision": "Tall enemy panels",
+  "value": "Anchor to the first visible page of a selected enemy",
+  "why": "A marker at 60 percent of the full report can fall below the turn-order cutoff",
+  "ref": "e4270306d",
+  "revert": "git revert e4270306d"
  }
 ]
