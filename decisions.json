@@ -9348,5 +9348,15 @@
   "why": "Exercise real loop, rewards, abort and memory without waiting on live inference",
   "ref": "PR #1127 timings",
   "revert": "Revert conversation fixture change"
+ },
+ {
+  "date": "2026-12-30 12:17",
+  "lane": "codex-sq-bugs-1",
+  "area": "inn",
+  "decision": "Expire only the morning receipt that started the timer",
+  "value": "Check dialog identity at timeout",
+  "why": "A new paid rest offer can replace the receipt while its timer runs. Keep its price and controls visible.",
+  "ref": "#1364",
+  "revert": "Revert the receipt identity guard and paired tests"
  }
 ]
