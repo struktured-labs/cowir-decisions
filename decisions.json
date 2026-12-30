@@ -9398,5 +9398,15 @@
   "why": "Full-floor scans repeated for the same cell, dynamic overrides and portal usability still checked each visit",
   "ref": "test_w1_dungeon_depth_solver.gd",
   "revert": "Revert solver test changes"
+ },
+ {
+  "date": "2026-12-30 12:18",
+  "lane": "codex-sq-bugs-1",
+  "area": "inn",
+  "decision": "Clear an unaffordable rest message without requiring a zone exit",
+  "value": "Use the same 1.6 seconds and dialog identity guard as the receipt",
+  "why": "The guest can talk to the keeper outside the bell and stairs and never trigger cleanup.",
+  "ref": "#1366",
+  "revert": "Revert the refusal timeout commit"
  }
 ]
