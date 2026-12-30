@@ -9488,5 +9488,15 @@
   "why": "The 145 percent scale pop could cross the six pixel gap into the gauge at large text",
   "ref": "d60c444f3",
   "revert": "git revert d60c444f3"
+ },
+ {
+  "date": "2026-12-30 12:20",
+  "lane": "codex-sq-visual-world",
+  "area": "phone",
+  "decision": "Fit menu controls around the thumbstick",
+  "value": "Three left and five right in landscape, responsive portrait stick, fit measured bitmap words, high contrast press ring",
+  "why": "Keep targets at least 50 dp on 320 dp phones and dim unavailable Advance by button name",
+  "ref": "033b3f6d0",
+  "revert": "git revert 033b3f6d0"
  }
 ]
