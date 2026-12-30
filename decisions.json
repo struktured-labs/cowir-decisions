@@ -9908,5 +9908,15 @@
   "why": "5 menu collisions at 200% scale in candidate vs 0 with original clock. Changing the shared clock affects the judged layout.",
   "ref": "23ff42a6a",
   "revert": "Keep original test unchanged"
+ },
+ {
+  "date": "2026-12-30 18:49",
+  "lane": "codex-sq-gate",
+  "area": "gate",
+  "decision": "Reserve sibling memory at engine admission",
+  "value": "Serial default, explicit SHARD_MAX_CONCURRENT=2 only in a dedicated window, recheck both 6 GiB budgets and retry once only on pre-exec deferral",
+  "why": "Keep one-engine windows safe and preserve the host reserve through late memory pressure without hiding a failed engine",
+  "ref": "#1127",
+  "revert": "Revert the admission change and keep the runner on hold"
  }
 ]
