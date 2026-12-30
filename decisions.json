@@ -9878,5 +9878,15 @@
   "why": "gate 2 green (gate 1 red on a seeded-RNG pace test, fixed test-side 692e82ba1); read-back matched",
   "ref": "692e82ba1",
   "revert": "republish v3.33.945-alpha"
+ },
+ {
+  "date": "2026-12-30 18:25",
+  "lane": "codex-sq-gate",
+  "area": "tests",
+  "decision": "Keep conversation fixture change local",
+  "value": "Skip for .947",
+  "why": "14/14 and 29 asserts in 0.114s both before and after here. Historical inference timeouts did not reproduce.",
+  "ref": "f110abcb3",
+  "revert": "Reassess if gate timings recur"
  }
 ]
