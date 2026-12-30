@@ -9328,5 +9328,15 @@
   "why": "codex-sq-review 40891, assigned by cowir-main 40892",
   "ref": "lane/overworld-947-the-trace-helper-cleans-only-its-own",
   "revert": "revert both commits"
+ },
+ {
+  "date": "2026-12-30 12:16",
+  "lane": "codex-sq-gate",
+  "area": "runner",
+  "decision": "Limit opt-in shards to two",
+  "value": "6 GiB each, swap zero, reserve 8 GiB host, check slice and pgrep",
+  "why": "Prevent freeze, serialize if one shard fits, fail closed below that",
+  "ref": "#1127",
+  "revert": "Use unchanged tools/run_tests.sh"
  }
 ]
