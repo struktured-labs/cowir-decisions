@@ -9288,5 +9288,15 @@
   "why": "four hand-typed checks per slot; a wrong ref read as 0 deletions",
   "ref": "f7e3c886b",
   "revert": "drop the branch"
+ },
+ {
+  "date": "2026-12-30 10:34",
+  "lane": "cowir-overworld",
+  "area": "dungeons",
+  "decision": "Cave signposts keep a 5x5 room",
+  "value": "DragonCave.SIGN_ROOM=(2,2), signposts only",
+  "why": ".946 Grotto picture: a sign's words over another sign's post",
+  "ref": "lane/overworld-947-two-signs-never-stack",
+  "revert": "revert the commit"
  }
 ]
