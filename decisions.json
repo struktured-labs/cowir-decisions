@@ -9258,5 +9258,15 @@
   "why": "downbeat pays only where the bar is measurably clear, never across a whole unsure song",
   "ref": "#1293 1970df73b",
   "revert": "remove bar_stretches rows"
+ },
+ {
+  "date": "2026-12-30 08:03",
+  "lane": "cowir-overworld",
+  "area": "worldmap",
+  "decision": "World Map footer + place names at 14",
+  "value": "WorldAtlasView.READ_SIZE=14 (was 13/12)",
+  "why": "pixel face snaps: <=13 draws at the ~7px step at 100%",
+  "ref": "lane/overworld-947-the-world-map-reads-at-every-size",
+  "revert": "revert the commit"
  }
 ]
