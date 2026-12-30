@@ -9268,5 +9268,15 @@
   "why": "pixel face snaps: <=13 draws at the ~7px step at 100%",
   "ref": "lane/overworld-947-the-world-map-reads-at-every-size",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-30 08:44",
+  "lane": "cowir-overworld",
+  "area": "dungeons",
+  "decision": "W.Cave F5 sign clear of the tally wall",
+  "value": "prop_room(5) reserves the wall's 3x3 before signs",
+  "why": ".946 picture: Rat King sign post through the X Examine prompt",
+  "ref": "lane/overworld-947-a-sign-leaves-the-tally-wall-its-prompt",
+  "revert": "revert the commit"
  }
 ]
