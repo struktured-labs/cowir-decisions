@@ -9728,5 +9728,15 @@
   "why": "Directional steps can scroll a single row, so a fixed page number would drift",
   "ref": "190fe3fef",
   "revert": "git revert 190fe3fef"
+ },
+ {
+  "date": "2026-12-30 12:36",
+  "lane": "codex-sq-bugs-1",
+  "area": "caves",
+  "decision": "Tag loaded dungeon tiles before layout migration",
+  "value": "Use the slot floor key and the existing return tile check",
+  "why": "Old Infernal Grotto F4 tile 1,2 is rock on new F1. Preserve the entrance if the cave resets a deep floor.",
+  "ref": "#1379",
+  "revert": "Revert the loaded floor tag and Grotto tests"
  }
 ]
