@@ -9418,5 +9418,15 @@
   "why": "Separate effects over light and dark backgrounds without changing particle counts, duration or random draws",
   "ref": "9d0a60e16",
   "revert": "git revert 9d0a60e16"
+ },
+ {
+  "date": "2026-12-30 12:18",
+  "lane": "codex-sq-visual-world",
+  "area": "mode7",
+  "decision": "Order smoothstep inputs",
+  "value": "Invert fading ramps after interpolation",
+  "why": "Avoid undefined GLES edges without moving the ground or changing fog density",
+  "ref": "0e074cecf",
+  "revert": "git revert 0e074cecf"
  }
 ]
