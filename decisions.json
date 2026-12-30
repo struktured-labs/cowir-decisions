@@ -9718,5 +9718,15 @@
   "why": "The existing sky mask and edge weights are zero in the skipped regions",
   "ref": "7a93c6fa2",
   "revert": "git revert 7a93c6fa2"
+ },
+ {
+  "date": "2026-12-30 12:35",
+  "lane": "codex-sq-visual-world",
+  "area": "field-menu",
+  "decision": "Show the visible menu range",
+  "value": "First and last visible option with total beside MENU",
+  "why": "Directional steps can scroll a single row, so a fixed page number would drift",
+  "ref": "190fe3fef",
+  "revert": "git revert 190fe3fef"
  }
 ]
