@@ -9558,5 +9558,15 @@
   "why": "The shared location resolver otherwise shows generic IDs like Ice Dragon Cave. Stormspire Cavern is the full floor name.",
   "ref": "#1371",
   "revert": "Revert the eight rows and the dungeon name regression"
+ },
+ {
+  "date": "2026-12-30 12:24",
+  "lane": "codex-sq-bugs-2",
+  "area": "balance",
+  "decision": "Run the pending story check on castle stairs below the throne room",
+  "value": "Keep story before rolls, F4 owned by CastleHarmonia",
+  "why": "Two runs reached the Warden before the pending F2 scene played, blocking every F2 and F3 encounter check",
+  "ref": "#1373",
+  "revert": "Revert castle stair listener and regression"
  }
 ]
