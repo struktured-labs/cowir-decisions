@@ -9778,5 +9778,15 @@
   "why": "Raw indices tell a Slot 2 player Slot 1 loaded",
   "ref": "#1381 609aa61f3",
   "revert": "Revert this receipt commit"
+ },
+ {
+  "date": "2026-12-30 13:21",
+  "lane": "codex-sq-gate",
+  "area": "tests",
+  "decision": "Pair navigation samples after slot 10 flake",
+  "value": "Median of three adjacent 160/40 row timings with alternating order",
+  "why": "Same 10 steps per sample, three samples per list and strict <8. Avoid comparing unrelated quiet and busy windows.",
+  "ref": "41009",
+  "revert": "Revert paired sample commit"
  }
 ]
