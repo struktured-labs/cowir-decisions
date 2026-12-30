@@ -9228,5 +9228,15 @@
   "why": "the 3-cell clearance put F1's Floor 2 sign in the next corridor",
   "ref": "4cbcae9f2",
   "revert": "revert 4cbcae9f2"
+ },
+ {
+  "date": "2026-12-30 06:15",
+  "lane": "cowir-overworld",
+  "area": "exploration",
+  "decision": "world popups one layer over sign labels",
+  "value": "Mode7Prompt.POPUP_Z = WORLD_Z+1 for chest/NPC/fountain/inn/shop boxes",
+  "why": "equal z 100 let a sign label draw through 'The chest is empty.'",
+  "ref": "ab4dffc51",
+  "revert": "revert the branch"
  }
 ]
