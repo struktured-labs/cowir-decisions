@@ -9218,5 +9218,15 @@
   "why": "a sign is an interactable; in a 1-tile corridor it left an arrival scene no room for the party",
   "ref": "#1353 0d1f75a2b",
   "revert": "revert 0d1f75a2b"
+ },
+ {
+  "date": "2026-12-30 06:13",
+  "lane": "cowir-overworld",
+  "area": "dungeons",
+  "decision": "stair sign = nearest free floor by walking",
+  "value": "WhisperingCave.nearest_sign_cell (BFS), outside ARRIVAL_ROOM",
+  "why": "the 3-cell clearance put F1's Floor 2 sign in the next corridor",
+  "ref": "4cbcae9f2",
+  "revert": "revert 4cbcae9f2"
  }
 ]
