@@ -9548,5 +9548,15 @@
   "why": "Soften the abrupt dark pillars without changing the painting or covering the arena centre",
   "ref": "ef261e574",
   "revert": "git revert ef261e574"
+ },
+ {
+  "date": "2026-12-30 12:23",
+  "lane": "codex-sq-bugs-1",
+  "area": "locations",
+  "decision": "Use the full dungeon floor sign name on saves and banners",
+  "value": "Register the eight differing map IDs in locations.json",
+  "why": "The shared location resolver otherwise shows generic IDs like Ice Dragon Cave. Stormspire Cavern is the full floor name.",
+  "ref": "#1371",
+  "revert": "Revert the eight rows and the dungeon name regression"
  }
 ]
