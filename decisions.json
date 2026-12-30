@@ -9598,5 +9598,15 @@
   "why": "A partyless legacy file otherwise hides Title behind an impossible Continue.",
   "ref": "#1374",
   "revert": "Revert the loss menu checks and in-memory save tests"
+ },
+ {
+  "date": "2026-12-30 12:25",
+  "lane": "codex-sq-visual-world",
+  "area": "mode7",
+  "decision": "Drive hero lean from actual travel velocity",
+  "value": "360 px/s full lean, exponential settling",
+  "why": "Preserve the 60 Hz lean at all refresh rates and avoid restarting steps between physics ticks",
+  "ref": "7ac1ae5ff",
+  "revert": "git revert 7ac1ae5ff"
  }
 ]
