@@ -9528,5 +9528,15 @@
   "why": "Tapping an arrow now steps immediately, while field movement still starts at the finger",
   "ref": "43804f603",
   "revert": "git revert 43804f603"
+ },
+ {
+  "date": "2026-12-30 12:22",
+  "lane": "codex-sq-gate",
+  "area": "tests",
+  "decision": "Accelerate settled menu geometry probe",
+  "value": "Threefold clock only inside formation loop",
+  "why": "Keep every real tween, timer, formation, party member, remote and text scale. Normal setup and cleanup",
+  "ref": "test_the_menu_never_covers_the_one_choosing.gd",
+  "revert": "Remove the loop scale override"
  }
 ]
