@@ -9588,5 +9588,15 @@
   "why": "Focus indices skip defeated enemies so roster indices highlight the wrong panel",
   "ref": "d7f71cfe1",
   "revert": "git revert d7f71cfe1"
+ },
+ {
+  "date": "2026-12-30 12:25",
+  "lane": "codex-sq-bugs-1",
+  "area": "game-over",
+  "decision": "Use Continue’s slot picker to decide whether to offer it after defeat",
+  "value": "Both ordinary and spotlight losses call get_most_recent_slot >= 0",
+  "why": "A partyless legacy file otherwise hides Title behind an impossible Continue.",
+  "ref": "#1374",
+  "revert": "Revert the loss menu checks and in-memory save tests"
  }
 ]
