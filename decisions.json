@@ -9388,5 +9388,15 @@
   "why": "they are fixing the cramped menu column, stick collisions, contrast and word sizing on small phones; one owner avoids two edits of _word",
   "ref": "intercom 40916/40920/40928",
   "revert": "hand it back to cowir-controller"
+ },
+ {
+  "date": "2026-12-30 12:18",
+  "lane": "codex-sq-gate",
+  "area": "tests",
+  "decision": "Reduce repeated W1 solver scans",
+  "value": "Per-solve destinations and base walkability per switch mask",
+  "why": "Full-floor scans repeated for the same cell, dynamic overrides and portal usability still checked each visit",
+  "ref": "test_w1_dungeon_depth_solver.gd",
+  "revert": "Revert solver test changes"
  }
 ]
