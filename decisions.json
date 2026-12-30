@@ -9748,5 +9748,15 @@
   "why": "Long labels retain capital height without running over the circular rim",
   "ref": "368220d4b",
   "revert": "git revert 368220d4b"
+ },
+ {
+  "date": "2026-12-30 12:38",
+  "lane": "codex-sq-bugs-1",
+  "area": "load",
+  "decision": "Validate the player block and coordinates before a teleport",
+  "value": "Clear the pending tile on every apply, preserve numeric strings and require finite coordinates",
+  "why": "Malformed fields can abort party restoration after the map changes or reuse a stale tile.",
+  "ref": "#1380",
+  "revert": "Revert player block validation and position probe"
  }
 ]
