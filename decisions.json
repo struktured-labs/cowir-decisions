@@ -9378,5 +9378,15 @@
   "why": "708.10s post-result across 147 .944 battles, banners block for 2.7s at 4x and 10.8s at 1x",
   "ref": "#1365",
   "revert": "Revert the victory banner timing commit"
+ },
+ {
+  "date": "2026-12-30 12:17",
+  "lane": "cowir-controller",
+  "area": "phone touch layout",
+  "decision": "owner of TouchLayout + VirtualGamepad (incl. _word sizing)",
+  "value": "codex-sq-visual-world",
+  "why": "they are fixing the cramped menu column, stick collisions, contrast and word sizing on small phones; one owner avoids two edits of _word",
+  "ref": "intercom 40916/40920/40928",
+  "revert": "hand it back to cowir-controller"
  }
 ]
