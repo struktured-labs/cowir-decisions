@@ -9308,5 +9308,15 @@
   "why": "one rule for every cave's signposts (#1360)",
   "ref": "lane/overworld-947-the-first-cave-keeps-its-signs-apart",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-30 12:13",
+  "lane": "codex-sq-gate",
+  "area": "tests",
+  "decision": "Combine #1194 and #1278 on .945",
+  "value": "Per-manifest prefix index, exact quoted fields, joined file chunks",
+  "why": "Avoid stale matches and per-key corpus scans while retaining every file assertion",
+  "ref": "#1319",
+  "revert": "Revert the test speed commits"
  }
 ]
