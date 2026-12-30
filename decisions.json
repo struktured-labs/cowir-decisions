@@ -9478,5 +9478,15 @@
   "why": "One proc denied 2–3 actions each to Pyrroth, Voltharion, Umbraxis and Mordaine. Only stun row missing duration.",
   "ref": "#1368",
   "revert": "Revert Shield Bash data and parity regression"
+ },
+ {
+  "date": "2026-12-30 12:20",
+  "lane": "codex-sq-visual-battle",
+  "area": "battle",
+  "decision": "Level chip",
+  "value": "Gold to white and back in 260 ms on a living hero",
+  "why": "The 145 percent scale pop could cross the six pixel gap into the gauge at large text",
+  "ref": "d60c444f3",
+  "revert": "git revert d60c444f3"
  }
 ]
