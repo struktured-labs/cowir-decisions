@@ -9828,5 +9828,15 @@
   "why": "#1379: pre-rebuild Grotto save put the party in rock on the new F1",
   "ref": "issue #1379",
   "revert": "revert 93558edf0"
+ },
+ {
+  "date": "2026-12-30 16:33",
+  "lane": "codex-sq-bugs-1",
+  "area": "saves",
+  "decision": "Use #1383 for old layouts",
+  "value": "Retire local #1379 and clear its replacement layout tag on successful load",
+  "why": "One layout owner and no stale layout if a file carries no tile",
+  "ref": "#1378 a47798bb8 DM 41053",
+  "revert": "Revert the tag reset if the layout field is removed"
  }
 ]
