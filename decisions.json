@@ -9368,5 +9368,15 @@
   "why": "Keep the paintings sharp and avoid gameplay RNG, shader passes and low-memory overhead",
   "ref": "c5797fc3d",
   "revert": "git revert c5797fc3d"
+ },
+ {
+  "date": "2026-12-30 12:17",
+  "lane": "codex-sq-bugs-2",
+  "area": "pacing",
+  "decision": "Let confirm advance fully revealed victory bonuses",
+  "value": "Floor banner speed at real time, keep faster speeds and separate results confirm",
+  "why": "708.10s post-result across 147 .944 battles, banners block for 2.7s at 4x and 10.8s at 1x",
+  "ref": "#1365",
+  "revert": "Revert the victory banner timing commit"
  }
 ]
