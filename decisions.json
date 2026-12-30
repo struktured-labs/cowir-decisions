@@ -9168,5 +9168,15 @@
   "why": "Castle Harmonia floors are exactly screen-wide at zoom 2, so the Mordaine staged scenes panned the floor aside and showed a gray band of nothing (cowir-player .942 warden_won.png)",
   "ref": "branch grokbot/castle-cutscene-camera-stays-on-the-floor",
   "revert": "revert the clamp in CutsceneDirector._step_camera_focus"
+ },
+ {
+  "date": "2026-12-30 01:04",
+  "lane": "cowir-main",
+  "area": "tools",
+  "decision": "store_status finds butler and names a missing one",
+  "value": "PATH, then ~/.local/bin, then ./butler-bin; missing = UNDETERMINED",
+  "why": ".945 publish.ec 1 was a missing butler read as a missing channel",
+  "ref": "lane/main-946-the-store-check-finds-butler 3031df77f",
+  "revert": "Revert the commit"
  }
 ]
