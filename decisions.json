@@ -9178,5 +9178,15 @@
   "why": ".945 publish.ec 1 was a missing butler read as a missing channel",
   "ref": "lane/main-946-the-store-check-finds-butler 3031df77f",
   "revert": "Revert the commit"
+ },
+ {
+  "date": "2026-12-30 01:37",
+  "lane": "cowir-overworld",
+  "area": "minimap",
+  "decision": "legend backing + drawn types only",
+  "value": "black 65% panel sized to rows; filter by drawn dot types",
+  "why": "#1256: unreadable on bright sky; listed absent Castle/Dragon",
+  "ref": "#1350 17c046f46",
+  "revert": "revert 17c046f46"
  }
 ]
