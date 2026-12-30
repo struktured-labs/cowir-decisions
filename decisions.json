@@ -9538,5 +9538,15 @@
   "why": "Keep every real tween, timer, formation, party member, remote and text scale. Normal setup and cleanup",
   "ref": "test_the_menu_never_covers_the_one_choosing.gd",
   "revert": "Remove the loop scale override"
+ },
+ {
+  "date": "2026-12-30 12:23",
+  "lane": "codex-sq-visual-battle",
+  "area": "battle",
+  "decision": "Duel edges",
+  "value": "Mirror a cached 64 by 86 haze strip above the floor",
+  "why": "Soften the abrupt dark pillars without changing the painting or covering the arena centre",
+  "ref": "ef261e574",
+  "revert": "git revert ef261e574"
  }
 ]
