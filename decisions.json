@@ -9468,5 +9468,15 @@
   "why": "A faded strip should neither show through overlays nor open history on stray clicks",
   "ref": "e62b22799",
   "revert": "git revert e62b22799"
+ },
+ {
+  "date": "2026-12-30 12:20",
+  "lane": "codex-sq-bugs-2",
+  "area": "balance",
+  "decision": "Give Shield Bash an explicit one-action stun",
+  "value": "Keep 30% proc, charge interruption and authored longer stuns",
+  "why": "One proc denied 2–3 actions each to Pyrroth, Voltharion, Umbraxis and Mordaine. Only stun row missing duration.",
+  "ref": "#1368",
+  "revert": "Revert Shield Bash data and parity regression"
  }
 ]
