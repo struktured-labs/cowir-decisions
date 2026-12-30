@@ -9868,5 +9868,15 @@
   "why": "Avoid per-character loop, preserving fence parsing and every read assertion",
   "ref": "41085 b4f91d8a4",
   "revert": "Revert comment fast path only"
+ },
+ {
+  "date": "2026-12-30 18:01",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".946 published",
+  "value": "v3.33.946-alpha LIVE 3 channels",
+  "why": "gate 2 green (gate 1 red on a seeded-RNG pace test, fixed test-side 692e82ba1); read-back matched",
+  "ref": "692e82ba1",
+  "revert": "republish v3.33.945-alpha"
  }
 ]
