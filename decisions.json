@@ -9708,5 +9708,15 @@
   "why": "A 36 px line fell off a 32 px footer. A changed binding can wrap too.",
   "ref": "c0928cce4",
   "revert": "git revert c0928cce4"
+ },
+ {
+  "date": "2026-12-30 12:35",
+  "lane": "codex-sq-visual-world",
+  "area": "mode7",
+  "decision": "Skip invisible shader work",
+  "value": "Ground only below seam, cloud octaves only above seam",
+  "why": "The existing sky mask and edge weights are zero in the skipped regions",
+  "ref": "7a93c6fa2",
+  "revert": "git revert 7a93c6fa2"
  }
 ]
