@@ -9858,5 +9858,15 @@
   "why": "#1367: caves configured before adding the controller, so F1 fought the overworld pool",
   "ref": "issue #1367",
   "revert": "revert 028b68cc5"
+ },
+ {
+  "date": "2026-12-30 17:33",
+  "lane": "codex-sq-gate",
+  "area": "tests",
+  "decision": "Include cowir-sfx comment fast path",
+  "value": "Cut at first hash when no quote precedes it",
+  "why": "Avoid per-character loop, preserving fence parsing and every read assertion",
+  "ref": "41085 b4f91d8a4",
+  "revert": "Revert comment fast path only"
  }
 ]
