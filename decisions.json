@@ -9798,5 +9798,15 @@
   "why": "a one-digit QUEUE_REWRITE_CHECKED acknowledged a rewrite and an unresolved old READY was skipped; selftest all arms, mutation reds 2",
   "ref": "11de9a50a",
   "revert": "drop the branch"
+ },
+ {
+  "date": "2026-12-30 14:34",
+  "lane": "cowir-overworld",
+  "area": "dungeons",
+  "decision": "floor-1 save crystal stands near the arrival; placement rejects spots whose shortest walk crosses a touch stair/exit",
+  "value": "#1382 83bc0acd6",
+  "why": "playtest .942: Grotto F1 walk to the far-stair crystal crossed the touch exit; 8 caves measured with the same crossing; moving 8 exits by hand would change where caves open",
+  "ref": "cowir-main 41023",
+  "revert": "revert 83bc0acd6"
  }
 ]
