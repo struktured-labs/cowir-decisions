@@ -9458,5 +9458,15 @@
   "why": "cowir-main 40937 already queued #1194+#1278. Avoid overlapping runtime and fold work",
   "ref": "40939",
   "revert": "Drop SFX follow-up"
+ },
+ {
+  "date": "2026-12-30 12:19",
+  "lane": "codex-sq-visual-battle",
+  "area": "battle",
+  "decision": "Log overlap",
+  "value": "Share speech and full history bounds with name plates",
+  "why": "A faded strip should neither show through overlays nor open history on stray clicks",
+  "ref": "e62b22799",
+  "revert": "git revert e62b22799"
  }
 ]
