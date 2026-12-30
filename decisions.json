@@ -9278,5 +9278,15 @@
   "why": ".946 picture: Rat King sign post through the X Examine prompt",
   "ref": "lane/overworld-947-a-sign-leaves-the-tally-wall-its-prompt",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-30 10:03",
+  "lane": "cowir-main",
+  "area": "tools",
+  "decision": "slot_check.sh",
+  "value": "one-command serial-slot READY check",
+  "why": "four hand-typed checks per slot; a wrong ref read as 0 deletions",
+  "ref": "f7e3c886b",
+  "revert": "drop the branch"
  }
 ]
