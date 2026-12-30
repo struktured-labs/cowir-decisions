@@ -9628,5 +9628,15 @@
   "why": "Empty parties offer a false load, and deferred removal alone leaves the highlight on a different slot from Confirm.",
   "ref": "#1375 #1376",
   "revert": "Revert the title picker commits"
+ },
+ {
+  "date": "2026-12-30 12:27",
+  "lane": "codex-sq-visual-world",
+  "area": "field-menu",
+  "decision": "Page field options with dedicated arrows",
+  "value": "44 dp target based on picture scale, keep fixed grids unchanged",
+  "why": "Make rows tappable after rotation and keep page taps separate from row activation",
+  "ref": "a4d3a0319",
+  "revert": "git revert a4d3a0319"
  }
 ]
