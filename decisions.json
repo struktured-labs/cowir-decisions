@@ -9738,5 +9738,15 @@
   "why": "Old Infernal Grotto F4 tile 1,2 is rock on new F1. Preserve the entrance if the cave resets a deep floor.",
   "ref": "#1379",
   "revert": "Revert the loaded floor tag and Grotto tests"
+ },
+ {
+  "date": "2026-12-30 12:38",
+  "lane": "codex-sq-visual-world",
+  "area": "touch",
+  "decision": "Measure button type at the active bitmap step",
+  "value": "Ascent-based fit with up to 25% horizontal compression",
+  "why": "Long labels retain capital height without running over the circular rim",
+  "ref": "368220d4b",
+  "revert": "git revert 368220d4b"
  }
 ]
