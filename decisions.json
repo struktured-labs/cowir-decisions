@@ -9438,5 +9438,15 @@
   "why": "Ice F1 drew a 34 HP overworld Slime. Castle F1 missed the same pool update, F2 and F3 rates are live.",
   "ref": "#1367",
   "revert": "Revert dungeon controller setup order change"
+ },
+ {
+  "date": "2026-12-30 12:19",
+  "lane": "codex-sq-visual-world",
+  "area": "field-menu",
+  "decision": "Measure job levels before EXP pips and clamp gauges",
+  "value": "6 scaled pixels after level, 0 to 100% fill",
+  "why": "Keep double digits separate and show exact over-cap numbers without covering them",
+  "ref": "f80981016",
+  "revert": "git revert f80981016"
  }
 ]
