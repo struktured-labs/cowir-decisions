@@ -9918,5 +9918,15 @@
   "why": "Keep one-engine windows safe and preserve the host reserve through late memory pressure without hiding a failed engine",
   "ref": "#1127",
   "revert": "Revert the admission change and keep the runner on hold"
+ },
+ {
+  "date": "2026-12-30 18:50",
+  "lane": "codex-sq-gate",
+  "area": "gate",
+  "decision": "Pair independent FractalFX casts per glory spell",
+  "value": "One isolated host per tier with the same seed, duration, and count assertions",
+  "why": "Avoid three serial 2.2s waits without altering the real battle speed and timing probes",
+  "ref": "test_a_tier3_spell_takes_the_screen.gd",
+  "revert": "Revert the paired test if spawn counts or isolation differ"
  }
 ]
