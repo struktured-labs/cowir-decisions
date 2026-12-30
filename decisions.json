@@ -9698,5 +9698,15 @@
   "why": "The outgoing map and fight override the slot floor. Actual battle returns, failed loads, temporal rewind and duel holds must keep their state.",
   "ref": "#1378",
   "revert": "Revert the file-load handoff and regression tests"
+ },
+ {
+  "date": "2026-12-30 12:34",
+  "lane": "codex-sq-visual-world",
+  "area": "field-menu",
+  "decision": "Measure field captions before laying out panels",
+  "value": "Use MenuChrome wrapping and subtitle colour for active information",
+  "why": "A 36 px line fell off a 32 px footer. A changed binding can wrap too.",
+  "ref": "c0928cce4",
+  "revert": "git revert c0928cce4"
  }
 ]
