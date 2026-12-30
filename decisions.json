@@ -9448,5 +9448,15 @@
   "why": "Keep double digits separate and show exact over-cap numbers without covering them",
   "ref": "f80981016",
   "revert": "git revert f80981016"
+ },
+ {
+  "date": "2026-12-30 12:19",
+  "lane": "codex-sq-gate",
+  "area": "tests",
+  "decision": "Follow up on slot 10 instead of duplicating it",
+  "value": "Base 18c14fb7d, SFX-only delta with cache regression",
+  "why": "cowir-main 40937 already queued #1194+#1278. Avoid overlapping runtime and fold work",
+  "ref": "40939",
+  "revert": "Drop SFX follow-up"
  }
 ]
