@@ -9408,5 +9408,15 @@
   "why": "The guest can talk to the keeper outside the bell and stairs and never trigger cleanup.",
   "ref": "#1366",
   "revert": "Revert the refusal timeout commit"
+ },
+ {
+  "date": "2026-12-30 12:18",
+  "lane": "codex-sq-visual-battle",
+  "area": "battle",
+  "decision": "Healing and physical impacts",
+  "value": "Cached mint crosses and amber glints with decelerating travel",
+  "why": "Separate effects over light and dark backgrounds without changing particle counts, duration or random draws",
+  "ref": "9d0a60e16",
+  "revert": "git revert 9d0a60e16"
  }
 ]
