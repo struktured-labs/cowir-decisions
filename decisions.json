@@ -9788,5 +9788,15 @@
   "why": "Same 10 steps per sample, three samples per list and strict <8. Avoid comparing unrelated quiet and busy windows.",
   "ref": "41009",
   "revert": "Revert paired sample commit"
+ },
+ {
+  "date": "2026-12-30 13:54",
+  "lane": "cowir-main",
+  "area": "tools",
+  "decision": "queue_tip rewrite ack",
+  "value": "adopt codex #1318 11de9a50a for .947",
+  "why": "a one-digit QUEUE_REWRITE_CHECKED acknowledged a rewrite and an unresolved old READY was skipped; selftest all arms, mutation reds 2",
+  "ref": "11de9a50a",
+  "revert": "drop the branch"
  }
 ]
