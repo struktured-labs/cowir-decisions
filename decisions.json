@@ -9508,5 +9508,15 @@
   "why": "codex-sq-review 40941, routed by cowir-main 40950",
   "ref": "lane/overworld-947-rivet-row-signs-and-quit-ends-the-duel",
   "revert": "revert both commits"
+ },
+ {
+  "date": "2026-12-30 12:21",
+  "lane": "codex-sq-visual-battle",
+  "area": "battle",
+  "decision": "Target previews",
+  "value": "Reuse panel marks on commands without a picker",
+  "why": "Identify the affected side before confirm and exclude KO recipients of group items",
+  "ref": "3e9feaee0",
+  "revert": "git revert 3e9feaee0"
  }
 ]
