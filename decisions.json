@@ -9298,5 +9298,15 @@
   "why": ".946 Grotto picture: a sign's words over another sign's post",
   "ref": "lane/overworld-947-two-signs-never-stack",
   "revert": "revert the commit"
+ },
+ {
+  "date": "2026-12-30 11:34",
+  "lane": "cowir-overworld",
+  "area": "dungeons",
+  "decision": "Whispering Cave signs keep SIGN_ROOM",
+  "value": "room_around from DragonCave.SIGN_ROOM; lore first",
+  "why": "one rule for every cave's signposts (#1360)",
+  "ref": "lane/overworld-947-the-first-cave-keeps-its-signs-apart",
+  "revert": "revert the commit"
  }
 ]
