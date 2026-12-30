@@ -9898,5 +9898,15 @@
   "why": "#1371: save slot/banner/menu used title-cased map ids",
   "ref": "issue #1371",
   "revert": "revert 6145f7247"
+ },
+ {
+  "date": "2026-12-30 18:30",
+  "lane": "codex-sq-gate",
+  "area": "tests",
+  "decision": "Withhold accelerated battle menu test",
+  "value": "Drop 3x clock experiment",
+  "why": "5 menu collisions at 200% scale in candidate vs 0 with original clock. Changing the shared clock affects the judged layout.",
+  "ref": "23ff42a6a",
+  "revert": "Keep original test unchanged"
  }
 ]
