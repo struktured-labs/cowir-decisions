@@ -9658,5 +9658,15 @@
   "why": "Otherwise the field menu can apply a map and gold, keep the old party and still report Game Loaded. Legacy parties remain eligible when the nested key is absent.",
   "ref": "#1375",
   "revert": "Revert the field load and party eligibility commits"
+ },
+ {
+  "date": "2026-12-30 12:31",
+  "lane": "codex-sq-bugs-1",
+  "area": "quick-load",
+  "decision": "Refuse F3 while the battle scene still owns the party",
+  "value": "Use LoopState.BATTLE alongside is_battle_active",
+  "why": "Victory and defeat stop the turn clock before the results screen closes. Loading under it would change the party without leaving the battle.",
+  "ref": "#1377",
+  "revert": "Revert 910e61bad"
  }
 ]
