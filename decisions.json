@@ -9578,5 +9578,15 @@
   "why": "Same 561 named guards, all six trees byte-identical, avoids two child processes per walker",
   "ref": "tools/pre_ready_guards.sh",
   "revert": "Revert batching commit only"
+ },
+ {
+  "date": "2026-12-30 12:25",
+  "lane": "codex-sq-visual-battle",
+  "area": "battle",
+  "decision": "Popup highlight",
+  "value": "Mark by focused enemy identity and clear on dismiss",
+  "why": "Focus indices skip defeated enemies so roster indices highlight the wrong panel",
+  "ref": "d7f71cfe1",
+  "revert": "git revert d7f71cfe1"
  }
 ]
