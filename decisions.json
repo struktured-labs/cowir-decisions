@@ -9188,5 +9188,15 @@
   "why": "#1256: unreadable on bright sky; listed absent Castle/Dragon",
   "ref": "#1350 17c046f46",
   "revert": "revert 17c046f46"
+ },
+ {
+  "date": "2026-12-30 02:36",
+  "lane": "cowir-overworld",
+  "area": "minimap",
+  "decision": "Portal-named marker drawn as portal",
+  "value": "_get_dot_type: SHORT_NAMES==Portal -> portal",
+  "why": "from_industrial read Portal in village green on minimap + World Map",
+  "ref": "#1350 4a78867aa",
+  "revert": "revert 4a78867aa"
  }
 ]
