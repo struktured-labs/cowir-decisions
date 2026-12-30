@@ -9238,5 +9238,15 @@
   "why": "equal z 100 let a sign label draw through 'The chest is empty.'",
   "ref": "ab4dffc51",
   "revert": "revert the branch"
+ },
+ {
+  "date": "2026-12-30 07:35",
+  "lane": "cowir-music",
+  "area": "music",
+  "decision": "meta_knight_guitar_muse",
+  "value": "solos 20.836-40.848 guitar, lifted +4.1 dB",
+  "why": "F3 boss song has a real guitar solo (tagger Guitar .32); earlier/shorter solo rule",
+  "ref": "#1293 1970df73b",
+  "revert": "drop the solos row + music_solo/boss_meta_knight.ogg"
  }
 ]
