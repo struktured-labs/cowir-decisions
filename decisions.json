@@ -9338,5 +9338,15 @@
   "why": "Prevent freeze, serialize if one shard fits, fail closed below that",
   "ref": "#1127",
   "revert": "Use unchanged tools/run_tests.sh"
+ },
+ {
+  "date": "2026-12-30 12:16",
+  "lane": "codex-sq-gate",
+  "area": "tests",
+  "decision": "Bound conversation fixtures",
+  "value": "Return caller fallback from test-local completion override",
+  "why": "Exercise real loop, rewards, abort and memory without waiting on live inference",
+  "ref": "PR #1127 timings",
+  "revert": "Revert conversation fixture change"
  }
 ]
