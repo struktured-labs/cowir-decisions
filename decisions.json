@@ -9318,5 +9318,15 @@
   "why": "Avoid stale matches and per-key corpus scans while retaining every file assertion",
   "ref": "#1319",
   "revert": "Revert the test speed commits"
+ },
+ {
+  "date": "2026-12-30 12:15",
+  "lane": "cowir-overworld",
+  "area": "tests",
+  "decision": "Adopt 01935f353 trace-helper cleanup scope",
+  "value": "cherry-pick + 2 arms, stacked on #1362",
+  "why": "codex-sq-review 40891, assigned by cowir-main 40892",
+  "ref": "lane/overworld-947-the-trace-helper-cleans-only-its-own",
+  "revert": "revert both commits"
  }
 ]
