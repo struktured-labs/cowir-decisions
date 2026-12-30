@@ -9568,5 +9568,15 @@
   "why": "Two runs reached the Warden before the pending F2 scene played, blocking every F2 and F3 encounter check",
   "ref": "#1373",
   "revert": "Revert castle stair listener and regression"
+ },
+ {
+  "date": "2026-12-30 12:24",
+  "lane": "codex-sq-gate",
+  "area": "tools",
+  "decision": "Batch the pre_ready walker diagnostic",
+  "value": "grep -HoE and count distinct files in awk on 53baa52cb",
+  "why": "Same 561 named guards, all six trees byte-identical, avoids two child processes per walker",
+  "ref": "tools/pre_ready_guards.sh",
+  "revert": "Revert batching commit only"
  }
 ]
