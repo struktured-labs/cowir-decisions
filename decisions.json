@@ -9678,5 +9678,15 @@
   "why": "A late hero must not expose the phone bars or reset the night sky, and old prompt anchors must not accumulate",
   "ref": "b3a361067",
   "revert": "git revert b3a361067"
+ },
+ {
+  "date": "2026-12-30 12:33",
+  "lane": "codex-sq-visual-world",
+  "area": "touch",
+  "decision": "Use existing letterbox space on compact screens",
+  "value": "248 dp compact portrait and 144 dp two-row tablet layout",
+  "why": "Move controls clear of the picture while preserving the game aspect and size",
+  "ref": "b0cb8d873",
+  "revert": "git revert b0cb8d873"
  }
 ]
