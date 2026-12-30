@@ -9638,5 +9638,15 @@
   "why": "Make rows tappable after rotation and keep page taps separate from row activation",
   "ref": "a4d3a0319",
   "revert": "git revert a4d3a0319"
+ },
+ {
+  "date": "2026-12-30 12:28",
+  "lane": "codex-sq-visual-world",
+  "area": "touch",
+  "decision": "Track shared touch buttons once",
+  "value": "Press on first finger and release on last, ignore empty bars",
+  "why": "Keep the visual ring and held action in sync without sending stray clicks to the field",
+  "ref": "2b66e6de2",
+  "revert": "git revert 2b66e6de2"
  }
 ]
