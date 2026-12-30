@@ -9668,5 +9668,15 @@
   "why": "Victory and defeat stop the turn clock before the results screen closes. Loading under it would change the party without leaving the battle.",
   "ref": "#1377",
   "revert": "Revert 910e61bad"
+ },
+ {
+  "date": "2026-12-30 12:31",
+  "lane": "codex-sq-visual-world",
+  "area": "mode7",
+  "decision": "Set picture and clock before the first sprite frame",
+  "value": "Sync on setup and before hero lookup, retire anchors by owner",
+  "why": "A late hero must not expose the phone bars or reset the night sky, and old prompt anchors must not accumulate",
+  "ref": "b3a361067",
+  "revert": "git revert b3a361067"
  }
 ]
