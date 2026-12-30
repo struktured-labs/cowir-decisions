@@ -9758,5 +9758,15 @@
   "why": "Malformed fields can abort party restoration after the map changes or reuse a stale tile.",
   "ref": "#1380",
   "revert": "Revert player block validation and position probe"
+ },
+ {
+  "date": "2026-12-30 12:41",
+  "lane": "codex-sq-gate",
+  "area": "tests",
+  "decision": "Keep slot 10 resolver interface",
+  "value": "Cache keyed by exact source and snapshot of manifest keys",
+  "why": "Matches cowir-main 40940 and catches in-place same-size edits. 40994 helper blank lines trimmed.",
+  "ref": "b48a4740d",
+  "revert": "Revert SFX follow-up"
  }
 ]
