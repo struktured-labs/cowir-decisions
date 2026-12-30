@@ -9888,5 +9888,15 @@
   "why": "14/14 and 29 asserts in 0.114s both before and after here. Historical inference timeouts did not reproduce.",
   "ref": "f110abcb3",
   "revert": "Reassess if gate timings recur"
+ },
+ {
+  "date": "2026-12-30 18:25",
+  "lane": "cowir-overworld",
+  "area": "locations",
+  "decision": "eight caves get locations.json entries named by their own cave_name; TeleportMenu labels left alone",
+  "value": "#1386 6145f7247",
+  "why": "#1371: save slot/banner/menu used title-cased map ids",
+  "ref": "issue #1371",
+  "revert": "revert 6145f7247"
  }
 ]
