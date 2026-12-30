@@ -9208,5 +9208,15 @@
   "why": "the clamp would have kept the castle reveal from ever framing the skyline above the map",
   "ref": "ed34f85f4 #1352",
   "revert": "drop past_the_edge from the step and the director check"
+ },
+ {
+  "date": "2026-12-30 05:27",
+  "lane": "cowir-overworld",
+  "area": "dungeons",
+  "decision": "stair signs stand clear of stairs",
+  "value": "WhisperingCave.ARRIVAL_ROOM=3",
+  "why": "a sign is an interactable; in a 1-tile corridor it left an arrival scene no room for the party",
+  "ref": "#1353 0d1f75a2b",
+  "revert": "revert 0d1f75a2b"
  }
 ]
