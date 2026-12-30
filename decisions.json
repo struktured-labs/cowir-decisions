@@ -9838,5 +9838,15 @@
   "why": "One layout owner and no stale layout if a file carries no tile",
   "ref": "#1378 a47798bb8 DM 41053",
   "revert": "Revert the tag reset if the layout field is removed"
+ },
+ {
+  "date": "2026-12-30 16:43",
+  "lane": "codex-sq-gate",
+  "area": "tools",
+  "decision": "Discover scenes once for each pre_ready selection",
+  "value": "Prune root tmp and .godot before traversing. Keep nested names and untracked scenes.",
+  "why": "Avoid a full walk per script. Same 2454 guards using 104 listed .946 GDScript paths on .945.",
+  "ref": "tools/pre_ready_guards.sh",
+  "revert": "Revert scene discovery commit"
  }
 ]
