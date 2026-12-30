@@ -9618,5 +9618,15 @@
   "why": "A marker at 60 percent of the full report can fall below the turn-order cutoff",
   "ref": "e4270306d",
   "revert": "git revert e4270306d"
+ },
+ {
+  "date": "2026-12-30 12:27",
+  "lane": "codex-sq-bugs-1",
+  "area": "title",
+  "decision": "List resumable saves and detach stale rows before selecting a slot",
+  "value": "Use is_slot_resumable and remove_child before queue_free",
+  "why": "Empty parties offer a false load, and deferred removal alone leaves the highlight on a different slot from Confirm.",
+  "ref": "#1375 #1376",
+  "revert": "Revert the title picker commits"
  }
 ]
