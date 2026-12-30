@@ -9848,5 +9848,15 @@
   "why": "Avoid a full walk per script. Same 2454 guards using 104 listed .946 GDScript paths on .945.",
   "ref": "tools/pre_ready_guards.sh",
   "revert": "Revert scene discovery commit"
+ },
+ {
+  "date": "2026-12-30 17:25",
+  "lane": "cowir-overworld",
+  "area": "encounters",
+  "decision": "controller pushes a pool set before it joined the tree when it joins",
+  "value": "#1384 028b68cc5",
+  "why": "#1367: caves configured before adding the controller, so F1 fought the overworld pool",
+  "ref": "issue #1367",
+  "revert": "revert 028b68cc5"
  }
 ]
