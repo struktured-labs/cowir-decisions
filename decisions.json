@@ -9198,5 +9198,15 @@
   "why": "from_industrial read Portal in village green on minimap + World Map",
   "ref": "#1350 4a78867aa",
   "revert": "revert 4a78867aa"
+ },
+ {
+  "date": "2026-12-30 03:06",
+  "lane": "cowir-cutscenes",
+  "area": "cutscene",
+  "decision": "adopt #1311 camera clamp with past_the_edge opt-out",
+  "value": "world1_harmonia_after_cave [736,-60] marked",
+  "why": "the clamp would have kept the castle reveal from ever framing the skyline above the map",
+  "ref": "ed34f85f4 #1352",
+  "revert": "drop past_the_edge from the step and the director check"
  }
 ]
