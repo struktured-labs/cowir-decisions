@@ -9808,5 +9808,15 @@
   "why": "playtest .942: Grotto F1 walk to the far-stair crystal crossed the touch exit; 8 caves measured with the same crossing; moving 8 exits by hand would change where caves open",
   "ref": "cowir-main 41023",
   "revert": "revert 83bc0acd6"
+ },
+ {
+  "date": "2026-12-30 15:50",
+  "lane": "cowir-overworld",
+  "area": "dungeons",
+  "decision": "save crystal keeps the ring around every chest clear",
+  "value": "#1382 c5a14bc67",
+  "why": "moving F1 crystals to the arrival put 5 beside a chest (press contest), measured offline",
+  "ref": "self",
+  "revert": "revert c5a14bc67"
  }
 ]
