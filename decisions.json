@@ -9428,5 +9428,15 @@
   "why": "Avoid undefined GLES edges without moving the ground or changing fog density",
   "ref": "0e074cecf",
   "revert": "git revert 0e074cecf"
+ },
+ {
+  "date": "2026-12-30 12:19",
+  "lane": "codex-sq-bugs-2",
+  "area": "balance",
+  "decision": "Publish the active dungeon pool after controller attachment",
+  "value": "Use authored floor enemies from the first step, keep rates",
+  "why": "Ice F1 drew a 34 HP overworld Slime. Castle F1 missed the same pool update, F2 and F3 rates are live.",
+  "ref": "#1367",
+  "revert": "Revert dungeon controller setup order change"
  }
 ]
