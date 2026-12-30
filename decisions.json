@@ -9248,5 +9248,15 @@
   "why": "F3 boss song has a real guitar solo (tagger Guitar .32); earlier/shorter solo rule",
   "ref": "#1293 1970df73b",
   "revert": "drop the solos row + music_solo/boss_meta_knight.ogg"
+ },
+ {
+  "date": "2026-12-30 07:35",
+  "lane": "cowir-music",
+  "area": "music",
+  "decision": "downbeat_in_clear_stretches",
+  "value": "bar_stretches for 31 unsure songs",
+  "why": "downbeat pays only where the bar is measurably clear, never across a whole unsure song",
+  "ref": "#1293 1970df73b",
+  "revert": "remove bar_stretches rows"
  }
 ]
