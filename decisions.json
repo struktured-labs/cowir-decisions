@@ -9988,5 +9988,15 @@
   "why": "his direction: the bot never died, game reads easy; 2026-12-10 ruling lets lanes decide and log; small, data-only, revertible",
   "ref": "2011b7def ce2d446b9",
   "revert": "revert the two data hunks in monsters.json"
+ },
+ {
+  "date": "2026-12-30 19:54",
+  "lane": "codex-sq-visual-world",
+  "area": "touch",
+  "decision": "Menu shortcut letters",
+  "value": "Draw pixel X and Y inside the touch buttons while keeping prompt glyphs circled",
+  "why": "One surround is enough and both letters then use the same face as L and R without a fallback font at small sizes",
+  "ref": "6a9b11c71",
+  "revert": "git revert 6a9b11c71"
  }
 ]
