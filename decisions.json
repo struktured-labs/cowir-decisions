@@ -9998,5 +9998,15 @@
   "why": "One surround is enough and both letters then use the same face as L and R without a fallback font at small sizes",
   "ref": "6a9b11c71",
   "revert": "git revert 6a9b11c71"
+ },
+ {
+  "date": "2026-12-30 20:14",
+  "lane": "cowir-cutscenes",
+  "area": "dialogue",
+  "decision": "name-once",
+  "value": "first word, never last",
+  "why": "two-word speakers' lines open with the first name (Borin); a last word is the line's own words (Arbiter's 'Function: undefined.')",
+  "ref": "#1395 dd246aa6d",
+  "revert": "drop who.split(' ')[0] from without_own_name's loop"
  }
 ]
