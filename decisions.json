@@ -9948,5 +9948,15 @@
   "why": "At hit 3 Umbraxis still read 1.5x in the grind and 1x live. A blocked cast cannot count.",
   "ref": "#1391",
   "revert": "Remove the quiet call and optional log guard"
+ },
+ {
+  "date": "2026-12-30 19:12",
+  "lane": "codex-sq-bugs-2",
+  "area": "pacing",
+  "decision": "Require a fresh reward click",
+  "value": "Read the rising edge after banner and snap debounces",
+  "why": "The held-click fixture dismissed rewards with the banner click still down.",
+  "ref": "#1365",
+  "revert": "Restore polling the mouse button level in GameLoop"
  }
 ]
