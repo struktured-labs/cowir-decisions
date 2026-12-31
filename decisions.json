@@ -10028,5 +10028,15 @@
   "why": "21% of Meta Knight fights played the shadow knight's song; a name could sit over another knight's words",
   "ref": "29b2f0385",
   "revert": "revert lead_boss_index callers to first-flagged"
+ },
+ {
+  "date": "2026-12-31 03:01",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".947 overworld sign room",
+  "value": "sign-room PRs (#1360 + lore-first/trap follow-ups) move to .948; overworld's other .947 PRs ride as slot 9c",
+  "why": "slot 2 and 9b both red on sign placement; RootProcess F1 still open after 30 min; the rest of its slot is green; smaller .947 is safer and publish is blocked on /tmp anyway",
+  "ref": "41212",
+  "revert": "fold the sign-room PRs in .948 after a green run"
  }
 ]
