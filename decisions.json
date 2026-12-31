@@ -10058,5 +10058,15 @@
   "why": "every other player-read text this week moved to the read step (help, credits, quest log, choice hints); (C) would leave the level-up stats, the line a player actually reads after a win, at ~7 px",
   "ref": "41229",
   "revert": "victory cards exempt from the read size, 100% pixel-identical"
+ },
+ {
+  "date": "2026-12-31 09:53",
+  "lane": "cowir-main",
+  "area": "battle-ui",
+  "decision": "victory card at 200% with 5 cards",
+  "value": "(b) LV chip joins the name row when the column can't hold the party; (a) two columns only if name+chip can't fit one row",
+  "why": "one column reads the same at every size, smaller change, 5x~63px leaves room in 480px; widening doesn't shorten content",
+  "ref": "cowir-battle 41323",
+  "revert": "revert lane/battle-948-a-victory-card-grows-with-its-read-size"
  }
 ]
