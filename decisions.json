@@ -10008,5 +10008,15 @@
   "why": "two-word speakers' lines open with the first name (Borin); a last word is the line's own words (Arbiter's 'Function: undefined.')",
   "ref": "#1395 dd246aa6d",
   "revert": "drop who.split(' ')[0] from without_own_name's loop"
+ },
+ {
+  "date": "2026-12-30 22:52",
+  "lane": "cowir-music",
+  "area": "music",
+  "decision": "rat_king_brass_muse",
+  "value": "boss_rat_king solos row 36.029-48.417 brass (Brava), +4 dB lifted copy",
+  "why": "his prompt asks for mock-heroic brass; tagger Brass .48/Trumpet .19 on the solo; the earlier 24.8 s entry tagged Foghorn/Violin so not used",
+  "ref": "29b2f0385",
+  "revert": "drop the solos row and assets/audio/music_solo/boss_rat_king.ogg*"
  }
 ]
