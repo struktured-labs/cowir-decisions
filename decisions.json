@@ -9938,5 +9938,15 @@
   "why": "The resolver parses the full location file on each call. A relationship test guards drift without repeated I/O in layout.",
   "ref": "#1389 e5bb3358e",
   "revert": "Revert the label and regression commit"
+ },
+ {
+  "date": "2026-12-30 19:11",
+  "lane": "codex-sq-bugs-2",
+  "area": "balance",
+  "decision": "Share elemental adaptation in the grind",
+  "value": "Call the live hit rule with quiet=true after the spell lands",
+  "why": "At hit 3 Umbraxis still read 1.5x in the grind and 1x live. A blocked cast cannot count.",
+  "ref": "#1391",
+  "revert": "Remove the quiet call and optional log guard"
  }
 ]
