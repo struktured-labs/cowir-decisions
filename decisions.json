@@ -9978,5 +9978,15 @@
   "why": "40 seed speedrun rounds 3.45/3.55/4.33 become 4.25/4.10/5.30. Closing one weakness preserves switching and the voiced HP. Balanced wins 35/34/40 out of 40.",
   "ref": "#1390",
   "revert": "Remove the three adaptation_speed keys and restore the default-threshold fixture"
+ },
+ {
+  "date": "2026-12-30 19:42",
+  "lane": "cowir-main",
+  "area": "balance",
+  "decision": "castle warden + dragon adaptation",
+  "value": "ADOPT #1370 (Warden max_hp 10454→14636, magic 273→369) and #1390 (adaptation_speed 2 Pyrroth, 1 Voltharion/Umbraxis) in .947",
+  "why": "his direction: the bot never died, game reads easy; 2026-12-10 ruling lets lanes decide and log; small, data-only, revertible",
+  "ref": "2011b7def ce2d446b9",
+  "revert": "revert the two data hunks in monsters.json"
  }
 ]
