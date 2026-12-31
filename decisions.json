@@ -9968,5 +9968,15 @@
   "why": "40/40 bot wins now take 5.33 rounds. L21 balanced takes 9.40 with 40/40 wins. Giving the Warden adaptation stretched the latter to 11.70, and extra attack risks spikes.",
   "ref": "#1370",
   "revert": "Restore Warden 10454 HP and 273 magic"
+ },
+ {
+  "date": "2026-12-30 19:22",
+  "lane": "codex-sq-bugs-2",
+  "area": "balance",
+  "decision": "Dragon elemental adaptation thresholds",
+  "value": "Pyrroth 2 hits, Voltharion and Umbraxis 1 hit, Glacius remains 3",
+  "why": "40 seed speedrun rounds 3.45/3.55/4.33 become 4.25/4.10/5.30. Closing one weakness preserves switching and the voiced HP. Balanced wins 35/34/40 out of 40.",
+  "ref": "#1390",
+  "revert": "Remove the three adaptation_speed keys and restore the default-threshold fixture"
  }
 ]
