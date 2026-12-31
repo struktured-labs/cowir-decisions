@@ -10048,5 +10048,15 @@
   "why": "the publish is blocked on /tmp anyway, so 40 minutes costs no release time; 9d's entries were green in every run and carry player fixes (#1383 old save entrance, #1384 cave pool, #1386 cave names, Codex #1378/#1380/#1389)",
   "ref": "41226",
   "revert": "drop 9d and fold .947 on 17044882b"
+ },
+ {
+  "date": "2026-12-31 04:02",
+  "lane": "cowir-main",
+  "area": "ui",
+  "decision": "victory card read size (.948)",
+  "value": "(A) cards grow at 100%: every card line at the read size; gains may wrap to a 2nd line instead of widening past ~560 px; re-pin the two arms to relationships",
+  "why": "every other player-read text this week moved to the read step (help, credits, quest log, choice hints); (C) would leave the level-up stats, the line a player actually reads after a win, at ~7 px",
+  "ref": "41229",
+  "revert": "victory cards exempt from the read size, 100% pixel-identical"
  }
 ]
