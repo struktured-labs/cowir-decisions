@@ -10098,5 +10098,15 @@
   "why": "an orphaned capture.py godot under cowir-main/tmp reads BUSY by the fail-closed rule; no owner answered; changing the rule would wave through the next unknown engine",
   "ref": "41440",
   "revert": "owner posts CLAIM/end, or he rules the capture may share the box"
+ },
+ {
+  "date": "2026-12-31 18:33",
+  "lane": "cowir-main",
+  "area": "trailer",
+  "decision": "glacius_take_found",
+  "value": "reported, not deleted",
+  "why": "t_gla1.avi (167 MB, ice_dragon_cave, Glacius in log) recorded 18:30 ET by an unowned capture14.py, against his no-Glacius rule; deletion and stopping need his word",
+  "ref": "41461",
+  "revert": "he rules delete/keep"
  }
 ]
