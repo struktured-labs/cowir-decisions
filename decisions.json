@@ -10018,5 +10018,15 @@
   "why": "his prompt asks for mock-heroic brass; tagger Brass .48/Trumpet .19 on the solo; the earlier 24.8 s entry tagged Foghorn/Violin so not used",
   "ref": "29b2f0385",
   "revert": "drop the solos row and assets/audio/music_solo/boss_rat_king.ogg*"
+ },
+ {
+  "date": "2026-12-30 22:52",
+  "lane": "cowir-music",
+  "area": "battle",
+  "decision": "boss_leads_the_fight",
+  "value": "a catalog boss:true leads over a miniboss for song, last words, name and words",
+  "why": "21% of Meta Knight fights played the shadow knight's song; a name could sit over another knight's words",
+  "ref": "29b2f0385",
+  "revert": "revert lead_boss_index callers to first-flagged"
  }
 ]
