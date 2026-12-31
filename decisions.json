@@ -10038,5 +10038,15 @@
   "why": "slot 2 and 9b both red on sign placement; RootProcess F1 still open after 30 min; the rest of its slot is green; smaller .947 is safer and publish is blocked on /tmp anyway",
   "ref": "41212",
   "revert": "fold the sign-room PRs in .948 after a green run"
+ },
+ {
+  "date": "2026-12-31 03:41",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": ".947 overworld 9d",
+  "value": "run slot 9d (without #1382 #1354 #1359) before adhoc's 10; those three join the sign room in .948",
+  "why": "the publish is blocked on /tmp anyway, so 40 minutes costs no release time; 9d's entries were green in every run and carry player fixes (#1383 old save entrance, #1384 cave pool, #1386 cave names, Codex #1378/#1380/#1389)",
+  "ref": "41226",
+  "revert": "drop 9d and fold .947 on 17044882b"
  }
 ]
