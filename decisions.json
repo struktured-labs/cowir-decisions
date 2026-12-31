@@ -10068,5 +10068,15 @@
   "why": "one column reads the same at every size, smaller change, 5x~63px leaves room in 480px; widening doesn't shorten content",
   "ref": "cowir-battle 41323",
   "revert": "revert lane/battle-948-a-victory-card-grows-with-its-read-size"
+ },
+ {
+  "date": "2026-12-31 12:45",
+  "lane": "cowir-music",
+  "area": "muses",
+  "decision": "w1_muse_survey_complete",
+  "value": "no further W1 Muse rows",
+  "why": "the four W1 fight songs left with a brass/bells lead in their prompt (dark_knight, castle_warden, dragon_ice, skeleton) never tag their brass above .09 in a stem nor at all in the full mix (Rat King: .48/.30); strings lead, and strings have no Muse",
+  "ref": "tmp/who948b.out tmp/who948dk.out",
+  "revert": "add a row if a future take carries a clear lead"
  }
 ]
