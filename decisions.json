@@ -10088,5 +10088,15 @@
   "why": "The default scene launches an extra battle. After the TV action test its menu receives the dismiss input, 23/24 in unchanged run_tests vs 18/18 alone.",
   "ref": "41374 #1127",
   "revert": "Revert this test-only commit"
+ },
+ {
+  "date": "2026-12-31 17:32",
+  "lane": "cowir-main",
+  "area": "box",
+  "decision": "trailer_capture_blocks_box",
+  "value": "wait; box_busy unchanged",
+  "why": "an orphaned capture.py godot under cowir-main/tmp reads BUSY by the fail-closed rule; no owner answered; changing the rule would wave through the next unknown engine",
+  "ref": "41440",
+  "revert": "owner posts CLAIM/end, or he rules the capture may share the box"
  }
 ]
