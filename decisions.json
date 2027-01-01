@@ -10138,5 +10138,15 @@
   "why": "at 200% cards end at x 1018, panel content starts 1020; width cap is vp-8, so a longer line would slide under the party HP",
   "ref": "41573",
   "revert": "he prefers cards stop short of the border"
+ },
+ {
+  "date": "2027-01-01 00:58",
+  "lane": "cowir-main",
+  "area": "ui",
+  "decision": "victory_stack_extreme",
+  "value": "(a) ship the panel cap in .950, note the 5-card two-spells-each 200% overflow as a known extreme; (b) fit it in .951",
+  "why": "the overflow exists with or without the cap (mutation reds the same card 4 on prompt); the cap costs nothing",
+  "ref": "41576",
+  "revert": "he wants every case fitted before the cap ships"
  }
 ]
