@@ -10108,5 +10108,15 @@
   "why": "t_gla1.avi (167 MB, ice_dragon_cave, Glacius in log) recorded 18:30 ET by an unowned capture14.py, against his no-Glacius rule; deletion and stopping need his word",
   "ref": "41461",
   "revert": "he rules delete/keep"
+ },
+ {
+  "date": "2026-12-31 20:21",
+  "lane": "cowir-main",
+  "area": "release",
+  "decision": "v947_tagged_publish_held",
+  "value": "tagged+main moved; publish refused by my session's auto-mode check",
+  "why": "GATE947 GREEN d74019be9; publish_detached launch denied by the permission classifier, not worked around",
+  "ref": "41478",
+  "revert": "he approves the publish or runs it himself"
  }
 ]
