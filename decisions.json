@@ -10128,5 +10128,15 @@
   "why": "the only clear cell (18,7) is past the lever gate and would stop players saving before the puzzle; a 200% caption overlap is cosmetic, losing a save is not",
   "ref": "41514",
   "revert": "he prefers the crystal past the gate"
+ },
+ {
+  "date": "2027-01-01 00:55",
+  "lane": "cowir-main",
+  "area": "ui",
+  "decision": "victory_card_vs_party_panel",
+  "value": "a card may meet the party panel border, never cross its content; .950: cap width at the panel content edge + guard",
+  "why": "at 200% cards end at x 1018, panel content starts 1020; width cap is vp-8, so a longer line would slide under the party HP",
+  "ref": "41573",
+  "revert": "he prefers cards stop short of the border"
  }
 ]
