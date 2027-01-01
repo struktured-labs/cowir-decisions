@@ -10168,5 +10168,15 @@
   "why": "rising put BAT's name under the open menu, which fades it, so the name vanished while choosing (cowir-battle picture tags953_compare)",
   "ref": "41646",
   "revert": "he prefers a hidden-while-choosing tag over an overlap"
+ },
+ {
+  "date": "2027-01-01 15:23",
+  "lane": "cowir-main",
+  "area": "ui",
+  "decision": "wrapped_height_one_mechanism",
+  "value": "shared wrapped-height helper lives in UiFont, not WorldToast; hold per-call-site fixes until the FontFallbacks -2 line_spacing at nominal 10 is ruled intended or not",
+  "why": "30 src files use get_multiline_string_size; fixing each is N call sites at the wrong layer",
+  "ref": "41691",
+  "revert": "lanes fix call sites one by one"
  }
 ]
