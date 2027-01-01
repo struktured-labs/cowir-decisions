@@ -10188,5 +10188,15 @@
   "why": "adhoc measured: only px 14 under nominal 10 mismatches, by a constant 2px, on the developer-only env face; no player exposure",
   "ref": "41709",
   "revert": "he wants every site converted to the helper"
+ },
+ {
+  "date": "2027-01-01 17:13",
+  "lane": "cowir-cutscenes",
+  "area": "cutscene-bubble",
+  "decision": "staged say-bubble font follows body_px",
+  "value": "maxi(14, UiFont.body_px())",
+  "why": "nominal-10 guard red (55 vs 64); per 41708/41710, no-op at 9/8",
+  "ref": "#1447 c52bf0361",
+  "revert": "revert c52bf0361"
  }
 ]
