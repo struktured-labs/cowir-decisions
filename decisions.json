@@ -10148,5 +10148,15 @@
   "why": "the overflow exists with or without the cap (mutation reds the same card 4 on prompt); the cap costs nothing",
   "ref": "41576",
   "revert": "he wants every case fitted before the cap ships"
+ },
+ {
+  "date": "2027-01-01 01:13",
+  "lane": "cowir-main",
+  "area": "ui",
+  "decision": "victory_stack_extreme_v2",
+  "value": "(b): the panel cap waits for the fit work in the same branch; not shipped alone",
+  "why": "corrected measure: with the cap a 5-card 200% victory where each learns ONE spell lands on the prompt; without it the cards cover the party HP. Shipping the cap alone trades one overlap for another in a common case",
+  "ref": "41579",
+  "revert": "he prefers one overlap over the other"
  }
 ]
