@@ -10158,5 +10158,15 @@
   "why": "corrected measure: with the cap a 5-card 200% victory where each learns ONE spell lands on the prompt; without it the cards cover the party HP. Shipping the cap alone trades one overlap for another in a common case",
   "ref": "41579",
   "revert": "he prefers one overlap over the other"
+ },
+ {
+  "date": "2027-01-01 09:49",
+  "lane": "cowir-main",
+  "area": "ui",
+  "decision": "enemy_tag_collision",
+  "value": "hold .953 rise-clear; every enemy name stays readable while the command menu is open, move sideways/below, never under the menu",
+  "why": "rising put BAT's name under the open menu, which fades it, so the name vanished while choosing (cowir-battle picture tags953_compare)",
+  "ref": "41646",
+  "revert": "he prefers a hidden-while-choosing tag over an overlap"
  }
 ]
