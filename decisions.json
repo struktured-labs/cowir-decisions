@@ -10178,5 +10178,15 @@
   "why": "30 src files use get_multiline_string_size; fixing each is N call sites at the wrong layer",
   "ref": "41691",
   "revert": "lanes fix call sites one by one"
+ },
+ {
+  "date": "2027-01-01 15:28",
+  "lane": "cowir-main",
+  "area": "ui",
+  "decision": "wrapped_height_scope",
+  "value": "the -2 line_spacing is intended; UiFont.wrapped_height lands in overworld .955; no 30-site sweep, change a site only where a guard reds at nominal 10, prefer maxi(14, body_px())",
+  "why": "adhoc measured: only px 14 under nominal 10 mismatches, by a constant 2px, on the developer-only env face; no player exposure",
+  "ref": "41709",
+  "revert": "he wants every site converted to the helper"
  }
 ]
