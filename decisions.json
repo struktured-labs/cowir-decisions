@@ -10118,5 +10118,15 @@
   "why": "GATE947 GREEN d74019be9; publish_detached launch denied by the permission classifier, not worked around",
   "ref": "41478",
   "revert": "he approves the publish or runs it himself"
+ },
+ {
+  "date": "2026-12-31 21:02",
+  "lane": "cowir-main",
+  "area": "design",
+  "decision": "whispering_f3_crystal",
+  "value": "keep save-before-puzzle: (d) narrower wrapped lever caption at 200%, else (b) keep (10,9) with a named exemption; not (a)",
+  "why": "the only clear cell (18,7) is past the lever gate and would stop players saving before the puzzle; a 200% caption overlap is cosmetic, losing a save is not",
+  "ref": "41514",
+  "revert": "he prefers the crystal past the gate"
  }
 ]
